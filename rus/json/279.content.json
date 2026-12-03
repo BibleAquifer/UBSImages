@@ -332,6 +332,13 @@
 "preferred_label": "локоть"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.357,
+"match_method": "canonical",
+"preferred_label": "Жертвенник скинии"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.357,
@@ -351,13 +358,6 @@
 "confidence": 0.357,
 "match_method": "canonical",
 "preferred_label": "Каменный жертвенник"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.357,
-"match_method": "canonical",
-"preferred_label": "Жертвенник скинии"
 },
 {
 "id": "realia:Tent",
@@ -381,13 +381,6 @@
 "preferred_label": "Моисей"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.3379,
-"match_method": "canonical",
-"preferred_label": "Ковчег Завета"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.3379,
@@ -395,11 +388,11 @@
 "preferred_label": "Веревка"
 },
 {
-"id": "realia:Covering",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
-"confidence": 0.2826,
+"confidence": 0.3379,
 "match_method": "canonical",
-"preferred_label": "покров"
+"preferred_label": "Ковчег Завета"
 },
 {
 "id": "realia:EmbroideredCloth",
@@ -407,6 +400,13 @@
 "confidence": 0.2826,
 "match_method": "canonical",
 "preferred_label": "Узорчатая ткань"
+},
+{
+"id": "realia:Covering",
+"type": "realia",
+"confidence": 0.2826,
+"match_method": "canonical",
+"preferred_label": "покров"
 },
 {
 "id": "keyterm:Witness.2",
@@ -423,18 +423,18 @@
 "preferred_label": "Веретено"
 },
 {
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.2783,
+"match_method": "canonical",
+"preferred_label": "Пурпурная ткань"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
 "preferred_label": "Лён"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.2783,
-"match_method": "canonical",
-"preferred_label": "Завеса"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -444,18 +444,11 @@
 "preferred_label": "Скиния собрания"
 },
 {
-"id": "realia:PurpleCloth",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
-"preferred_label": "Пурпурная ткань"
-},
-{
-"id": "realia:Peg",
-"type": "realia",
-"confidence": 0.2187,
-"match_method": "canonical",
-"preferred_label": "Кол"
+"preferred_label": "Завеса"
 },
 {
 "id": "realia:Peg.2",
@@ -463,6 +456,13 @@
 "confidence": 0.2187,
 "match_method": "canonical",
 "preferred_label": "Гвоздь"
+},
+{
+"id": "realia:Peg",
+"type": "realia",
+"confidence": 0.2187,
+"match_method": "canonical",
+"preferred_label": "Кол"
 },
 {
 "id": "flora:Acacia",
@@ -479,6 +479,27 @@
 "preferred_label": "Мерари"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Принуждать к служению"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Аарон"
+},
+{
+"id": "person:Gershon",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Гирсон"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1596,
@@ -491,27 +512,6 @@
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "святой"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Аарон"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Принуждать к служению"
-},
-{
-"id": "person:Gershon",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Гирсон"
 },
 {
 "id": "fauna:Dugong",
@@ -528,18 +528,18 @@
 "preferred_label": "Петля"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "Оливковое масло"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "Елей помазания"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1591,
+"match_method": "canonical",
+"preferred_label": "Оливковое масло"
 },
 {
 "id": "realia:GoatHairStrips",
@@ -549,18 +549,25 @@
 "preferred_label": "покрывала из козьей шерсти"
 },
 {
-"id": "realia:CoverLid",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Крышка ковчега"
-},
-{
 "id": "realia:LinenStrips",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Покрывала из виссона"
+},
+{
+"id": "realia:Lampstand.2",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Подставка для светильника"
+},
+{
+"id": "realia:CoverLid",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Крышка ковчега"
 },
 {
 "id": "fauna:Lamb",
@@ -570,13 +577,6 @@
 "preferred_label": "Ягненок"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Окрашенная ткань"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.0996,
@@ -584,11 +584,11 @@
 "preferred_label": "Кожа"
 },
 {
-"id": "realia:Lampstand.2",
+"id": "realia:DyedCloth",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
-"preferred_label": "Подставка для светильника"
+"preferred_label": "Окрашенная ткань"
 }
 ]
 }

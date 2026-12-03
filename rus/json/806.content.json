@@ -632,13 +632,6 @@
 "preferred_label": "локоть"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.3503,
-"match_method": "canonical",
-"preferred_label": "Жертвенник"
-},
-{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.3503,
@@ -651,6 +644,13 @@
 "confidence": 0.3503,
 "match_method": "canonical",
 "preferred_label": "Жертвенник скинии"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.3503,
+"match_method": "canonical",
+"preferred_label": "Жертвенник"
 },
 {
 "id": "realia:StoneAltar",
@@ -674,18 +674,18 @@
 "preferred_label": "Завеса"
 },
 {
-"id": "realia:Peg.2",
-"type": "realia",
-"confidence": 0.3245,
-"match_method": "canonical",
-"preferred_label": "Гвоздь"
-},
-{
 "id": "realia:Peg",
 "type": "realia",
 "confidence": 0.3245,
 "match_method": "canonical",
 "preferred_label": "Кол"
+},
+{
+"id": "realia:Peg.2",
+"type": "realia",
+"confidence": 0.3245,
+"match_method": "canonical",
+"preferred_label": "Гвоздь"
 },
 {
 "id": "realia:Linen",
@@ -716,11 +716,11 @@
 "preferred_label": "Веретено"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.2639,
 "match_method": "canonical",
-"preferred_label": "Грешить"
+"preferred_label": "Иуда"
 },
 {
 "id": "person:Solomon",
@@ -730,6 +730,13 @@
 "preferred_label": "Соломон"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.2639,
+"match_method": "canonical",
+"preferred_label": "колено Иудино"
+},
+{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2639,
@@ -737,18 +744,11 @@
 "preferred_label": "Иерусалим"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.2639,
 "match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.2639,
-"match_method": "canonical",
-"preferred_label": "колено Иудино"
+"preferred_label": "Грешить"
 },
 {
 "id": "realia:Entrance",
@@ -763,27 +763,6 @@
 "confidence": 0.2113,
 "match_method": "canonical",
 "preferred_label": "Кедрон"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.2093,
-"match_method": "canonical",
-"preferred_label": "чистый"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2093,
-"match_method": "canonical",
-"preferred_label": "Моисей"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.2093,
-"match_method": "canonical",
-"preferred_label": "Иеремия"
 },
 {
 "id": "place:HolyPlace",
@@ -805,6 +784,27 @@
 "confidence": 0.2093,
 "match_method": "canonical",
 "preferred_label": "Аарон"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.2093,
+"match_method": "canonical",
+"preferred_label": "чистый"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.2093,
+"match_method": "canonical",
+"preferred_label": "Иеремия"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2093,
+"match_method": "canonical",
+"preferred_label": "Моисей"
 }
 ]
 }

@@ -421,18 +421,18 @@
 "preferred_label": "Саул"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.3857,
-"match_method": "canonical",
-"preferred_label": "Филистимляне"
-},
-{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.3857,
 "match_method": "canonical",
 "preferred_label": "Филистимская земля"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.3857,
+"match_method": "canonical",
+"preferred_label": "Филистимляне"
 },
 {
 "id": "realia:Sword",
@@ -456,6 +456,13 @@
 "preferred_label": "Авесса"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "Израиль"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.3286,
@@ -468,13 +475,6 @@
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "колено Иудино"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Израиль"
 },
 {
 "id": "realia:SmallShield",
@@ -491,13 +491,6 @@
 "preferred_label": "Ткацкий навой"
 },
 {
-"id": "person:Joab",
-"type": "person",
-"confidence": 0.2714,
-"match_method": "canonical",
-"preferred_label": "Иоав"
-},
-{
 "id": "person:Goliath",
 "type": "person",
 "confidence": 0.2714,
@@ -505,18 +498,11 @@
 "preferred_label": "Голиаф"
 },
 {
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.2686,
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.2714,
 "match_method": "canonical",
-"preferred_label": "лук"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2686,
-"match_method": "canonical",
-"preferred_label": "дом"
+"preferred_label": "Иоав"
 },
 {
 "id": "realia:LargeShield",
@@ -526,11 +512,18 @@
 "preferred_label": "Большой щит"
 },
 {
-"id": "person:Elhanan",
-"type": "person",
-"confidence": 0.2206,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2686,
 "match_method": "canonical",
-"preferred_label": "Елханан"
+"preferred_label": "дом"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.2686,
+"match_method": "canonical",
+"preferred_label": "лук"
 },
 {
 "id": "person:Jaare-oregim",
@@ -540,53 +533,11 @@
 "preferred_label": "Ягаре-Оргим"
 },
 {
-"id": "person:Joshua.2",
+"id": "person:Elhanan",
 "type": "person",
-"confidence": 0.2143,
+"confidence": 0.2206,
 "match_method": "canonical",
-"preferred_label": "Иисус"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "помазанный"
-},
-{
-"id": "group:Egypt",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Египтяне"
-},
-{
-"id": "person:Abner",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Авенир"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
-"id": "person:Jonathan.3",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Ионафан"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Колено Вениамина"
+"preferred_label": "Елханан"
 },
 {
 "id": "place:Ai",
@@ -596,11 +547,60 @@
 "preferred_label": "Гай"
 },
 {
-"id": "place:Egypt",
+"id": "person:Jonathan.3",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Ионафан"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "помазанный"
+},
+{
+"id": "keyterm:Arrow",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Стрела"
+},
+{
+"id": "place:Gath",
 "type": "place",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Египет"
+"preferred_label": "Геф"
+},
+{
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иисус"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иерусалим"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Вениамин"
+},
+{
+"id": "person:Abner",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Авенир"
 }
 ]
 }

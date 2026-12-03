@@ -199,6 +199,13 @@
 "preferred_label": "Крупный рогатый скот"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.3092,
+"match_method": "canonical",
+"preferred_label": "Стадо"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.3092,
@@ -213,11 +220,11 @@
 "preferred_label": "Виноградная лоза"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.3092,
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "Стадо"
+"preferred_label": "Благословлять"
 },
 {
 "id": "keyterm:Swear",
@@ -234,13 +241,6 @@
 "preferred_label": "Израиль"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "Благословлять"
-},
-{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1823,
@@ -248,18 +248,11 @@
 "preferred_label": "Зерно"
 },
 {
-"id": "keyterm:LandFlowingOfMilkAndHoney",
-"type": "keyterm",
+"id": "place:Paran",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Земля, где течет молоко и мед"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Приношение"
+"preferred_label": "Фаран"
 },
 {
 "id": "place:Kadesh-barnea",
@@ -269,11 +262,39 @@
 "preferred_label": "Кадес-Варни"
 },
 {
-"id": "place:Paran",
-"type": "place",
+"id": "keyterm:Offering",
+"type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Фаран"
+"preferred_label": "Приношение"
+},
+{
+"id": "keyterm:LandFlowingOfMilkAndHoney",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Земля, где течет молоко и мед"
+},
+{
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "Мул"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "Елей помазания"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "дом"
 },
 {
 "id": "realia:Must",
@@ -290,13 +311,6 @@
 "preferred_label": "Трава"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "дом"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1746,
@@ -304,67 +318,11 @@
 "preferred_label": "Оливковое масло"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "Елей помазания"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1746,
 "match_method": "canonical",
 "preferred_label": "Масличное дерево"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "Мул"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Давать во владение"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Вавилон"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Моисей"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Лишать владения"
-},
-{
-"id": "person:Cain",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Каин"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Аарон"
 },
 {
 "id": "keyterm:Love",
@@ -381,11 +339,25 @@
 "preferred_label": "слава"
 },
 {
-"id": "keyterm:Safety",
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Аарон"
+},
+{
+"id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Безопасность"
+"preferred_label": "Давать во владение"
+},
+{
+"id": "person:Cain",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Каин"
 },
 {
 "id": "keyterm:Defilement",
@@ -395,11 +367,11 @@
 "preferred_label": "Осквернение"
 },
 {
-"id": "keyterm:Curse",
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "проклинать"
+"preferred_label": "Лишать владения"
 },
 {
 "id": "place:Lebanon",
@@ -409,11 +381,32 @@
 "preferred_label": "Ливан"
 },
 {
-"id": "flora:Bean",
-"type": "flora",
-"confidence": 0.115,
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Бобы"
+"preferred_label": "проклинать"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Моисей"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Вавилон"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Безопасность"
 },
 {
 "id": "flora:Millet",
@@ -423,25 +416,18 @@
 "preferred_label": "Просо"
 },
 {
+"id": "flora:Bean",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Бобы"
+},
+{
 "id": "flora:Lentil",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "Чечевица"
-},
-{
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Ячмень"
-},
-{
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Изображение"
 },
 {
 "id": "realia:Basket",
@@ -451,11 +437,25 @@
 "preferred_label": "корзина"
 },
 {
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Изображение"
+},
+{
 "id": "fauna:Locust",
 "type": "fauna",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "Саранча"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Ячмень"
 }
 ]
 }

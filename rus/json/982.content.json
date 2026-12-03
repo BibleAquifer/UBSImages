@@ -221,11 +221,11 @@
 "preferred_label": "Евфрат"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.236,
 "match_method": "canonical",
-"preferred_label": "Фараон"
+"preferred_label": "Иордан"
 },
 {
 "id": "place:Edom",
@@ -235,11 +235,11 @@
 "preferred_label": "Едом"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "person:Pharaoh.6",
+"type": "person",
 "confidence": 0.236,
 "match_method": "canonical",
-"preferred_label": "Иордан"
+"preferred_label": "Фараон"
 },
 {
 "id": "place:SeirMount",
@@ -247,6 +247,13 @@
 "confidence": 0.176,
 "match_method": "canonical",
 "preferred_label": "Гора Сеир"
+},
+{
+"id": "place:GreatSea",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Средиземное море"
 },
 {
 "id": "place:Shur",
@@ -263,39 +270,11 @@
 "preferred_label": "Море Египетское"
 },
 {
-"id": "place:GreatSea",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Средиземное море"
-},
-{
-"id": "place:Ezion-geber",
+"id": "place:Amalek",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "Ецион-Гавер"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Филистимляне"
-},
-{
-"id": "place:Ham.2",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Хам"
-},
-{
-"id": "group:Amalek",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Амаликитяне"
+"preferred_label": "Амалик"
 },
 {
 "id": "group:Egypt",
@@ -305,39 +284,11 @@
 "preferred_label": "Египтяне"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Моисей"
-},
-{
-"id": "group:Canaan",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Хананеи"
-},
-{
-"id": "person:Sihon",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Сигон"
-},
-{
-"id": "keyterm:Proscribe.2",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "Предать заклятию на уничтожение"
-},
-{
-"id": "place:HorMount",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Гора Ор"
+"preferred_label": "Страх"
 },
 {
 "id": "place:Elim",
@@ -347,6 +298,13 @@
 "preferred_label": "Елим"
 },
 {
+"id": "group:Canaan",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Хананеи"
+},
+{
 "id": "person:Og",
 "type": "person",
 "confidence": 0.168,
@@ -354,32 +312,25 @@
 "preferred_label": "Ог"
 },
 {
-"id": "keyterm:HaveInsight",
+"id": "keyterm:Proscribe.2",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "Обладать проницательностью"
+"preferred_label": "Предать заклятию на уничтожение"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "Страх"
+"preferred_label": "Соломон"
 },
 {
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Аморреи"
-},
-{
-"id": "place:Sin",
+"id": "place:HorMount",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "пустыня Син"
+"preferred_label": "Гора Ор"
 },
 {
 "id": "place:Philistine",
@@ -389,18 +340,18 @@
 "preferred_label": "Филистимская земля"
 },
 {
+"id": "place:Kadesh-barnea",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Кадес-Варни"
+},
+{
 "id": "place:Canaan",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
 "preferred_label": "Ханаан"
-},
-{
-"id": "place:Amalek",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Амалик"
 },
 {
 "id": "place:Elath",
@@ -410,6 +361,34 @@
 "preferred_label": "Елаф"
 },
 {
+"id": "place:Sin",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "пустыня Син"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Аморреи"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Обладать проницательностью"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Филистимляне"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.168,
@@ -417,18 +396,46 @@
 "preferred_label": "Восставать"
 },
 {
-"id": "place:Kadesh-barnea",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Кадес-Варни"
-},
-{
-"id": "person:Solomon",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "Соломон"
+"preferred_label": "Моисей"
+},
+{
+"id": "person:Sihon",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Сигон"
+},
+{
+"id": "place:Ezion-geber",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Ецион-Гавер"
+},
+{
+"id": "group:Amalek",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Амаликитяне"
+},
+{
+"id": "place:Ham.2",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Хам"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.108,
+"match_method": "canonical",
+"preferred_label": "Лошадь"
 },
 {
 "id": "realia:Ship",
@@ -443,13 +450,6 @@
 "confidence": 0.108,
 "match_method": "canonical",
 "preferred_label": "Саранча"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.108,
-"match_method": "canonical",
-"preferred_label": "Лошадь"
 }
 ]
 }

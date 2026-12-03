@@ -359,32 +359,11 @@
 "preferred_label": "Хет"
 },
 {
-"id": "group:Hivites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "Евеи"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "Хананеи"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "Аморреи"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "Хеттеи"
 },
 {
 "id": "place:Canaan",
@@ -399,6 +378,27 @@
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "Иевусеи"
+},
+{
+"id": "group:Hivites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "Евеи"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "Аморреи"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "Хеттеи"
 },
 {
 "id": "realia:Wine",
@@ -422,13 +422,6 @@
 "preferred_label": "Козленок"
 },
 {
-"id": "keyterm:BearTheConsequencesOf",
-"type": "keyterm",
-"confidence": 0.2188,
-"match_method": "canonical",
-"preferred_label": "Нести ответственность"
-},
-{
 "id": "keyterm:EnticedToServe",
 "type": "keyterm",
 "confidence": 0.2188,
@@ -443,11 +436,11 @@
 "preferred_label": "Давать клятву"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.2181,
+"id": "keyterm:BearTheConsequencesOf",
+"type": "keyterm",
+"confidence": 0.2188,
 "match_method": "canonical",
-"preferred_label": "Ягненок"
+"preferred_label": "Нести ответственность"
 },
 {
 "id": "fauna:Flock",
@@ -457,6 +450,13 @@
 "preferred_label": "Стадо"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.2181,
+"match_method": "canonical",
+"preferred_label": "Ягненок"
+},
+{
 "id": "keyterm:FundamentalPrinciples",
 "type": "keyterm",
 "confidence": 0.1635,
@@ -464,46 +464,18 @@
 "preferred_label": "основные начала"
 },
 {
-"id": "place:East",
-"type": "place",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Восток"
-},
-{
-"id": "keyterm:Salvation",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Спасение"
+"preferred_label": "Истинно!"
 },
 {
-"id": "keyterm:IntactState",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Мир"
-},
-{
-"id": "keyterm:ComeOn",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "давай!"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Язычники"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Давать во владение"
+"preferred_label": "Завет"
 },
 {
 "id": "keyterm:Ought",
@@ -513,18 +485,53 @@
 "preferred_label": "должен"
 },
 {
-"id": "keyterm:LongFor",
+"id": "keyterm:ComeOn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Тосковать"
+"preferred_label": "давай!"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Rational",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "святой"
+"preferred_label": "Разумный"
+},
+{
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Клятва"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Труд"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Воспринимать"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Непорочный"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Быть (или являть себя) праведным"
 },
 {
 "id": "keyterm:Instruction",
@@ -532,6 +539,69 @@
 "confidence": 0.1594,
 "match_method": "canonical",
 "preferred_label": "Наставление"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Самуил"
+},
+{
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "причащаться"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Мир"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Давать во владение"
+},
+{
+"id": "keyterm:LongFor",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Тосковать"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Спасение"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Благословлять"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Язычники"
+},
+{
+"id": "keyterm:Unadulterated",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Чистый"
 },
 {
 "id": "keyterm:Dispossess",
@@ -548,18 +618,11 @@
 "preferred_label": "Приношение"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Упрямый"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Быть (или являть себя) праведным"
+"preferred_label": "святой"
 },
 {
 "id": "place:Bashan",
@@ -569,76 +632,6 @@
 "preferred_label": "Васан"
 },
 {
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Самуил"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Воспринимать"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Благословлять"
-},
-{
-"id": "keyterm:Rational",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Разумный"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "причащаться"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Труд"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Непорочный"
-},
-{
-"id": "keyterm:Unadulterated",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Чистый"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Клятва"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Истинно!"
-},
-{
 "id": "place:Lebanon",
 "type": "place",
 "confidence": 0.1594,
@@ -646,11 +639,18 @@
 "preferred_label": "Ливан"
 },
 {
-"id": "keyterm:Covenant",
+"id": "keyterm:Stubborn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Завет"
+"preferred_label": "Упрямый"
+},
+{
+"id": "place:East",
+"type": "place",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Восток"
 },
 {
 "id": "flora:Wheat",
@@ -660,13 +660,6 @@
 "preferred_label": "Пшеница"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "дом"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1588,
@@ -674,39 +667,11 @@
 "preferred_label": "Крупный рогатый скот"
 },
 {
-"id": "realia:Cloak",
+"id": "realia:House",
 "type": "realia",
-"confidence": 0.0994,
+"confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "плащ"
-},
-{
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "Бальзамное дерево"
-},
-{
-"id": "realia:Cup",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "чаша"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "Деньги"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "Смирна"
+"preferred_label": "дом"
 },
 {
 "id": "fauna:Dove",
@@ -716,6 +681,20 @@
 "preferred_label": "Голубь"
 },
 {
+"id": "realia:Cup",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "чаша"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "плащ"
+},
+{
 "id": "flora:Sorghum",
 "type": "flora",
 "confidence": 0.0994,
@@ -723,11 +702,32 @@
 "preferred_label": "Сорго"
 },
 {
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "Смирна"
+},
+{
 "id": "realia:Skin-bottle",
 "type": "realia",
 "confidence": 0.0994,
 "match_method": "canonical",
 "preferred_label": "мех"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "Деньги"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "Бальзамное дерево"
 }
 ]
 }

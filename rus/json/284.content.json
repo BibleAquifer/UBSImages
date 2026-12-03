@@ -206,6 +206,13 @@
 "preferred_label": "Жертвенник"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.3938,
+"match_method": "canonical",
+"preferred_label": "дом"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.3938,
@@ -218,13 +225,6 @@
 "confidence": 0.3938,
 "match_method": "canonical",
 "preferred_label": "Каменный жертвенник"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.3938,
-"match_method": "canonical",
-"preferred_label": "дом"
 },
 {
 "id": "realia:BreadOfDisplay",
@@ -262,11 +262,11 @@
 "preferred_label": "Храм"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "святой"
+"preferred_label": "Соломон"
 },
 {
 "id": "keyterm:Offering",
@@ -276,11 +276,11 @@
 "preferred_label": "Приношение"
 },
 {
-"id": "person:Solomon",
-"type": "person",
+"id": "keyterm:Holy",
+"type": "keyterm",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "Соломон"
+"preferred_label": "святой"
 },
 {
 "id": "realia:Dish",
@@ -297,13 +297,6 @@
 "preferred_label": "Авиафар"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "Ковчег Завета"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.1746,
@@ -318,13 +311,6 @@
 "preferred_label": "кувшин"
 },
 {
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "Завеса"
-},
-{
 "id": "realia:TentOfMeeting",
 "type": "realia",
 "confidence": 0.1746,
@@ -332,18 +318,18 @@
 "preferred_label": "Скиния собрания"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1673,
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1746,
 "match_method": "canonical",
-"preferred_label": "Езекия"
+"preferred_label": "Ковчег Завета"
 },
 {
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1673,
+"id": "realia:Curtain",
+"type": "realia",
+"confidence": 0.1746,
 "match_method": "canonical",
-"preferred_label": "Ковчег завета"
+"preferred_label": "Завеса"
 },
 {
 "id": "place:HolyPlace",
@@ -353,11 +339,18 @@
 "preferred_label": "Святилище"
 },
 {
-"id": "realia:TheHolyPlace",
-"type": "realia",
-"confidence": 0.115,
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Святилище"
+"preferred_label": "Ковчег завета"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Езекия"
 },
 {
 "id": "realia:Tabernacle",
@@ -365,6 +358,27 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "Скиния"
+},
+{
+"id": "realia:TheHolyPlace",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Святилище"
+},
+{
+"id": "realia:MostHolyPlace",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Святое святых"
+},
+{
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Пурпурная ткань"
 },
 {
 "id": "realia:Screen",
@@ -381,25 +395,11 @@
 "preferred_label": "Лампада"
 },
 {
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Пурпурная ткань"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "Вино"
-},
-{
-"id": "realia:MostHolyPlace",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Святое святых"
 }
 ]
 }

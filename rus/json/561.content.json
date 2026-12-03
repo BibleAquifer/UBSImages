@@ -341,6 +341,13 @@
 "preferred_label": "Вифлеем"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "Стадо"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.34,
@@ -353,13 +360,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "Принуждать к служению"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "Стадо"
 },
 {
 "id": "person:Benjamin",
@@ -404,6 +404,13 @@
 "preferred_label": "Рама"
 },
 {
+"id": "realia:HouseholdIdols",
+"type": "realia",
+"confidence": 0.1644,
+"match_method": "canonical",
+"preferred_label": "домашние идолы"
+},
+{
 "id": "place:Zelzah",
 "type": "place",
 "confidence": 0.1644,
@@ -418,109 +425,11 @@
 "preferred_label": "Мандрагора"
 },
 {
-"id": "realia:HouseholdIdols",
-"type": "realia",
-"confidence": 0.1644,
-"match_method": "canonical",
-"preferred_label": "домашние идолы"
-},
-{
 "id": "place:Paddan-aram",
 "type": "place",
 "confidence": 0.1644,
 "match_method": "canonical",
 "preferred_label": "Паддан-Арам"
-},
-{
-"id": "keyterm:Encourage",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "ободрять"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Мир"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Давать во владение"
-},
-{
-"id": "keyterm:Deceit",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Обман"
-},
-{
-"id": "person:Esau",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Исав"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Вефиль"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Просить"
-},
-{
-"id": "person:Rebekah",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ревекка"
-},
-{
-"id": "group:GenericElders",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Старейшины"
-},
-{
-"id": "keyterm:Zealous",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ревновать"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ханаан"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Колено Вениамина"
-},
-{
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Рувим"
 },
 {
 "id": "realia:Tent",
@@ -530,11 +439,95 @@
 "preferred_label": "Шатер"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1,
+"id": "person:Esau",
+"type": "person",
+"confidence": 0.16,
 "match_method": "canonical",
-"preferred_label": "Верблюд"
+"preferred_label": "Исав"
+},
+{
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Рувим"
+},
+{
+"id": "keyterm:Deceit",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Обман"
+},
+{
+"id": "group:GenericElders",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Старейшины"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Просить"
+},
+{
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ханаан"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Давать во владение"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Мир"
+},
+{
+"id": "person:Rebekah",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ревекка"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Вефиль"
+},
+{
+"id": "keyterm:Zealous",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ревновать"
+},
+{
+"id": "keyterm:Encourage",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "ободрять"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Колено Вениамина"
 },
 {
 "id": "flora:Wheat",
@@ -544,11 +537,18 @@
 "preferred_label": "Пшеница"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Camel",
 "type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "Ягненок"
+"preferred_label": "Верблюд"
+},
+{
+"id": "realia:ToSaddle",
+"type": "realia",
+"confidence": 0.1,
+"match_method": "canonical",
+"preferred_label": "Седлать"
 },
 {
 "id": "fauna:Donkey",
@@ -558,11 +558,11 @@
 "preferred_label": "Осел"
 },
 {
-"id": "realia:ToSaddle",
-"type": "realia",
+"id": "fauna:Lamb",
+"type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "Седлать"
+"preferred_label": "Ягненок"
 }
 ]
 }

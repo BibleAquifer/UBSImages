@@ -364,13 +364,6 @@
 "preferred_label": "чистый"
 },
 {
-"id": "realia:Breast-piece",
-"type": "realia",
-"confidence": 0.276,
-"match_method": "canonical",
-"preferred_label": "наперсник"
-},
-{
 "id": "realia:Pit",
 "type": "realia",
 "confidence": 0.276,
@@ -378,11 +371,11 @@
 "preferred_label": "яма"
 },
 {
-"id": "realia:Screen",
+"id": "realia:Breast-piece",
 "type": "realia",
-"confidence": 0.221,
+"confidence": 0.276,
 "match_method": "canonical",
-"preferred_label": "Завеса"
+"preferred_label": "наперсник"
 },
 {
 "id": "realia:PerimiterCurtain",
@@ -392,25 +385,11 @@
 "preferred_label": "завеса двора"
 },
 {
-"id": "group:GenericOfficials",
-"type": "group",
-"confidence": 0.218,
+"id": "realia:Screen",
+"type": "realia",
+"confidence": 0.221,
 "match_method": "canonical",
-"preferred_label": "Должностные лица"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.218,
-"match_method": "canonical",
-"preferred_label": "Филистимляне"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.218,
-"match_method": "canonical",
-"preferred_label": "Давать во владение"
+"preferred_label": "Завеса"
 },
 {
 "id": "person:Ebed-melech",
@@ -420,11 +399,32 @@
 "preferred_label": "Авдемелех"
 },
 {
+"id": "group:GenericOfficials",
+"type": "group",
+"confidence": 0.218,
+"match_method": "canonical",
+"preferred_label": "Должностные лица"
+},
+{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.218,
 "match_method": "canonical",
 "preferred_label": "Филистимская земля"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.218,
+"match_method": "canonical",
+"preferred_label": "Давать во владение"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.218,
+"match_method": "canonical",
+"preferred_label": "Филистимляне"
 },
 {
 "id": "realia:Sackcloth",
@@ -441,13 +441,6 @@
 "preferred_label": "Парус"
 },
 {
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.163,
-"match_method": "canonical",
-"preferred_label": "Моав"
-},
-{
 "id": "person:Hammelech",
 "type": "person",
 "confidence": 0.163,
@@ -462,109 +455,11 @@
 "preferred_label": "Малхия"
 },
 {
-"id": "keyterm:PlayTheProstitute",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Блудодействовать"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "установленный праздник"
-},
-{
-"id": "group:Ethiopia",
-"type": "group",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Ефиопляне"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "В осаде"
-},
-{
-"id": "person:Delilah",
-"type": "person",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Далида"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Милость"
-},
-{
-"id": "place:Lehi",
+"id": "place:Moab",
 "type": "place",
-"confidence": 0.159,
+"confidence": 0.163,
 "match_method": "canonical",
-"preferred_label": "Лехи"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Приношение"
-},
-{
-"id": "place:Ethiopia",
-"type": "place",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Ефиопия"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Давид"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Любовь"
-},
-{
-"id": "person:Ben-hadad",
-"type": "person",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Венадад"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "слава"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Принуждать к служению"
+"preferred_label": "Моав"
 },
 {
 "id": "person:Samson",
@@ -574,18 +469,39 @@
 "preferred_label": "Самсон"
 },
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Любовь"
+},
+{
+"id": "person:Delilah",
+"type": "person",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Далида"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Иерусалим"
+},
+{
+"id": "keyterm:PlayTheProstitute",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Блудодействовать"
+},
+{
 "id": "keyterm:Lot",
 "type": "keyterm",
 "confidence": 0.159,
 "match_method": "canonical",
 "preferred_label": "Жребий"
-},
-{
-"id": "keyterm:Woe.2",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "Горе"
 },
 {
 "id": "keyterm:Ardour",
@@ -595,11 +511,88 @@
 "preferred_label": "ревность"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Принуждать к служению"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "слава"
+},
+{
+"id": "group:Ethiopia",
+"type": "group",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Ефиопляне"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "установленный праздник"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Милость"
+},
+{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.159,
 "match_method": "canonical",
 "preferred_label": "Осквернение"
+},
+{
+"id": "keyterm:Woe.2",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Горе"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Приношение"
+},
+{
+"id": "place:Lehi",
+"type": "place",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Лехи"
+},
+{
+"id": "place:Ethiopia",
+"type": "place",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Ефиопия"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "В осаде"
+},
+{
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "Венадад"
 },
 {
 "id": "keyterm:Sin",
@@ -609,74 +602,11 @@
 "preferred_label": "Грешить"
 },
 {
-"id": "realia:LinenStrips",
-"type": "realia",
-"confidence": 0.158,
+"id": "person:David",
+"type": "person",
+"confidence": 0.159,
 "match_method": "canonical",
-"preferred_label": "Покрывала из виссона"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Деньги"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Жертвенник"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Жертвенник"
-},
-{
-"id": "realia:Ephod",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Ефод"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Каменный жертвенник"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Жертвенник скинии"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "дом"
-},
-{
-"id": "realia:GoatHairStrips",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "покрывала из козьей шерсти"
-},
-{
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "Пурпурная ткань"
+"preferred_label": "Давид"
 },
 {
 "id": "realia:Tent",
@@ -686,11 +616,74 @@
 "preferred_label": "Шатер"
 },
 {
-"id": "flora:Cotton",
-"type": "flora",
-"confidence": 0.103,
+"id": "realia:LinenStrips",
+"type": "realia",
+"confidence": 0.158,
 "match_method": "canonical",
-"preferred_label": "Хлопчатник"
+"preferred_label": "Покрывала из виссона"
+},
+{
+"id": "realia:Ephod",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Ефод"
+},
+{
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Жертвенник скинии"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Жертвенник"
+},
+{
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Пурпурная ткань"
+},
+{
+"id": "realia:GoatHairStrips",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "покрывала из козьей шерсти"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "дом"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Жертвенник"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Каменный жертвенник"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "Деньги"
 },
 {
 "id": "realia:Window",
@@ -698,13 +691,6 @@
 "confidence": 0.103,
 "match_method": "canonical",
 "preferred_label": "Окно"
-},
-{
-"id": "realia:Mast",
-"type": "realia",
-"confidence": 0.103,
-"match_method": "canonical",
-"preferred_label": "Мачта"
 },
 {
 "id": "realia:Whip",
@@ -721,32 +707,18 @@
 "preferred_label": "Руль"
 },
 {
-"id": "realia:Anchor",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "Якорь"
-},
-{
-"id": "flora:BalsamTree",
+"id": "flora:Cotton",
 "type": "flora",
-"confidence": 0.099,
+"confidence": 0.103,
 "match_method": "canonical",
-"preferred_label": "Бальзамное дерево"
+"preferred_label": "Хлопчатник"
 },
 {
-"id": "realia:EmbroideredCloth",
+"id": "realia:Mast",
 "type": "realia",
-"confidence": 0.099,
+"confidence": 0.103,
 "match_method": "canonical",
-"preferred_label": "Узорчатая ткань"
-},
-{
-"id": "realia:Thread",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "Нить"
+"preferred_label": "Мачта"
 },
 {
 "id": "realia:Bed",
@@ -756,6 +728,34 @@
 "preferred_label": "постель"
 },
 {
+"id": "realia:ClayJar",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "глиняный кувшин"
+},
+{
+"id": "realia:Anchor",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "Якорь"
+},
+{
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "Повозка"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "Крупный рогатый скот"
+},
+{
 "id": "flora:Flax",
 "type": "flora",
 "confidence": 0.099,
@@ -763,11 +763,25 @@
 "preferred_label": "Лен"
 },
 {
-"id": "realia:ClayJar",
+"id": "realia:Linen",
 "type": "realia",
 "confidence": 0.099,
 "match_method": "canonical",
-"preferred_label": "глиняный кувшин"
+"preferred_label": "Лён"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "Храм"
+},
+{
+"id": "realia:Yoke",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "Ярмо"
 },
 {
 "id": "fauna:Lamb",
@@ -784,13 +798,6 @@
 "preferred_label": "Дикий бык"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "Храм"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.099,
@@ -798,18 +805,11 @@
 "preferred_label": "Корабль"
 },
 {
-"id": "realia:Linen",
+"id": "realia:Thread",
 "type": "realia",
 "confidence": 0.099,
 "match_method": "canonical",
-"preferred_label": "Лён"
-},
-{
-"id": "realia:Yoke",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "Ярмо"
+"preferred_label": "Нить"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -819,18 +819,18 @@
 "preferred_label": "Скиния собрания"
 },
 {
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "Крупный рогатый скот"
-},
-{
-"id": "realia:Wagon",
+"id": "realia:EmbroideredCloth",
 "type": "realia",
 "confidence": 0.099,
 "match_method": "canonical",
-"preferred_label": "Повозка"
+"preferred_label": "Узорчатая ткань"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "Бальзамное дерево"
 }
 ]
 }

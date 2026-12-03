@@ -253,13 +253,6 @@
 "preferred_label": "Лошадь"
 },
 {
-"id": "keyterm:Arrow",
-"type": "keyterm",
-"confidence": 0.2257,
-"match_method": "canonical",
-"preferred_label": "Стрела"
-},
-{
 "id": "person:Job",
 "type": "person",
 "confidence": 0.2257,
@@ -267,46 +260,11 @@
 "preferred_label": "Иов"
 },
 {
-"id": "keyterm:Woe",
+"id": "keyterm:Arrow",
 "type": "keyterm",
-"confidence": 0.1629,
+"confidence": 0.2257,
 "match_method": "canonical",
-"preferred_label": "Горе"
-},
-{
-"id": "place:Ammon",
-"type": "place",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Аммон"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "святой"
-},
-{
-"id": "person:Elisha",
-"type": "person",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Елисей"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Сила"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "Израиль"
+"preferred_label": "Стрела"
 },
 {
 "id": "keyterm:Utterance",
@@ -323,11 +281,11 @@
 "preferred_label": "Страх"
 },
 {
-"id": "place:Gilgal.3",
-"type": "place",
+"id": "keyterm:TheWay",
+"type": "keyterm",
 "confidence": 0.1629,
 "match_method": "canonical",
-"preferred_label": "Галгал"
+"preferred_label": "Путь"
 },
 {
 "id": "keyterm:PronounceInnocent",
@@ -337,6 +295,41 @@
 "preferred_label": "оправдывать"
 },
 {
+"id": "keyterm:Woe",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Горе"
+},
+{
+"id": "place:Ammon",
+"type": "place",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Аммон"
+},
+{
+"id": "place:Gilgal.3",
+"type": "place",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Галгал"
+},
+{
+"id": "person:Elisha",
+"type": "person",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Елисей"
+},
+{
+"id": "keyterm:Strength",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Сила"
+},
+{
 "id": "place:Negeb",
 "type": "place",
 "confidence": 0.1629,
@@ -344,11 +337,18 @@
 "preferred_label": "Негев"
 },
 {
-"id": "keyterm:TheWay",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1629,
 "match_method": "canonical",
-"preferred_label": "Путь"
+"preferred_label": "святой"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "Израиль"
 },
 {
 "id": "flora:Thistle",
@@ -358,11 +358,11 @@
 "preferred_label": "Чертополох"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
+"id": "realia:Arrow",
+"type": "realia",
 "confidence": 0.1029,
 "match_method": "canonical",
-"preferred_label": "Ячмень"
+"preferred_label": "стрела"
 },
 {
 "id": "realia:Plaster",
@@ -372,39 +372,11 @@
 "preferred_label": "известь"
 },
 {
-"id": "realia:Arrow",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "стрела"
-},
-{
-"id": "fauna:Vulture",
-"type": "fauna",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "Гриф"
-},
-{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1029,
 "match_method": "canonical",
 "preferred_label": "Зерно"
-},
-{
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "лук"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "Корабль"
 },
 {
 "id": "realia:Wagon",
@@ -414,11 +386,39 @@
 "preferred_label": "Повозка"
 },
 {
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "лук"
+},
+{
+"id": "fauna:Vulture",
+"type": "fauna",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "Гриф"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "Корабль"
+},
+{
 "id": "realia:RamsHorn",
 "type": "realia",
 "confidence": 0.1029,
 "match_method": "canonical",
 "preferred_label": "Бараний рог"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "Ячмень"
 }
 ]
 }

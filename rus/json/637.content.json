@@ -75,6 +75,13 @@
 "resource": [],
 "acai": [
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.65,
+"match_method": "canonical",
+"preferred_label": "Жертвенник скинии"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.65,
@@ -94,13 +101,6 @@
 "confidence": 0.65,
 "match_method": "canonical",
 "preferred_label": "Каменный жертвенник"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.65,
-"match_method": "canonical",
-"preferred_label": "Жертвенник скинии"
 },
 {
 "id": "deity:Asherah",
@@ -131,6 +131,13 @@
 "preferred_label": "Изображение"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Иуда"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.29,
@@ -145,11 +152,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "deity:Baal",
+"type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
-"preferred_label": "Иуда"
+"preferred_label": "Ваал"
 },
 {
 "id": "person:Israel",
@@ -157,13 +164,6 @@
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "Израиль"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Ваал"
 },
 {
 "id": "realia:HighPlace",
@@ -187,18 +187,11 @@
 "preferred_label": "изваяние"
 },
 {
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Кедрон"
-},
-{
-"id": "keyterm:Instruction",
+"id": "keyterm:Destroy",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "Наставление"
+"preferred_label": "Уничтожать"
 },
 {
 "id": "keyterm:Forgive",
@@ -208,18 +201,25 @@
 "preferred_label": "Прощать"
 },
 {
-"id": "keyterm:Destroy",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Уничтожать"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "ревность"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Наставление"
+},
+{
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Кедрон"
 },
 {
 "id": "keyterm:Sin",

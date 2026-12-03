@@ -297,13 +297,6 @@
 "preferred_label": "Авдемелех"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.285,
-"match_method": "canonical",
-"preferred_label": "дом"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.285,
@@ -318,18 +311,18 @@
 "preferred_label": "Виноградная лоза"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.285,
+"match_method": "canonical",
+"preferred_label": "дом"
+},
+{
 "id": "person:Benaiah",
 "type": "person",
 "confidence": 0.2275,
 "match_method": "canonical",
 "preferred_label": "Ванея"
-},
-{
-"id": "person:Jehoiada",
-"type": "person",
-"confidence": 0.2275,
-"match_method": "canonical",
-"preferred_label": "Иодай"
 },
 {
 "id": "place:Kabzeel",
@@ -339,11 +332,11 @@
 "preferred_label": "Кавцеил"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.2238,
+"id": "person:Jehoiada",
+"type": "person",
+"confidence": 0.2275,
 "match_method": "canonical",
-"preferred_label": "Деньги"
+"preferred_label": "Иодай"
 },
 {
 "id": "fauna:Lion",
@@ -353,25 +346,18 @@
 "preferred_label": "Лев"
 },
 {
-"id": "person:Nethaniah",
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.2238,
+"match_method": "canonical",
+"preferred_label": "Деньги"
+},
+{
+"id": "person:Reuben",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "Нефания"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Филистимляне"
-},
-{
-"id": "group:Ethiopia",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Ефиопляне"
+"preferred_label": "Рувим"
 },
 {
 "id": "person:Ishmael.2",
@@ -381,32 +367,11 @@
 "preferred_label": "Исмаил"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
+"id": "group:Ethiopia",
+"type": "group",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "Езекия"
-},
-{
-"id": "place:Ethiopia",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Ефиопия"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Моав"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Израиль"
+"preferred_label": "Ефиопляне"
 },
 {
 "id": "place:Philistine",
@@ -430,6 +395,41 @@
 "preferred_label": "Ассирия"
 },
 {
+"id": "person:Nethaniah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Нефания"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Филистимляне"
+},
+{
+"id": "place:Ethiopia",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Ефиопия"
+},
+{
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Моав"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Езекия"
+},
+{
 "id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.2225,
@@ -437,25 +437,11 @@
 "preferred_label": "Иосиф"
 },
 {
-"id": "person:Reuben",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "Рувим"
-},
-{
-"id": "place:Beth-eked",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "Беф-Екед"
-},
-{
-"id": "place:BenjaminGate",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "Вениаминовы ворота"
+"preferred_label": "Израиль"
 },
 {
 "id": "person:Hammelech",
@@ -465,6 +451,13 @@
 "preferred_label": "Гаммелех"
 },
 {
+"id": "person:Malchiah",
+"type": "person",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "Малхия"
+},
+{
 "id": "place:Secu",
 "type": "place",
 "confidence": 0.1663,
@@ -472,11 +465,18 @@
 "preferred_label": "Сефу"
 },
 {
-"id": "person:Malchiah",
-"type": "person",
+"id": "place:BenjaminGate",
+"type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "Малхия"
+"preferred_label": "Вениаминовы ворота"
+},
+{
+"id": "place:Beth-eked",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "Беф-Екед"
 },
 {
 "id": "flora:Fig",
@@ -493,81 +493,11 @@
 "preferred_label": "Масличное дерево"
 },
 {
-"id": "group:Midian",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Мадианитяне"
-},
-{
-"id": "person:Gedaliah.2",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Годолия"
-},
-{
-"id": "person:Baasha",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Вааса"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Лишать владения"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Измаил"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Самуил"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Любовь"
-},
-{
-"id": "group:Ishmael",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Измаильтяне"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
 "preferred_label": "Страх"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Египет"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Шефела"
 },
 {
 "id": "person:Asa",
@@ -577,25 +507,53 @@
 "preferred_label": "Аса"
 },
 {
-"id": "keyterm:LeanOn",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "Упование"
+"preferred_label": "Завет"
 },
 {
-"id": "keyterm:Pure",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "чистый"
+"preferred_label": "Любовь"
 },
 {
-"id": "place:Naioth",
+"id": "place:Shephelah",
 "type": "place",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "Наваф"
+"preferred_label": "Шефела"
+},
+{
+"id": "group:Ishmael",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Измаильтяне"
+},
+{
+"id": "person:Gedaliah.2",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Годолия"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Самуил"
+},
+{
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Измаил"
 },
 {
 "id": "keyterm:Defilement",
@@ -605,11 +563,18 @@
 "preferred_label": "Осквернение"
 },
 {
-"id": "place:Midian",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "Мадиам"
+"preferred_label": "Лишать владения"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "чистый"
 },
 {
 "id": "place:Ramah",
@@ -619,11 +584,81 @@
 "preferred_label": "Рама"
 },
 {
-"id": "keyterm:Covenant",
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Египет"
+},
+{
+"id": "person:Baasha",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Вааса"
+},
+{
+"id": "keyterm:LeanOn",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "Завет"
+"preferred_label": "Упование"
+},
+{
+"id": "place:Naioth",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Наваф"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Мадиам"
+},
+{
+"id": "group:Midian",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Мадианитяне"
+},
+{
+"id": "realia:Tower",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "Башня"
+},
+{
+"id": "realia:ClayJar",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "глиняный кувшин"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "Крупный рогатый скот"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "Осел"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "Гиена"
 },
 {
 "id": "fauna:Bear",
@@ -640,46 +675,11 @@
 "preferred_label": "Шакал"
 },
 {
-"id": "realia:ClayJar",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "глиняный кувшин"
-},
-{
 "id": "flora:Thistle",
 "type": "flora",
 "confidence": 0.1013,
 "match_method": "canonical",
 "preferred_label": "Чертополох"
-},
-{
-"id": "realia:Tower",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "Башня"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "Гиена"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "Крупный рогатый скот"
-},
-{
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "Осел"
 }
 ]
 }

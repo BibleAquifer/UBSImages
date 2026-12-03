@@ -137,11 +137,18 @@
 "preferred_label": "Израиль"
 },
 {
-"id": "person:Amaziah",
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Амасия"
+"preferred_label": "Иуда"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Иоас"
 },
 {
 "id": "group:Judah",
@@ -158,18 +165,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Amaziah",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
-"id": "person:Joash.4",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Иоас"
+"preferred_label": "Амасия"
 },
 {
 "id": "place:Lebanon",
@@ -193,13 +193,6 @@
 "preferred_label": "Кедр"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "Галилейское море"
-},
-{
 "id": "person:Andrew",
 "type": "person",
 "confidence": 0.1861,
@@ -207,25 +200,11 @@
 "preferred_label": "Андрей"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Зевей"
-},
-{
-"id": "place:Memphis",
+"id": "place:GalileeSea",
 "type": "place",
-"confidence": 0.175,
+"confidence": 0.1861,
 "match_method": "canonical",
-"preferred_label": "Мемфис"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Глупый"
+"preferred_label": "Галилейское море"
 },
 {
 "id": "person:Peter",
@@ -235,11 +214,18 @@
 "preferred_label": "Пётр"
 },
 {
-"id": "person:Zalmunna",
-"type": "person",
+"id": "place:Memphis",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Салман"
+"preferred_label": "Мемфис"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Непорочный"
 },
 {
 "id": "keyterm:Saying",
@@ -249,18 +235,25 @@
 "preferred_label": "Притча"
 },
 {
-"id": "keyterm:Dispossess",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Лишать владения"
+"preferred_label": "Подвергать испытанию"
 },
 {
-"id": "place:Egypt",
+"id": "person:Zalmunna",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Салман"
+},
+{
+"id": "place:Succoth",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Египет"
+"preferred_label": "Сокхоф"
 },
 {
 "id": "keyterm:Bless",
@@ -277,32 +270,18 @@
 "preferred_label": "Гедеон"
 },
 {
-"id": "place:Succoth",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Лишать владения"
+},
+{
+"id": "place:Egypt",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Сокхоф"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Непорочный"
-},
-{
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Подвергать испытанию"
-},
-{
-"id": "person:Job",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Иов"
+"preferred_label": "Египет"
 },
 {
 "id": "person:Jesus.2",
@@ -312,18 +291,39 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.115,
+"id": "person:Job",
+"type": "person",
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Ячмень"
+"preferred_label": "Иов"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Глупый"
+},
+{
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Зевей"
+},
+{
+"id": "realia:Pit",
+"type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "Страус"
+"preferred_label": "яма"
+},
+{
+"id": "realia:CastingNet",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "закидная сеть"
 },
 {
 "id": "fauna:Fish",
@@ -333,27 +333,6 @@
 "preferred_label": "Рыба"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Шакал"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Деньги"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Терновник"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.115,
@@ -361,11 +340,25 @@
 "preferred_label": "Пшеница"
 },
 {
-"id": "realia:CastingNet",
-"type": "realia",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "закидная сеть"
+"preferred_label": "Сова"
+},
+{
+"id": "flora:Weed",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Плевел"
+},
+{
+"id": "fauna:Ostrich",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Страус"
 },
 {
 "id": "flora:Lily",
@@ -382,6 +375,20 @@
 "preferred_label": "Корабль"
 },
 {
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Терновник"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Шакал"
+},
+{
 "id": "flora:Sandalwood",
 "type": "flora",
 "confidence": 0.115,
@@ -389,25 +396,18 @@
 "preferred_label": "Сандаловое дерево"
 },
 {
-"id": "flora:Weed",
+"id": "flora:Barley",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "Плевел"
+"preferred_label": "Ячмень"
 },
 {
-"id": "fauna:Owl",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Сова"
-},
-{
-"id": "realia:Pit",
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "яма"
+"preferred_label": "Деньги"
 }
 ]
 }

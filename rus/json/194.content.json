@@ -71,18 +71,18 @@
 "preferred_label": "Галаад"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Израиль"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "Египет"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "Израиль"
 },
 {
 "id": "flora:Ladanum",
@@ -113,6 +113,13 @@
 "preferred_label": "Миниф"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Иуда"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.2143,
@@ -120,11 +127,25 @@
 "preferred_label": "колено Иудино"
 },
 {
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Измаил"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Приношение"
 },
 {
 "id": "person:Moses",
@@ -141,60 +162,11 @@
 "preferred_label": "Вавилон"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Приношение"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Измаил"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
 "id": "fauna:Onycha",
 "type": "fauna",
 "confidence": 0.1829,
 "match_method": "canonical",
 "preferred_label": "Ониха"
-},
-{
-"id": "flora:Almond",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "Миндаль"
-},
-{
-"id": "flora:PistachioNuts",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "Фисташки"
-},
-{
-"id": "flora:Frankincense",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "Ладан"
-},
-{
-"id": "flora:Fennel",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "Фенхель"
 },
 {
 "id": "flora:Millet",
@@ -204,11 +176,32 @@
 "preferred_label": "Просо"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1543,
+"id": "flora:PistachioNuts",
+"type": "flora",
+"confidence": 0.1829,
 "match_method": "canonical",
-"preferred_label": "Верблюд"
+"preferred_label": "Фисташки"
+},
+{
+"id": "flora:Almond",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "Миндаль"
+},
+{
+"id": "flora:Fennel",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "Фенхель"
+},
+{
+"id": "flora:Frankincense",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "Ладан"
 },
 {
 "id": "flora:Wheat",
@@ -218,11 +211,18 @@
 "preferred_label": "Пшеница"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:AnointingOil",
+"type": "realia",
 "confidence": 0.1543,
 "match_method": "canonical",
-"preferred_label": "Теревинф"
+"preferred_label": "Елей помазания"
+},
+{
+"id": "fauna:Camel",
+"type": "fauna",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "Верблюд"
 },
 {
 "id": "realia:OliveOil",
@@ -232,11 +232,11 @@
 "preferred_label": "Оливковое масло"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
+"id": "flora:Terebinth",
+"type": "flora",
 "confidence": 0.1543,
 "match_method": "canonical",
-"preferred_label": "Елей помазания"
+"preferred_label": "Теревинф"
 }
 ]
 }

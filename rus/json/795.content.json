@@ -147,32 +147,11 @@
 "preferred_label": "Дагон"
 },
 {
-"id": "realia:Window",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Окно"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "Трость"
-},
-{
-"id": "realia:Reed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Трость"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Трость измерения"
 },
 {
 "id": "realia:Doorpost",
@@ -182,25 +161,32 @@
 "preferred_label": "Дверной косяк"
 },
 {
+"id": "realia:Window",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Окно"
+},
+{
+"id": "realia:MeasuringReed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Трость измерения"
+},
+{
+"id": "realia:Reed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Трость"
+},
+{
 "id": "place:Tirzah",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "Фирца"
-},
-{
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "назначать"
-},
-{
-"id": "place:Ashdod",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Азот"
 },
 {
 "id": "keyterm:Deceit",
@@ -210,32 +196,18 @@
 "preferred_label": "Обман"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Приношение"
-},
-{
-"id": "person:Jeroboam",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Иеровоам"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Израиль"
-},
-{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Ковчег завета"
+},
+{
+"id": "place:Ashdod",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Азот"
 },
 {
 "id": "keyterm:Defilement",
@@ -245,6 +217,34 @@
 "preferred_label": "Осквернение"
 },
 {
+"id": "person:Jeroboam",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Иеровоам"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Приношение"
+},
+{
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "назначать"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Израиль"
+},
+{
 "id": "fauna:Owl.3",
 "type": "fauna",
 "confidence": 0.1333,
@@ -252,60 +252,11 @@
 "preferred_label": "Сова"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Ковчег Завета"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Коза"
-},
-{
-"id": "realia:Capital",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Капитель"
-},
-{
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "локоть"
-},
-{
-"id": "realia:WritingCase",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Прибор писца"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Жертвенник"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Жертвенник"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Каменный жертвенник"
+"preferred_label": "Стадо"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -315,11 +266,25 @@
 "preferred_label": "Жертвенник скинии"
 },
 {
-"id": "realia:Linen",
+"id": "realia:Capital",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Лён"
+"preferred_label": "Капитель"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Жертвенник"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Коза"
 },
 {
 "id": "fauna:Jackdaw",
@@ -329,6 +294,13 @@
 "preferred_label": "Галка"
 },
 {
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "локоть"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.12,
@@ -336,11 +308,39 @@
 "preferred_label": "Ворон"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Altar",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Стадо"
+"preferred_label": "Жертвенник"
+},
+{
+"id": "realia:Linen",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Лён"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Каменный жертвенник"
+},
+{
+"id": "realia:WritingCase",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Прибор писца"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Ковчег Завета"
 }
 ]
 }

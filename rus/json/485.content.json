@@ -871,13 +871,6 @@
 "preferred_label": "Трость"
 },
 {
-"id": "realia:Entrance",
-"type": "realia",
-"confidence": 0.3226,
-"match_method": "canonical",
-"preferred_label": "Вход"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.3226,
@@ -885,11 +878,11 @@
 "preferred_label": "Трость"
 },
 {
-"id": "realia:TempleAltar",
+"id": "realia:Entrance",
 "type": "realia",
-"confidence": 0.319,
+"confidence": 0.3226,
 "match_method": "canonical",
-"preferred_label": "Жертвенник"
+"preferred_label": "Вход"
 },
 {
 "id": "realia:PerimiterCurtain",
@@ -897,6 +890,13 @@
 "confidence": 0.319,
 "match_method": "canonical",
 "preferred_label": "завеса двора"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.319,
+"match_method": "canonical",
+"preferred_label": "Жертвенник"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -969,6 +969,13 @@
 "preferred_label": "Святое Святых"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2598,
+"match_method": "canonical",
+"preferred_label": "Израиль"
+},
+{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.2598,
@@ -990,25 +997,11 @@
 "preferred_label": "чистый"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2598,
-"match_method": "canonical",
-"preferred_label": "Израиль"
-},
-{
 "id": "realia:Room",
 "type": "realia",
 "confidence": 0.2545,
 "match_method": "canonical",
 "preferred_label": "Комната"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.253,
-"match_method": "canonical",
-"preferred_label": "Кедр"
 },
 {
 "id": "realia:Spindle",
@@ -1018,18 +1011,18 @@
 "preferred_label": "Веретено"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.253,
+"match_method": "canonical",
+"preferred_label": "Кедр"
+},
+{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.253,
 "match_method": "canonical",
 "preferred_label": "Окно"
-},
-{
-"id": "place:EphraimGate",
-"type": "place",
-"confidence": 0.2094,
-"match_method": "canonical",
-"preferred_label": "Ефремовы ворота"
 },
 {
 "id": "place:CornerGate",
@@ -1039,18 +1032,25 @@
 "preferred_label": "Угольные ворота"
 },
 {
+"id": "place:EphraimGate",
+"type": "place",
+"confidence": 0.2094,
+"match_method": "canonical",
+"preferred_label": "Ефремовы ворота"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.208,
+"match_method": "canonical",
+"preferred_label": "Иоас"
+},
+{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.208,
 "match_method": "canonical",
 "preferred_label": "Ковчег завета"
-},
-{
-"id": "person:Joash.3",
-"type": "person",
-"confidence": 0.208,
-"match_method": "canonical",
-"preferred_label": "Иоас"
 }
 ]
 }
