@@ -242,6 +242,13 @@
 "preferred_label": "poste sagrado"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.4025,
+"match_method": "canonical",
+"preferred_label": "altar del tabernáculo"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.4025,
@@ -261,13 +268,6 @@
 "confidence": 0.4025,
 "match_method": "canonical",
 "preferred_label": "altar de piedra"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.4025,
-"match_method": "canonical",
-"preferred_label": "altar del tabernáculo"
 },
 {
 "id": "flora:Pine",
@@ -305,18 +305,18 @@
 "preferred_label": "lugar alto"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2281,
-"match_method": "canonical",
-"preferred_label": "Moisés"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.2281,
 "match_method": "canonical",
 "preferred_label": "Egipto"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2281,
+"match_method": "canonical",
+"preferred_label": "Moisés"
 },
 {
 "id": "realia:AnointingOil",
@@ -354,116 +354,11 @@
 "preferred_label": "aceite de oliva"
 },
 {
-"id": "person:Rachel",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Raquel"
-},
-{
-"id": "group:Ephraim",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "tribu de Efraín"
-},
-{
-"id": "person:Ephraim",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Efraín"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "tribu de Judá"
-},
-{
-"id": "group:Manasseh",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "tribu de Manasés"
-},
-{
-"id": "person:Benjamin",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Benjamín"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "ofrenda"
-},
-{
-"id": "person:Manasseh",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Manasés"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Betel"
-},
-{
-"id": "deity:Teraphim",
-"type": "deity",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "terafines"
-},
-{
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "sacrificio de comunión"
-},
-{
-"id": "keyterm:Witness",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "testimonio"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Judá"
-},
-{
 "id": "person:Laban",
 "type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
 "preferred_label": "Labán"
-},
-{
-"id": "person:Absalom",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Absalón"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "obligar a servir"
 },
 {
 "id": "person:Asa",
@@ -473,6 +368,20 @@
 "preferred_label": "Asa"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Judá"
+},
+{
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "sacrificio de comunión"
+},
+{
 "id": "keyterm:Idol",
 "type": "keyterm",
 "confidence": 0.1641,
@@ -480,25 +389,46 @@
 "preferred_label": "ídolo"
 },
 {
-"id": "keyterm:Vow",
-"type": "keyterm",
+"id": "person:Absalom",
+"type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "hacer un voto"
+"preferred_label": "Absalón"
 },
 {
-"id": "group:Benjamin",
+"id": "deity:Teraphim",
+"type": "deity",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "terafines"
+},
+{
+"id": "person:Manasseh",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Manasés"
+},
+{
+"id": "group:Judah",
 "type": "group",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "tribu de Benjamín"
+"preferred_label": "tribu de Judá"
 },
 {
-"id": "place:On",
-"type": "place",
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "On"
+"preferred_label": "obligar a servir"
+},
+{
+"id": "group:Manasseh",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "tribu de Manasés"
 },
 {
 "id": "keyterm:Smear",
@@ -508,11 +438,74 @@
 "preferred_label": "untar"
 },
 {
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.1041,
+"id": "person:Ephraim",
+"type": "person",
+"confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "imagen"
+"preferred_label": "Efraín"
+},
+{
+"id": "place:On",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "On"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Benjamín"
+},
+{
+"id": "keyterm:Vow",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "hacer un voto"
+},
+{
+"id": "person:Rachel",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Raquel"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "ofrenda"
+},
+{
+"id": "group:Ephraim",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "tribu de Efraín"
+},
+{
+"id": "keyterm:Witness",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "testimonio"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Betel"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "tribu de Benjamín"
 },
 {
 "id": "realia:Ephod",
@@ -520,6 +513,27 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "efod"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "caballo"
+},
+{
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "imagen"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "serpiente"
 },
 {
 "id": "flora:Vine",
@@ -534,20 +548,6 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "ídolos domésticos"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "caballo"
-},
-{
-"id": "fauna:Snake",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "serpiente"
 },
 {
 "id": "realia:Wine",

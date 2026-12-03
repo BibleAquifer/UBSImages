@@ -101,20 +101,6 @@
 "preferred_label": "Israel"
 },
 {
-"id": "person:Amaziah",
-"type": "person",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Amasías"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "tribu de Judá"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.275,
@@ -127,6 +113,20 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Joás"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "tribu de Judá"
+},
+{
+"id": "person:Amaziah",
+"type": "person",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Amasías"
 },
 {
 "id": "place:Lebanon",
@@ -150,13 +150,6 @@
 "preferred_label": "cedro"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Zeba"
-},
-{
 "id": "place:Memphis",
 "type": "place",
 "confidence": 0.1875,
@@ -164,18 +157,18 @@
 "preferred_label": "Menfis"
 },
 {
-"id": "keyterm:Stupid",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "insensato"
+"preferred_label": "íntegro"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Saying",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "Jehová"
+"preferred_label": "proverbio"
 },
 {
 "id": "person:Zalmunna",
@@ -185,11 +178,25 @@
 "preferred_label": "Zalmuna"
 },
 {
-"id": "keyterm:Saying",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "proverbio"
+"preferred_label": "Jehová"
+},
+{
+"id": "place:Succoth",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Sucot"
+},
+{
+"id": "person:Gideon",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Gedeón"
 },
 {
 "id": "keyterm:Dispossess",
@@ -206,27 +213,6 @@
 "preferred_label": "Egipto"
 },
 {
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Gedeón"
-},
-{
-"id": "place:Succoth",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Sucot"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "íntegro"
-},
-{
 "id": "person:Job",
 "type": "person",
 "confidence": 0.1875,
@@ -234,39 +220,25 @@
 "preferred_label": "Job"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1275,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "cebada"
+"preferred_label": "insensato"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "avestruz"
+"preferred_label": "Zeba"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "chacal"
-},
-{
-"id": "realia:Money",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "dinero"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "zarza"
+"preferred_label": "foso"
 },
 {
 "id": "flora:Wheat",
@@ -276,18 +248,11 @@
 "preferred_label": "trigo"
 },
 {
-"id": "flora:Lily",
-"type": "flora",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "lirio"
-},
-{
-"id": "flora:Sandalwood",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "sándalo"
+"preferred_label": "búho"
 },
 {
 "id": "flora:Weed",
@@ -297,18 +262,53 @@
 "preferred_label": "cizaña"
 },
 {
-"id": "fauna:Owl",
+"id": "fauna:Ostrich",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "búho"
+"preferred_label": "avestruz"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "lirio"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "zarza"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "chacal"
+},
+{
+"id": "flora:Sandalwood",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "sándalo"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "cebada"
+},
+{
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "foso"
+"preferred_label": "dinero"
 }
 ]
 }

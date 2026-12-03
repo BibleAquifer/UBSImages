@@ -297,13 +297,6 @@
 "preferred_label": "Ebed-melec"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.285,
-"match_method": "canonical",
-"preferred_label": "casa"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.285,
@@ -318,18 +311,18 @@
 "preferred_label": "vid"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.285,
+"match_method": "canonical",
+"preferred_label": "casa"
+},
+{
 "id": "person:Benaiah",
 "type": "person",
 "confidence": 0.2275,
 "match_method": "canonical",
 "preferred_label": "Benaías"
-},
-{
-"id": "person:Jehoiada",
-"type": "person",
-"confidence": 0.2275,
-"match_method": "canonical",
-"preferred_label": "Joiada"
 },
 {
 "id": "place:Kabzeel",
@@ -339,11 +332,11 @@
 "preferred_label": "Cabseel"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.2238,
+"id": "person:Jehoiada",
+"type": "person",
+"confidence": 0.2275,
 "match_method": "canonical",
-"preferred_label": "dinero"
+"preferred_label": "Joiada"
 },
 {
 "id": "fauna:Lion",
@@ -353,25 +346,18 @@
 "preferred_label": "león"
 },
 {
-"id": "person:Nethaniah",
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.2238,
+"match_method": "canonical",
+"preferred_label": "dinero"
+},
+{
+"id": "person:Reuben",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "Netanías"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "filisteos"
-},
-{
-"id": "group:Ethiopia",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "etíope"
+"preferred_label": "Rubén"
 },
 {
 "id": "person:Ishmael.2",
@@ -381,32 +367,11 @@
 "preferred_label": "Ismael"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
+"id": "group:Ethiopia",
+"type": "group",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "Ezequías"
-},
-{
-"id": "place:Ethiopia",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Etiopía"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Moab"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "etíope"
 },
 {
 "id": "place:Philistine",
@@ -430,6 +395,41 @@
 "preferred_label": "Asiria"
 },
 {
+"id": "person:Nethaniah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Netanías"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "filisteos"
+},
+{
+"id": "place:Ethiopia",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Etiopía"
+},
+{
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Moab"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "Ezequías"
+},
+{
 "id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.2225,
@@ -437,25 +437,11 @@
 "preferred_label": "José"
 },
 {
-"id": "person:Reuben",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "Rubén"
-},
-{
-"id": "place:Beth-eked",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "Bet-équed"
-},
-{
-"id": "place:BenjaminGate",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "Puerta de Benjamín"
+"preferred_label": "Israel"
 },
 {
 "id": "person:Hammelech",
@@ -465,6 +451,13 @@
 "preferred_label": "Hamelec"
 },
 {
+"id": "person:Malchiah",
+"type": "person",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "Malquías"
+},
+{
 "id": "place:Secu",
 "type": "place",
 "confidence": 0.1663,
@@ -472,11 +465,18 @@
 "preferred_label": "Secú"
 },
 {
-"id": "person:Malchiah",
-"type": "person",
+"id": "place:BenjaminGate",
+"type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "Malquías"
+"preferred_label": "Puerta de Benjamín"
+},
+{
+"id": "place:Beth-eked",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "Bet-équed"
 },
 {
 "id": "flora:Fig",
@@ -493,81 +493,11 @@
 "preferred_label": "olivo"
 },
 {
-"id": "group:Midian",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "madianitas"
-},
-{
-"id": "person:Gedaliah.2",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Gedalías"
-},
-{
-"id": "person:Baasha",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Baasa"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "desposeer"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Ismael"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Samuel"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "group:Ishmael",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "ismaelitas"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
 "preferred_label": "temor"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Egipto"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "Sefela"
 },
 {
 "id": "person:Asa",
@@ -577,25 +507,53 @@
 "preferred_label": "Asa"
 },
 {
-"id": "keyterm:LeanOn",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "confiar"
+"preferred_label": "pacto"
 },
 {
-"id": "keyterm:Pure",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "puro"
+"preferred_label": "amor"
 },
 {
-"id": "place:Naioth",
+"id": "place:Shephelah",
 "type": "place",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "Nayot"
+"preferred_label": "Sefela"
+},
+{
+"id": "group:Ishmael",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "ismaelitas"
+},
+{
+"id": "person:Gedaliah.2",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Gedalías"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Samuel"
+},
+{
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Ismael"
 },
 {
 "id": "keyterm:Defilement",
@@ -605,11 +563,18 @@
 "preferred_label": "contaminación"
 },
 {
-"id": "place:Midian",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "Madián"
+"preferred_label": "desposeer"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "puro"
 },
 {
 "id": "place:Ramah",
@@ -619,11 +584,81 @@
 "preferred_label": "Ramá"
 },
 {
-"id": "keyterm:Covenant",
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Egipto"
+},
+{
+"id": "person:Baasha",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Baasa"
+},
+{
+"id": "keyterm:LeanOn",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "pacto"
+"preferred_label": "confiar"
+},
+{
+"id": "place:Naioth",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Nayot"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "Madián"
+},
+{
+"id": "group:Midian",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "madianitas"
+},
+{
+"id": "realia:Tower",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "torre"
+},
+{
+"id": "realia:ClayJar",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "cántaro de barro"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "ganado vacuno"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "asno"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "hiena"
 },
 {
 "id": "fauna:Bear",
@@ -640,46 +675,11 @@
 "preferred_label": "chacal"
 },
 {
-"id": "realia:ClayJar",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "cántaro de barro"
-},
-{
 "id": "flora:Thistle",
 "type": "flora",
 "confidence": 0.1013,
 "match_method": "canonical",
 "preferred_label": "cardo"
-},
-{
-"id": "realia:Tower",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "torre"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "hiena"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "ganado vacuno"
-},
-{
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "asno"
 }
 ]
 }

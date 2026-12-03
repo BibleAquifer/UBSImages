@@ -154,6 +154,13 @@
 "preferred_label": "Pablo"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3114,
+"match_method": "canonical",
+"preferred_label": "Jesús"
+},
+{
 "id": "group:Pharisee",
 "type": "group",
 "confidence": 0.3114,
@@ -161,11 +168,11 @@
 "preferred_label": "fariseos"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3114,
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.2409,
 "match_method": "canonical",
-"preferred_label": "Jesús"
+"preferred_label": "dar testimonio"
 },
 {
 "id": "keyterm:Name",
@@ -180,13 +187,6 @@
 "confidence": 0.2409,
 "match_method": "canonical",
 "preferred_label": "judío"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "dar testimonio"
 },
 {
 "id": "realia:Synagogue",
@@ -217,34 +217,6 @@
 "preferred_label": "caso judicial"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "juicio"
-},
-{
-"id": "keyterm:Decision",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "decisión"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "decidir"
-},
-{
-"id": "keyterm:Conscience",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "conciencia"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1705,
@@ -252,25 +224,18 @@
 "preferred_label": "símbolo"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Jehová"
-},
-{
-"id": "keyterm:SomethingDefinite",
+"id": "keyterm:UnrighteousAct",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "algo seguro"
+"preferred_label": "acto de injusticia"
 },
 {
-"id": "keyterm:Live.3",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "andar"
+"preferred_label": "juicio"
 },
 {
 "id": "keyterm:AskFor",
@@ -280,32 +245,25 @@
 "preferred_label": "rogar"
 },
 {
-"id": "place:Hell",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "infierno"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "person:Pilate",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Pilato"
-},
-{
-"id": "keyterm:Hope",
+"id": "keyterm:Decision",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "esperanza"
+"preferred_label": "decisión"
+},
+{
+"id": "keyterm:SomethingDefinite",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "algo seguro"
+},
+{
+"id": "group:Sadducee",
+"type": "group",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "saduceos"
 },
 {
 "id": "keyterm:Resurrection",
@@ -322,18 +280,60 @@
 "preferred_label": "bueno"
 },
 {
-"id": "keyterm:UnrighteousAct",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Jehová"
+},
+{
+"id": "keyterm:Conscience",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "acto de injusticia"
+"preferred_label": "conciencia"
 },
 {
-"id": "group:Sadducee",
-"type": "group",
+"id": "keyterm:Live.3",
+"type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "saduceos"
+"preferred_label": "andar"
+},
+{
+"id": "place:Hell",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "infierno"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "esperanza"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "decidir"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Pilate",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Pilato"
 },
 {
 "id": "deity:Angel",
