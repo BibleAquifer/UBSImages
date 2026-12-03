@@ -152,25 +152,18 @@
 "preferred_label": "Malaikat"
 },
 {
-"id": "deity:ThirdLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "Makhluk Ketiga"
-},
-{
-"id": "deity:SecondLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "Makhluk Kedua"
-},
-{
 "id": "deity:FirstLivingCreature",
 "type": "deity",
 "confidence": 0.2765,
 "match_method": "canonical",
 "preferred_label": "Makhluk Pertama"
+},
+{
+"id": "deity:ThirdLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
+"match_method": "canonical",
+"preferred_label": "Makhluk Ketiga"
 },
 {
 "id": "deity:FourthLivingCreature",
@@ -180,18 +173,11 @@
 "preferred_label": "Makhluk Keempat"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2529,
+"id": "deity:SecondLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
 "match_method": "canonical",
-"preferred_label": "kudus"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "kehidupan"
+"preferred_label": "Makhluk Kedua"
 },
 {
 "id": "keyterm:Always",
@@ -208,6 +194,20 @@
 "preferred_label": "sesungguhnya!"
 },
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "kehidupan"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "kudus"
+},
+{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1929,
@@ -215,11 +215,32 @@
 "preferred_label": "pinggan"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "kemuliaan"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "roh"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "menebus"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Suara Tanpa Rupa"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -236,34 +257,6 @@
 "preferred_label": "berdoa"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "roh"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "kemuliaan"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Suara Tanpa Rupa"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "dinar"
-},
-{
 "id": "realia:Balance",
 "type": "realia",
 "confidence": 0.1282,
@@ -278,53 +271,11 @@
 "preferred_label": "cupak"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "jelai"
-},
-{
-"id": "fauna:Vulture",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "burung nasar"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "gandum"
-},
-{
-"id": "realia:Incense",
+"id": "realia:Denarius",
 "type": "realia",
-"confidence": 0.1165,
+"confidence": 0.1282,
 "match_method": "canonical",
-"preferred_label": "ukupan"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "kecapi"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "lembu sapi"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "minyak zaitun"
+"preferred_label": "dinar"
 },
 {
 "id": "fauna:Lion",
@@ -341,6 +292,27 @@
 "preferred_label": "kuda"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "gandum"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "lembu sapi"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "kecapi"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
@@ -348,11 +320,39 @@
 "preferred_label": "gulungan kitab"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "ukupan"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "anggur"
+},
+{
+"id": "fauna:Vulture",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "burung nasar"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "minyak zaitun"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "jelai"
 }
 ]
 }

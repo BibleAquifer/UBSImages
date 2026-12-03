@@ -71,18 +71,18 @@
 "preferred_label": "Gilead"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "Mesir"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "Israel"
 },
 {
 "id": "flora:Ladanum",
@@ -113,6 +113,13 @@
 "preferred_label": "Minit"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Yehuda"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.2143,
@@ -120,11 +127,25 @@
 "preferred_label": "Suku Yehuda"
 },
 {
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Ismael"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "TUHAN"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "persembahan"
 },
 {
 "id": "person:Moses",
@@ -141,60 +162,11 @@
 "preferred_label": "Babel"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "persembahan"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Ismael"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Yehuda"
-},
-{
 "id": "fauna:Onycha",
 "type": "fauna",
 "confidence": 0.1829,
 "match_method": "canonical",
 "preferred_label": "kulit lokan"
-},
-{
-"id": "flora:Almond",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "badam"
-},
-{
-"id": "flora:PistachioNuts",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "kacang pistacio"
-},
-{
-"id": "flora:Frankincense",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "kemenyan"
-},
-{
-"id": "flora:Fennel",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "adas pedas"
 },
 {
 "id": "flora:Millet",
@@ -204,11 +176,32 @@
 "preferred_label": "sekoi"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1543,
+"id": "flora:PistachioNuts",
+"type": "flora",
+"confidence": 0.1829,
 "match_method": "canonical",
-"preferred_label": "unta"
+"preferred_label": "kacang pistacio"
+},
+{
+"id": "flora:Almond",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "badam"
+},
+{
+"id": "flora:Fennel",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "adas pedas"
+},
+{
+"id": "flora:Frankincense",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "kemenyan"
 },
 {
 "id": "flora:Wheat",
@@ -218,11 +211,18 @@
 "preferred_label": "gandum"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:AnointingOil",
+"type": "realia",
 "confidence": 0.1543,
 "match_method": "canonical",
-"preferred_label": "tarbantin"
+"preferred_label": "Minyak urapan"
+},
+{
+"id": "fauna:Camel",
+"type": "fauna",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "unta"
 },
 {
 "id": "realia:OliveOil",
@@ -232,11 +232,11 @@
 "preferred_label": "minyak zaitun"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
+"id": "flora:Terebinth",
+"type": "flora",
 "confidence": 0.1543,
 "match_method": "canonical",
-"preferred_label": "Minyak urapan"
+"preferred_label": "tarbantin"
 }
 ]
 }

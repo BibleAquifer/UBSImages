@@ -199,6 +199,13 @@
 "preferred_label": "lembu sapi"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.3092,
+"match_method": "canonical",
+"preferred_label": "kawanan domba"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.3092,
@@ -213,11 +220,11 @@
 "preferred_label": "pokok anggur"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.3092,
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "kawanan domba"
+"preferred_label": "memberkati"
 },
 {
 "id": "keyterm:Swear",
@@ -234,13 +241,6 @@
 "preferred_label": "Israel"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "memberkati"
-},
-{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1823,
@@ -248,18 +248,11 @@
 "preferred_label": "biji-bijian"
 },
 {
-"id": "keyterm:LandFlowingOfMilkAndHoney",
-"type": "keyterm",
+"id": "place:Paran",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "negeri yang berlimpah-limpah susu dan madunya"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "persembahan"
+"preferred_label": "Paran"
 },
 {
 "id": "place:Kadesh-barnea",
@@ -269,11 +262,39 @@
 "preferred_label": "Kadesh-Barnea"
 },
 {
-"id": "place:Paran",
-"type": "place",
+"id": "keyterm:Offering",
+"type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Paran"
+"preferred_label": "persembahan"
+},
+{
+"id": "keyterm:LandFlowingOfMilkAndHoney",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "negeri yang berlimpah-limpah susu dan madunya"
+},
+{
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "bagal"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "Minyak urapan"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "rumah"
 },
 {
 "id": "realia:Must",
@@ -290,13 +311,6 @@
 "preferred_label": "rumput"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "rumah"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1746,
@@ -304,67 +318,11 @@
 "preferred_label": "minyak zaitun"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "Minyak urapan"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1746,
 "match_method": "canonical",
 "preferred_label": "pohon zaitun"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "bagal"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "memberikan milik"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Babel"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Musa"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "mengusir"
-},
-{
-"id": "person:Cain",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Kain"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Harun"
 },
 {
 "id": "keyterm:Love",
@@ -381,11 +339,25 @@
 "preferred_label": "kemuliaan"
 },
 {
-"id": "keyterm:Safety",
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Harun"
+},
+{
+"id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "keamanan"
+"preferred_label": "memberikan milik"
+},
+{
+"id": "person:Cain",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Kain"
 },
 {
 "id": "keyterm:Defilement",
@@ -395,11 +367,11 @@
 "preferred_label": "penajisan"
 },
 {
-"id": "keyterm:Curse",
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "mengutuk"
+"preferred_label": "mengusir"
 },
 {
 "id": "place:Lebanon",
@@ -409,11 +381,32 @@
 "preferred_label": "Libanon"
 },
 {
-"id": "flora:Bean",
-"type": "flora",
-"confidence": 0.115,
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "kacang babi"
+"preferred_label": "mengutuk"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Musa"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Babel"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "keamanan"
 },
 {
 "id": "flora:Millet",
@@ -423,25 +416,18 @@
 "preferred_label": "sekoi"
 },
 {
+"id": "flora:Bean",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "kacang babi"
+},
+{
 "id": "flora:Lentil",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "kacang merah kecil"
-},
-{
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "jelai"
-},
-{
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "patung"
 },
 {
 "id": "realia:Basket",
@@ -451,11 +437,25 @@
 "preferred_label": "bakul"
 },
 {
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "patung"
+},
+{
 "id": "fauna:Locust",
 "type": "fauna",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "belalang"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "jelai"
 }
 ]
 }

@@ -595,13 +595,6 @@
 "preferred_label": "memaksa untuk melayani"
 },
 {
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.3745,
-"match_method": "canonical",
-"preferred_label": "Baal"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.3745,
@@ -609,11 +602,11 @@
 "preferred_label": "Israel"
 },
 {
-"id": "deity:Asherah",
+"id": "deity:Baal",
 "type": "deity",
-"confidence": 0.3196,
+"confidence": 0.3745,
 "match_method": "canonical",
-"preferred_label": "Asyera"
+"preferred_label": "Baal"
 },
 {
 "id": "keyterm:Church",
@@ -623,11 +616,11 @@
 "preferred_label": "jemaat"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2647,
+"id": "deity:Asherah",
+"type": "deity",
+"confidence": 0.3196,
 "match_method": "canonical",
-"preferred_label": "Yerusalem"
+"preferred_label": "Asyera"
 },
 {
 "id": "person:David",
@@ -637,11 +630,11 @@
 "preferred_label": "Daud"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.2596,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2647,
 "match_method": "canonical",
-"preferred_label": "mezbah Bait Allah"
+"preferred_label": "Yerusalem"
 },
 {
 "id": "realia:Altar",
@@ -658,6 +651,13 @@
 "preferred_label": "mezbah Kemah Suci"
 },
 {
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.2596,
+"match_method": "canonical",
+"preferred_label": "mezbah Bait Allah"
+},
+{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.2596,
@@ -672,74 +672,11 @@
 "preferred_label": "memberkati"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "nama"
-},
-{
-"id": "deity:Molech",
-"type": "deity",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Molokh"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "kemuliaan"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "kemampuan"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "memberontak"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Yehuda"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "nasihat"
-},
-{
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "bersumpah"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "mengusir"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Suku Yehuda"
+"preferred_label": "sujud menyembah"
 },
 {
 "id": "keyterm:Example",
@@ -749,11 +686,60 @@
 "preferred_label": "lambang"
 },
 {
-"id": "person:Hezekiah",
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "kemuliaan"
+},
+{
+"id": "deity:Molech",
+"type": "deity",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Molokh"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "mengusir"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "memberontak"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "nama"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "Hizkia"
+"preferred_label": "Yehuda"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Suku Yehuda"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "nasihat"
 },
 {
 "id": "keyterm:Offering",
@@ -763,18 +749,32 @@
 "preferred_label": "persembahan"
 },
 {
-"id": "keyterm:BowDown",
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Hizkia"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "sujud menyembah"
+"preferred_label": "kemampuan"
 },
 {
-"id": "realia:SacredPole",
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "bersumpah"
+},
+{
+"id": "realia:HighPlace",
 "type": "realia",
 "confidence": 0.2047,
 "match_method": "canonical",
-"preferred_label": "tiang berhala"
+"preferred_label": "bukit pengorbanan"
 }
 ]
 }

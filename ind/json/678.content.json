@@ -72,11 +72,11 @@
 "preferred_label": "borok"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "orang Filistin"
+"preferred_label": "Filistin"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -86,18 +86,11 @@
 "preferred_label": "tabut perjanjian"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "Filistin"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Tabut Perjanjian"
+"preferred_label": "orang Filistin"
 },
 {
 "id": "realia:Image",
@@ -105,6 +98,13 @@
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "patung"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Tabut Perjanjian"
 },
 {
 "id": "place:Abel",
@@ -121,39 +121,25 @@
 "preferred_label": "Yosua"
 },
 {
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "tulah"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "kudus"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "persembahan"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "kemuliaan"
+},
+{
+"id": "place:Beth-shemesh",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Bet-Semes"
+},
+{
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "penajisan"
 },
 {
 "id": "keyterm:Kind.2",
@@ -170,25 +156,32 @@
 "preferred_label": "tahir"
 },
 {
-"id": "keyterm:Defilement",
+"id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "penajisan"
+"preferred_label": "persembahan"
 },
 {
-"id": "place:Beth-shemesh",
-"type": "place",
+"id": "keyterm:Blow",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "Bet-Semes"
+"preferred_label": "tulah"
 },
 {
-"id": "fauna:Pig",
-"type": "fauna",
-"confidence": 0.1983,
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "babi"
+"preferred_label": "kudus"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Israel"
 },
 {
 "id": "fauna:Lizard",
@@ -205,11 +198,11 @@
 "preferred_label": "cerpelai"
 },
 {
-"id": "fauna:Jackal",
+"id": "fauna:Pig",
 "type": "fauna",
-"confidence": 0.165,
+"confidence": 0.1983,
 "match_method": "canonical",
-"preferred_label": "anjing hutan"
+"preferred_label": "babi"
 },
 {
 "id": "realia:Wagon",
@@ -217,6 +210,13 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "kereta"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "anjing hutan"
 }
 ]
 }

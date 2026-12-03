@@ -213,6 +213,20 @@
 "preferred_label": "Yesus"
 },
 {
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.2346,
+"match_method": "canonical",
+"preferred_label": "perjanjian"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2346,
+"match_method": "canonical",
+"preferred_label": "nasihat"
+},
+{
 "id": "person:Barabbas",
 "type": "person",
 "confidence": 0.2346,
@@ -234,25 +248,18 @@
 "preferred_label": "Pilatus"
 },
 {
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "nasihat"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "perjanjian"
-},
-{
 "id": "person:Oreb",
 "type": "person",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "Oreb"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "kuda"
 },
 {
 "id": "realia:Rod",
@@ -269,74 +276,11 @@
 "preferred_label": "rumah ibadat"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "kuda"
-},
-{
-"id": "keyterm:Lawful",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "diperbolehkan"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Bangsa-Bangsa Lain"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Roma"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "bodoh"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "melayani"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "mengusir"
-},
-{
 "id": "keyterm:Exempt",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "bebas"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "kasih"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Paulus"
 },
 {
 "id": "keyterm:Fear",
@@ -346,11 +290,32 @@
 "preferred_label": "takut"
 },
 {
-"id": "place:Egypt",
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "kasih"
+},
+{
+"id": "keyterm:Lawful",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "diperbolehkan"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Paulus"
+},
+{
+"id": "place:Rome",
 "type": "place",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Mesir"
+"preferred_label": "Roma"
 },
 {
 "id": "keyterm:Resurrection",
@@ -360,11 +325,32 @@
 "preferred_label": "kebangkitan"
 },
 {
-"id": "keyterm:Refuge",
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Bangsa-Bangsa Lain"
+},
+{
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "tempat perlindungan"
+"preferred_label": "mengusir"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Mesir"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "melayani"
 },
 {
 "id": "place:Midian",
@@ -372,6 +358,20 @@
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "Midian"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "bodoh"
+},
+{
+"id": "keyterm:Refuge",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "tempat perlindungan"
 },
 {
 "id": "realia:Trap",
@@ -388,11 +388,11 @@
 "preferred_label": "tali"
 },
 {
-"id": "realia:Chain",
+"id": "realia:Prison",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "rantai"
+"preferred_label": "penjara"
 },
 {
 "id": "realia:BitAndBridle",
@@ -402,46 +402,11 @@
 "preferred_label": "kekang dan pelana kendali"
 },
 {
-"id": "realia:Prison",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "penjara"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "anak domba"
-},
-{
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Bait Allah"
-},
-{
-"id": "realia:Chariot",
+"id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "kereta"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "lembu sapi"
-},
-{
-"id": "realia:Strap",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "tali"
 },
 {
 "id": "realia:Staff",
@@ -451,11 +416,25 @@
 "preferred_label": "tongkat"
 },
 {
-"id": "realia:Wagon",
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "lembu sapi"
+},
+{
+"id": "realia:Chariot",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "kereta"
+},
+{
+"id": "realia:Strap",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "tali"
 },
 {
 "id": "fauna:Donkey",
@@ -463,6 +442,27 @@
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "keledai"
+},
+{
+"id": "realia:Chain",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "rantai"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Bait Allah"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "anak domba"
 }
 ]
 }

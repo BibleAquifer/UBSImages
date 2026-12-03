@@ -154,18 +154,18 @@
 "preferred_label": "persembahan"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Daud"
-},
-{
 "id": "person:Ornan",
 "type": "person",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "Ornan"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Daud"
 },
 {
 "id": "realia:WinnowingFork",
@@ -182,13 +182,6 @@
 "preferred_label": "tempat pengirikan"
 },
 {
-"id": "realia:Barn",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "lumbung"
-},
-{
 "id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.2,
@@ -196,32 +189,11 @@
 "preferred_label": "kereta"
 },
 {
-"id": "place:BrookOfEgypt",
-"type": "place",
-"confidence": 0.1933,
+"id": "realia:Barn",
+"type": "realia",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Sungai Mesir"
-},
-{
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Ofra"
-},
-{
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Gideon"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "mendapat bagian"
+"preferred_label": "lumbung"
 },
 {
 "id": "group:Abiezer",
@@ -231,11 +203,25 @@
 "preferred_label": "orang Abiezer"
 },
 {
-"id": "person:Joash",
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "mendapat bagian"
+},
+{
+"id": "place:BrookOfEgypt",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Sungai Mesir"
+},
+{
+"id": "person:Gideon",
 "type": "person",
 "confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "Yoas"
+"preferred_label": "Gideon"
 },
 {
 "id": "person:Abiezer",
@@ -245,11 +231,18 @@
 "preferred_label": "Abiezer"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.18,
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "Kitab Suci"
+"preferred_label": "Yoas"
+},
+{
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Ofra"
 },
 {
 "id": "place:Euphrates",
@@ -266,11 +259,39 @@
 "preferred_label": "wajib"
 },
 {
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Malaikat"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Musa"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Kitab Suci"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "pengharapan"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Midian"
 },
 {
 "id": "keyterm:Law",
@@ -287,27 +308,6 @@
 "preferred_label": "Israel"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "pengharapan"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Malaikat"
-},
-{
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Midian"
-},
-{
 "id": "flora:Cumin",
 "type": "flora",
 "confidence": 0.1333,
@@ -322,20 +322,6 @@
 "preferred_label": "jintan hitam"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "jelai"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "efa"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.12,
@@ -343,11 +329,11 @@
 "preferred_label": "tongkat"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "tarbantin"
+"preferred_label": "tongkat"
 },
 {
 "id": "realia:Winepress",
@@ -357,11 +343,25 @@
 "preferred_label": "tempat pemerasan anggur"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "tongkat"
+"preferred_label": "efa"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "tarbantin"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "jelai"
 },
 {
 "id": "flora:OliveTree",

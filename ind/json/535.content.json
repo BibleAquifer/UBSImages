@@ -135,13 +135,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4625,
-"match_method": "canonical",
-"preferred_label": "TUHAN"
-},
-{
 "id": "person:Samson",
 "type": "person",
 "confidence": 0.4625,
@@ -149,11 +142,18 @@
 "preferred_label": "Simson"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4625,
+"match_method": "canonical",
+"preferred_label": "TUHAN"
+},
+{
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "orang Filistin"
+"preferred_label": "Filistin"
 },
 {
 "id": "keyterm:Strength",
@@ -163,11 +163,11 @@
 "preferred_label": "kekuatan"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "Filistin"
+"preferred_label": "orang Filistin"
 },
 {
 "id": "person:Delilah",
@@ -184,11 +184,11 @@
 "preferred_label": "benang"
 },
 {
-"id": "realia:Bow",
+"id": "realia:Rope",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "busur"
+"preferred_label": "tali"
 },
 {
 "id": "realia:House",
@@ -198,32 +198,11 @@
 "preferred_label": "rumah"
 },
 {
-"id": "realia:Rope",
+"id": "realia:Bow",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "tali"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "keselamatan"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "terkepung"
-},
-{
-"id": "place:Lehi",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Lehi"
+"preferred_label": "busur"
 },
 {
 "id": "place:Jerusalem",
@@ -233,11 +212,32 @@
 "preferred_label": "Yerusalem"
 },
 {
-"id": "keyterm:Shield",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "perisai"
+"preferred_label": "bernubuat seperti nabi"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "keselamatan"
+},
+{
+"id": "place:Lehi",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Lehi"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "terkepung"
 },
 {
 "id": "person:Israel",
@@ -247,11 +247,11 @@
 "preferred_label": "Israel"
 },
 {
-"id": "keyterm:Speak",
+"id": "keyterm:Shield",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "bernubuat seperti nabi"
+"preferred_label": "perisai"
 },
 {
 "id": "realia:Craftsman",
@@ -261,11 +261,25 @@
 "preferred_label": "tukang"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "kawanan domba"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "kambing"
+},
+{
+"id": "realia:Hammer",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "palu"
 },
 {
 "id": "flora:Flax",
@@ -275,11 +289,11 @@
 "preferred_label": "rami"
 },
 {
-"id": "realia:Hammer",
+"id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "palu"
+"preferred_label": "buluh pengukur"
 },
 {
 "id": "fauna:Lamb",
@@ -294,20 +308,6 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "perisai kecil"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "buluh pengukur"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "kawanan domba"
 }
 ]
 }

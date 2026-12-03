@@ -359,32 +359,11 @@
 "preferred_label": "Het"
 },
 {
-"id": "group:Hivites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "orang Hewi"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "orang Kanaan"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "orang Amori"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "orang Het"
 },
 {
 "id": "place:Canaan",
@@ -399,6 +378,27 @@
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "orang Yebusi"
+},
+{
+"id": "group:Hivites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "orang Hewi"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "orang Amori"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "orang Het"
 },
 {
 "id": "realia:Wine",
@@ -422,13 +422,6 @@
 "preferred_label": "anak kambing"
 },
 {
-"id": "keyterm:BearTheConsequencesOf",
-"type": "keyterm",
-"confidence": 0.2188,
-"match_method": "canonical",
-"preferred_label": "menanggung akibat kesalahan"
-},
-{
 "id": "keyterm:EnticedToServe",
 "type": "keyterm",
 "confidence": 0.2188,
@@ -443,11 +436,11 @@
 "preferred_label": "bersumpah"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.2181,
+"id": "keyterm:BearTheConsequencesOf",
+"type": "keyterm",
+"confidence": 0.2188,
 "match_method": "canonical",
-"preferred_label": "anak domba"
+"preferred_label": "menanggung akibat kesalahan"
 },
 {
 "id": "fauna:Flock",
@@ -457,6 +450,13 @@
 "preferred_label": "kawanan domba"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.2181,
+"match_method": "canonical",
+"preferred_label": "anak domba"
+},
+{
 "id": "keyterm:FundamentalPrinciples",
 "type": "keyterm",
 "confidence": 0.1635,
@@ -464,46 +464,18 @@
 "preferred_label": "asas-asas pokok"
 },
 {
-"id": "place:East",
-"type": "place",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Timur"
-},
-{
-"id": "keyterm:Salvation",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "keselamatan"
+"preferred_label": "sesungguhnya!"
 },
 {
-"id": "keyterm:IntactState",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "damai sejahtera"
-},
-{
-"id": "keyterm:ComeOn",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "mari!"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Bangsa-Bangsa Lain"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "memberikan milik"
+"preferred_label": "perjanjian"
 },
 {
 "id": "keyterm:Ought",
@@ -513,18 +485,53 @@
 "preferred_label": "wajib"
 },
 {
-"id": "keyterm:LongFor",
+"id": "keyterm:ComeOn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "merindukan"
+"preferred_label": "mari!"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Rational",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "kudus"
+"preferred_label": "sejati"
+},
+{
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "sumpah"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "pekerjaan"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "memahami"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "tidak bercela"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "berlaku adil"
 },
 {
 "id": "keyterm:Instruction",
@@ -532,6 +539,69 @@
 "confidence": 0.1594,
 "match_method": "canonical",
 "preferred_label": "didikan"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Samuel"
+},
+{
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "mendapat bagian"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "damai sejahtera"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "memberikan milik"
+},
+{
+"id": "keyterm:LongFor",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "merindukan"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "keselamatan"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "memberkati"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Bangsa-Bangsa Lain"
+},
+{
+"id": "keyterm:Unadulterated",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "murni"
 },
 {
 "id": "keyterm:Dispossess",
@@ -548,18 +618,11 @@
 "preferred_label": "persembahan"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "tegar tengkuk"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "berlaku adil"
+"preferred_label": "kudus"
 },
 {
 "id": "place:Bashan",
@@ -569,76 +632,6 @@
 "preferred_label": "Basan"
 },
 {
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Samuel"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "memahami"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "memberkati"
-},
-{
-"id": "keyterm:Rational",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "sejati"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "mendapat bagian"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "pekerjaan"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "tidak bercela"
-},
-{
-"id": "keyterm:Unadulterated",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "murni"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "sumpah"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "sesungguhnya!"
-},
-{
 "id": "place:Lebanon",
 "type": "place",
 "confidence": 0.1594,
@@ -646,11 +639,18 @@
 "preferred_label": "Libanon"
 },
 {
-"id": "keyterm:Covenant",
+"id": "keyterm:Stubborn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "perjanjian"
+"preferred_label": "tegar tengkuk"
+},
+{
+"id": "place:East",
+"type": "place",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Timur"
 },
 {
 "id": "flora:Wheat",
@@ -660,13 +660,6 @@
 "preferred_label": "gandum"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "rumah"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1588,
@@ -674,39 +667,11 @@
 "preferred_label": "lembu sapi"
 },
 {
-"id": "realia:Cloak",
+"id": "realia:House",
 "type": "realia",
-"confidence": 0.0994,
+"confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "jubah"
-},
-{
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "pohon balsam"
-},
-{
-"id": "realia:Cup",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "cawan"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "uang"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "mur"
+"preferred_label": "rumah"
 },
 {
 "id": "fauna:Dove",
@@ -716,6 +681,20 @@
 "preferred_label": "merpati"
 },
 {
+"id": "realia:Cup",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "cawan"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "jubah"
+},
+{
 "id": "flora:Sorghum",
 "type": "flora",
 "confidence": 0.0994,
@@ -723,11 +702,32 @@
 "preferred_label": "sekoi"
 },
 {
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "mur"
+},
+{
 "id": "realia:Skin-bottle",
 "type": "realia",
 "confidence": 0.0994,
 "match_method": "canonical",
 "preferred_label": "kirbat"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "uang"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "pohon balsam"
 }
 ]
 }
