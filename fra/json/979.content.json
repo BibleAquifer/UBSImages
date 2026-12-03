@@ -355,13 +355,6 @@
 "preferred_label": "pin d'Alep"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "huile d'olive"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.3419,
@@ -369,11 +362,11 @@
 "preferred_label": "huile d'onction"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.3333,
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.3419,
 "match_method": "canonical",
-"preferred_label": "figue"
+"preferred_label": "huile d'olive"
 },
 {
 "id": "flora:Grain",
@@ -381,6 +374,13 @@
 "confidence": 0.3333,
 "match_method": "canonical",
 "preferred_label": "grain"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.3333,
+"match_method": "canonical",
+"preferred_label": "figue"
 },
 {
 "id": "fauna:Mule",
@@ -397,18 +397,18 @@
 "preferred_label": "maison"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2173,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.2173,
 "match_method": "canonical",
 "preferred_label": "proclamer"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2173,
+"match_method": "canonical",
+"preferred_label": "croire"
 },
 {
 "id": "person:Jesus.2",
@@ -425,13 +425,6 @@
 "preferred_label": "être un disciple"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.216,
-"match_method": "canonical",
-"preferred_label": "orge"
-},
-{
 "id": "realia:Must",
 "type": "realia",
 "confidence": 0.216,
@@ -439,18 +432,11 @@
 "preferred_label": "moût"
 },
 {
-"id": "person:Baal-hanan.2",
-"type": "person",
-"confidence": 0.1625,
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.216,
 "match_method": "canonical",
-"preferred_label": "Baal-Hanan"
-},
-{
-"id": "person:Joash.8",
-"type": "person",
-"confidence": 0.1625,
-"match_method": "canonical",
-"preferred_label": "Joasch"
+"preferred_label": "orge"
 },
 {
 "id": "keyterm:Parable",
@@ -460,11 +446,25 @@
 "preferred_label": "parabole"
 },
 {
+"id": "person:Joash.8",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "Joasch"
+},
+{
 "id": "group:Gederah",
 "type": "group",
 "confidence": 0.1625,
 "match_method": "canonical",
 "preferred_label": "Guedérites"
+},
+{
+"id": "person:Baal-hanan.2",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "Baal-Hanan"
 },
 {
 "id": "flora:Myrtle",
@@ -474,27 +474,6 @@
 "preferred_label": "myrte"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Philistins"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
-},
-{
-"id": "place:Gederah",
-"type": "place",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Guedéra"
-},
-{
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
 "confidence": 0.1587,
@@ -502,25 +481,18 @@
 "preferred_label": "s'attirer l'honneur et la gloire"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "déposséder"
-},
-{
-"id": "person:Hezekiah",
+"id": "person:Noah",
 "type": "person",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Ézéchias"
+"preferred_label": "Noé"
 },
 {
-"id": "keyterm:GoodNews",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "bonne nouvelle"
+"preferred_label": "crainte"
 },
 {
 "id": "place:Jerusalem",
@@ -530,11 +502,39 @@
 "preferred_label": "Jérusalem"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Shephelah",
+"type": "place",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Israël"
+"preferred_label": "Shéphéla"
+},
+{
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "oindre"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Philistie"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
+},
+{
+"id": "place:Gederah",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Guedéra"
 }
 ]
 }

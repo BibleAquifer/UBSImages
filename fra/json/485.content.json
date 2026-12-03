@@ -871,13 +871,6 @@
 "preferred_label": "canne"
 },
 {
-"id": "realia:Entrance",
-"type": "realia",
-"confidence": 0.3226,
-"match_method": "canonical",
-"preferred_label": "entrée"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.3226,
@@ -885,11 +878,11 @@
 "preferred_label": "roseau"
 },
 {
-"id": "realia:TempleAltar",
+"id": "realia:Entrance",
 "type": "realia",
-"confidence": 0.319,
+"confidence": 0.3226,
 "match_method": "canonical",
-"preferred_label": "autel du Temple"
+"preferred_label": "entrée"
 },
 {
 "id": "realia:PerimiterCurtain",
@@ -897,6 +890,13 @@
 "confidence": 0.319,
 "match_method": "canonical",
 "preferred_label": "toile du parvis"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.319,
+"match_method": "canonical",
+"preferred_label": "autel du Temple"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -969,6 +969,13 @@
 "preferred_label": "lieu très saint"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2598,
+"match_method": "canonical",
+"preferred_label": "Israël"
+},
+{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.2598,
@@ -990,25 +997,11 @@
 "preferred_label": "pur"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2598,
-"match_method": "canonical",
-"preferred_label": "Israël"
-},
-{
 "id": "realia:Room",
 "type": "realia",
 "confidence": 0.2545,
 "match_method": "canonical",
 "preferred_label": "chambre"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.253,
-"match_method": "canonical",
-"preferred_label": "cèdre"
 },
 {
 "id": "realia:Spindle",
@@ -1018,18 +1011,18 @@
 "preferred_label": "fuseau"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.253,
+"match_method": "canonical",
+"preferred_label": "cèdre"
+},
+{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.253,
 "match_method": "canonical",
 "preferred_label": "fenêtre"
-},
-{
-"id": "place:EphraimGate",
-"type": "place",
-"confidence": 0.2094,
-"match_method": "canonical",
-"preferred_label": "porte d'Éphraïm"
 },
 {
 "id": "place:CornerGate",
@@ -1039,18 +1032,25 @@
 "preferred_label": "porte de l'angle"
 },
 {
+"id": "place:EphraimGate",
+"type": "place",
+"confidence": 0.2094,
+"match_method": "canonical",
+"preferred_label": "porte d'Éphraïm"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.208,
+"match_method": "canonical",
+"preferred_label": "Joas"
+},
+{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.208,
 "match_method": "canonical",
 "preferred_label": "arche de l’alliance"
-},
-{
-"id": "person:Joash.3",
-"type": "person",
-"confidence": 0.208,
-"match_method": "canonical",
-"preferred_label": "Joas"
 }
 ]
 }

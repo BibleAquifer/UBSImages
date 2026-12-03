@@ -229,18 +229,18 @@
 "preferred_label": "bijoux en or"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2935,
-"match_method": "canonical",
-"preferred_label": "Moïse"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.2935,
 "match_method": "canonical",
 "preferred_label": "Égypte"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2935,
+"match_method": "canonical",
+"preferred_label": "Moïse"
 },
 {
 "id": "realia:Earring",
@@ -264,25 +264,11 @@
 "preferred_label": "vallée d'Acor"
 },
 {
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "manteau"
-},
-{
 "id": "realia:Image",
 "type": "realia",
 "confidence": 0.169,
 "match_method": "canonical",
 "preferred_label": "image"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "maison"
 },
 {
 "id": "realia:Clothing",
@@ -292,18 +278,18 @@
 "preferred_label": "vêtement"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "salut"
+"preferred_label": "manteau"
 },
 {
-"id": "keyterm:PlayTheProstitute",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "se prostituer"
+"preferred_label": "maison"
 },
 {
 "id": "group:Egypt",
@@ -313,13 +299,6 @@
 "preferred_label": "Égyptiens"
 },
 {
-"id": "person:Eleazar.2",
-"type": "person",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "Éléazar"
-},
-{
 "id": "keyterm:Appease",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -327,11 +306,11 @@
 "preferred_label": "apaiser"
 },
 {
-"id": "place:SinaiMount",
-"type": "place",
+"id": "keyterm:Disaster",
+"type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "mont Sinaï"
+"preferred_label": "malheur"
 },
 {
 "id": "person:Saul.2",
@@ -341,6 +320,20 @@
 "preferred_label": "Saül"
 },
 {
+"id": "keyterm:PlayTheProstitute",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "se prostituer"
+},
+{
+"id": "place:SinaiMount",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "mont Sinaï"
+},
+{
 "id": "keyterm:Abomination",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -348,18 +341,25 @@
 "preferred_label": "abomination"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "obstiné"
+"preferred_label": "souillure"
 },
 {
-"id": "keyterm:Priesthood",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "sacerdoce"
+"preferred_label": "salut"
+},
+{
+"id": "keyterm:DetestedThing",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "abomination"
 },
 {
 "id": "person:Rebekah",
@@ -376,32 +376,25 @@
 "preferred_label": "fornication"
 },
 {
+"id": "person:Eleazar.2",
+"type": "person",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "Éléazar"
+},
+{
+"id": "keyterm:Stubborn",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "obstiné"
+},
+{
 "id": "keyterm:Hope",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
 "preferred_label": "espérance"
-},
-{
-"id": "keyterm:DetestedThing",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "abomination"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "malheur"
-},
-{
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "souillure"
 },
 {
 "id": "deity:Angel",
@@ -411,11 +404,25 @@
 "preferred_label": "Un ange"
 },
 {
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "sacerdoce"
+},
+{
 "id": "realia:Robe",
 "type": "realia",
 "confidence": 0.111,
 "match_method": "canonical",
 "preferred_label": "robe"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "haut lieu"
 },
 {
 "id": "realia:PurpleCloth",
@@ -432,11 +439,11 @@
 "preferred_label": "blé"
 },
 {
-"id": "flora:Lily",
+"id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1045,
 "match_method": "canonical",
-"preferred_label": "lis"
+"preferred_label": "vigne"
 },
 {
 "id": "realia:Linen",
@@ -446,25 +453,18 @@
 "preferred_label": "lin"
 },
 {
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "haut lieu"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "vigne"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "vin"
+},
+{
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "lis"
 }
 ]
 }

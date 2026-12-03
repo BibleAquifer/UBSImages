@@ -242,18 +242,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2963,
-"match_method": "canonical",
-"preferred_label": "maison"
-},
-{
 "id": "realia:Staff",
 "type": "realia",
 "confidence": 0.2963,
 "match_method": "canonical",
 "preferred_label": "bâton"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2963,
+"match_method": "canonical",
+"preferred_label": "maison"
 },
 {
 "id": "realia:MeasuringRod",
@@ -277,18 +277,18 @@
 "preferred_label": "coudée"
 },
 {
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.2281,
+"match_method": "canonical",
+"preferred_label": "se prosterner"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
 "preferred_label": "Jean"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2281,
-"match_method": "canonical",
-"preferred_label": "Israël"
 },
 {
 "id": "keyterm:LeanOn",
@@ -298,11 +298,11 @@
 "preferred_label": "se confier"
 },
 {
-"id": "keyterm:BowDown",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
-"preferred_label": "se prosterner"
+"preferred_label": "Israël"
 },
 {
 "id": "realia:SourWine",
@@ -312,11 +312,11 @@
 "preferred_label": "vinaigre"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Doorstep",
 "type": "realia",
 "confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "fondement"
+"preferred_label": "seuil"
 },
 {
 "id": "flora:Grass",
@@ -326,13 +326,6 @@
 "preferred_label": "herbe"
 },
 {
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1681,
-"match_method": "canonical",
-"preferred_label": "seuil"
-},
-{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1681,
@@ -340,11 +333,11 @@
 "preferred_label": "Temple"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1641,
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "jugement"
+"preferred_label": "fondement"
 },
 {
 "id": "place:Euphrates",
@@ -354,25 +347,11 @@
 "preferred_label": "Euphrate"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Juifs"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Élie"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Nil"
+"preferred_label": "Ashéra"
 },
 {
 "id": "keyterm:Truth",
@@ -382,6 +361,20 @@
 "preferred_label": "vérité"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Nil"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "jugement"
+},
+{
 "id": "place:Cush.2",
 "type": "place",
 "confidence": 0.1641,
@@ -389,18 +382,11 @@
 "preferred_label": "Cusch"
 },
 {
-"id": "deity:Asherah",
-"type": "deity",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Ashéra"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Un ange"
+"preferred_label": "Élie"
 },
 {
 "id": "person:Jesus.2",
@@ -410,11 +396,18 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "flora:Cattails",
-"type": "flora",
-"confidence": 0.1103,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "massette"
+"preferred_label": "Juifs"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Un ange"
 },
 {
 "id": "realia:Crown.2",
@@ -424,32 +417,11 @@
 "preferred_label": "couronne"
 },
 {
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "ronce"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "couronne"
-},
-{
-"id": "realia:Pen",
-"type": "realia",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "plume"
-},
-{
-"id": "flora:LotusPlants",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "lotus"
 },
 {
 "id": "realia:Ink",
@@ -466,11 +438,39 @@
 "preferred_label": "acacia"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
+"id": "flora:LotusPlants",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "lotus"
+},
+{
+"id": "flora:Cattails",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "massette"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "ronce"
+},
+{
+"id": "realia:Pen",
+"type": "realia",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "plume"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "chacal"
+"preferred_label": "poteau sacré"
 },
 {
 "id": "realia:Thread",
@@ -480,11 +480,18 @@
 "preferred_label": "fil"
 },
 {
-"id": "realia:Room",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "chambre"
+"preferred_label": "buisson d'épines"
+},
+{
+"id": "flora:Papyrus",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "papyrus"
 },
 {
 "id": "realia:Lamp",
@@ -508,18 +515,18 @@
 "preferred_label": "lin"
 },
 {
-"id": "flora:Papyrus",
-"type": "flora",
+"id": "fauna:Jackal",
+"type": "fauna",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "papyrus"
+"preferred_label": "chacal"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Room",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "poteau sacré"
+"preferred_label": "chambre"
 },
 {
 "id": "realia:CityWall",
@@ -527,13 +534,6 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "muraille"
-},
-{
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "buisson d'épines"
 }
 ]
 }

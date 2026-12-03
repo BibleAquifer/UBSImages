@@ -271,13 +271,6 @@
 "preferred_label": "maison"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2855,
-"match_method": "canonical",
-"preferred_label": "Moïse"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2855,
@@ -290,6 +283,13 @@
 "confidence": 0.2855,
 "match_method": "canonical",
 "preferred_label": "Égypte"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2855,
+"match_method": "canonical",
+"preferred_label": "Moïse"
 },
 {
 "id": "keyterm:FeastOfWeeks",
@@ -306,11 +306,11 @@
 "preferred_label": "David"
 },
 {
-"id": "place:EphraimGate",
+"id": "place:Succoth",
 "type": "place",
 "confidence": 0.1671,
 "match_method": "canonical",
-"preferred_label": "porte d'Éphraïm"
+"preferred_label": "Succoth"
 },
 {
 "id": "place:WaterGate",
@@ -320,11 +320,11 @@
 "preferred_label": "porte des eaux"
 },
 {
-"id": "place:Succoth",
+"id": "place:EphraimGate",
 "type": "place",
 "confidence": 0.1671,
 "match_method": "canonical",
-"preferred_label": "Succoth"
+"preferred_label": "porte d'Éphraïm"
 },
 {
 "id": "keyterm:Chosen",
@@ -341,88 +341,11 @@
 "preferred_label": "pain sans levain"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "sabbat"
-},
-{
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Israélites"
-},
-{
-"id": "person:Nun",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Nun"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "état de siège"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "fête fixée"
-},
-{
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "plaie"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "tribu de Juda"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1618,
 "match_method": "canonical",
 "preferred_label": "Josué"
-},
-{
-"id": "person:Uriah",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Urie"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "instruction"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "bonté"
 },
 {
 "id": "keyterm:Forgive",
@@ -432,39 +355,11 @@
 "preferred_label": "pardonner"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "offrande"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.1618,
 "match_method": "canonical",
 "preferred_label": "Juda"
-},
-{
-"id": "person:Ben-hadad",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Ben-Hadad"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "arche de l’alliance"
-},
-{
-"id": "person:Jonah.2",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Jonas"
 },
 {
 "id": "keyterm:Perceive",
@@ -474,11 +369,25 @@
 "preferred_label": "percevoir"
 },
 {
-"id": "keyterm:Bless",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "tribu de Juda"
+},
+{
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1618,
 "match_method": "canonical",
-"preferred_label": "bénir"
+"preferred_label": "sabbat"
+},
+{
+"id": "person:Nun",
+"type": "person",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Nun"
 },
 {
 "id": "place:Capernaum",
@@ -488,25 +397,46 @@
 "preferred_label": "Capernaüm"
 },
 {
-"id": "person:Joab",
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "arche de l’alliance"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "instruction"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "fête fixée"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "bonté"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "bénir"
+},
+{
+"id": "person:Jonah.2",
 "type": "person",
 "confidence": 0.1618,
 "match_method": "canonical",
-"preferred_label": "Joab"
-},
-{
-"id": "keyterm:Refuge",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "refuge"
-},
-{
-"id": "keyterm:NewMoonFestival",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "fête de la nouvelle lune"
+"preferred_label": "Jonas"
 },
 {
 "id": "keyterm:Punishment",
@@ -516,6 +446,55 @@
 "preferred_label": "punition"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "offrande"
+},
+{
+"id": "keyterm:Blow",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "plaie"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "état de siège"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Joab"
+},
+{
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Ben-Hadad"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Israélites"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1618,
@@ -523,11 +502,25 @@
 "preferred_label": "pécher"
 },
 {
-"id": "flora:Muskmelon",
-"type": "flora",
-"confidence": 0.1071,
+"id": "person:Uriah",
+"type": "person",
+"confidence": 0.1618,
 "match_method": "canonical",
-"preferred_label": "melon"
+"preferred_label": "Urie"
+},
+{
+"id": "keyterm:NewMoonFestival",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "fête de la nouvelle lune"
+},
+{
+"id": "keyterm:Refuge",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "refuge"
 },
 {
 "id": "flora:Myrtle",
@@ -537,25 +530,18 @@
 "preferred_label": "myrte"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1018,
+"id": "flora:Muskmelon",
+"type": "flora",
+"confidence": 0.1071,
 "match_method": "canonical",
-"preferred_label": "arche de l'alliance"
+"preferred_label": "melon"
 },
 {
-"id": "fauna:Moth",
-"type": "fauna",
-"confidence": 0.1018,
-"match_method": "canonical",
-"preferred_label": "teigne"
-},
-{
-"id": "flora:DatePalm",
+"id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1018,
 "match_method": "canonical",
-"preferred_label": "palmier dattier"
+"preferred_label": "vigne"
 },
 {
 "id": "flora:PineTree",
@@ -572,13 +558,6 @@
 "preferred_label": "pressoir"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1018,
-"match_method": "canonical",
-"preferred_label": "vigne"
-},
-{
 "id": "realia:ThreshingFloor",
 "type": "realia",
 "confidence": 0.1018,
@@ -586,11 +565,18 @@
 "preferred_label": "aire de battage"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:DatePalm",
 "type": "flora",
 "confidence": 0.1018,
 "match_method": "canonical",
-"preferred_label": "olivier"
+"preferred_label": "palmier dattier"
+},
+{
+"id": "fauna:Moth",
+"type": "fauna",
+"confidence": 0.1018,
+"match_method": "canonical",
+"preferred_label": "teigne"
 },
 {
 "id": "realia:Fortification",
@@ -598,6 +584,20 @@
 "confidence": 0.1018,
 "match_method": "canonical",
 "preferred_label": "fortification"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1018,
+"match_method": "canonical",
+"preferred_label": "arche de l'alliance"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1018,
+"match_method": "canonical",
+"preferred_label": "olivier"
 }
 ]
 }

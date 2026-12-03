@@ -138,13 +138,6 @@
 "preferred_label": "vigne"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2694,
-"match_method": "canonical",
-"preferred_label": "chèvre"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2694,
@@ -152,11 +145,11 @@
 "preferred_label": "troupeau"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Goat",
 "type": "fauna",
-"confidence": 0.1929,
+"confidence": 0.2694,
 "match_method": "canonical",
-"preferred_label": "agneau"
+"preferred_label": "chèvre"
 },
 {
 "id": "realia:Temple",
@@ -166,6 +159,41 @@
 "preferred_label": "Temple"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "agneau"
+},
+{
+"id": "person:Noah",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Noé"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Juda"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "amour"
+},
+{
+"id": "place:Shephelah",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Shéphéla"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.1765,
@@ -173,11 +201,32 @@
 "preferred_label": "tribu de Juda"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "être attiré à servir"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "autorité"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "capacité"
 },
 {
 "id": "place:Babylon",
@@ -194,55 +243,6 @@
 "preferred_label": "ciel"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Noah",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Noé"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "être attiré à servir"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Shéphéla"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "autorité"
-},
-{
 "id": "realia:Crown.2",
 "type": "realia",
 "confidence": 0.1282,
@@ -257,32 +257,11 @@
 "preferred_label": "pressoir"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "orge"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "grain"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "blé"
-},
-{
-"id": "realia:Crown",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "couronne"
+"preferred_label": "fosse"
 },
 {
 "id": "realia:Tower",
@@ -292,11 +271,32 @@
 "preferred_label": "tour"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "grain"
+},
+{
+"id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "fosse"
+"preferred_label": "couronne"
+},
+{
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "blé"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "orge"
 }
 ]
 }
