@@ -341,6 +341,13 @@
 "preferred_label": "Betlehem"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "Garke"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.34,
@@ -353,13 +360,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "Tursasa Bauta"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "Garke"
 },
 {
 "id": "person:Benjamin",
@@ -404,6 +404,13 @@
 "preferred_label": "Rama"
 },
 {
+"id": "realia:HouseholdIdols",
+"type": "realia",
+"confidence": 0.1644,
+"match_method": "canonical",
+"preferred_label": "Gumakan gida"
+},
+{
 "id": "place:Zelzah",
 "type": "place",
 "confidence": 0.1644,
@@ -418,109 +425,11 @@
 "preferred_label": "Manta-uwa"
 },
 {
-"id": "realia:HouseholdIdols",
-"type": "realia",
-"confidence": 0.1644,
-"match_method": "canonical",
-"preferred_label": "Gumakan gida"
-},
-{
 "id": "place:Paddan-aram",
 "type": "place",
 "confidence": 0.1644,
 "match_method": "canonical",
 "preferred_label": "Faddan Aram"
-},
-{
-"id": "keyterm:Encourage",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ƙarfafa"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Salama"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ba da mallaka"
-},
-{
-"id": "keyterm:Deceit",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ruɗu"
-},
-{
-"id": "person:Esau",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Isuwa"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Betel"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Roƙa"
-},
-{
-"id": "person:Rebekah",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Rebeka"
-},
-{
-"id": "group:GenericElders",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Dattawa"
-},
-{
-"id": "keyterm:Zealous",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Yin kishi"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Kan’ana"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ƙabilar Benyamin"
-},
-{
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ruben"
 },
 {
 "id": "realia:Tent",
@@ -530,11 +439,95 @@
 "preferred_label": "Tenti"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1,
+"id": "person:Esau",
+"type": "person",
+"confidence": 0.16,
 "match_method": "canonical",
-"preferred_label": "Raƙumi"
+"preferred_label": "Isuwa"
+},
+{
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ruben"
+},
+{
+"id": "keyterm:Deceit",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ruɗu"
+},
+{
+"id": "group:GenericElders",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Dattawa"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Roƙa"
+},
+{
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Kan’ana"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ba da mallaka"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Salama"
+},
+{
+"id": "person:Rebekah",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Rebeka"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Betel"
+},
+{
+"id": "keyterm:Zealous",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Yin kishi"
+},
+{
+"id": "keyterm:Encourage",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ƙarfafa"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ƙabilar Benyamin"
 },
 {
 "id": "flora:Wheat",
@@ -544,11 +537,18 @@
 "preferred_label": "Alkama"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Camel",
 "type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "Ɗan rago"
+"preferred_label": "Raƙumi"
+},
+{
+"id": "realia:ToSaddle",
+"type": "realia",
+"confidence": 0.1,
+"match_method": "canonical",
+"preferred_label": "Sawa sirdi"
 },
 {
 "id": "fauna:Donkey",
@@ -558,11 +558,11 @@
 "preferred_label": "Jaki"
 },
 {
-"id": "realia:ToSaddle",
-"type": "realia",
+"id": "fauna:Lamb",
+"type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "Sawa sirdi"
+"preferred_label": "Ɗan rago"
 }
 ]
 }

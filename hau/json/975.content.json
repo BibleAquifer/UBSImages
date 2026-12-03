@@ -209,18 +209,18 @@
 "preferred_label": "Lalle kuwa!"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.23,
-"match_method": "canonical",
-"preferred_label": "Suna"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.23,
 "match_method": "canonical",
 "preferred_label": "Yesu"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.23,
+"match_method": "canonical",
+"preferred_label": "Suna"
 },
 {
 "id": "keyterm:Judgment",
@@ -237,13 +237,6 @@
 "preferred_label": "Lawi"
 },
 {
-"id": "person:Jannai",
-"type": "person",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "Yannai"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1717,
@@ -256,20 +249,6 @@
 "confidence": 0.1717,
 "match_method": "canonical",
 "preferred_label": "Melki"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "Shari’a"
-},
-{
-"id": "person:Matthat",
-"type": "person",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "Mattat"
 },
 {
 "id": "person:Joseph.7",
@@ -286,60 +265,25 @@
 "preferred_label": "Dalilin farin ciki"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.165,
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Farisiyawa"
+"preferred_label": "Shari’a"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "person:Jannai",
+"type": "person",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Yanke shawara"
+"preferred_label": "Yannai"
 },
 {
-"id": "keyterm:Fast",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "person:Matthat",
+"type": "person",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Ƙaurace wa abinci"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Gaskata"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Ba da shaida"
-},
-{
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Zina"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Rai"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Tashi daga matattu"
+"preferred_label": "Mattat"
 },
 {
 "id": "person:Judas.2",
@@ -349,11 +293,18 @@
 "preferred_label": "Yahuda"
 },
 {
-"id": "keyterm:Friendship",
+"id": "keyterm:Anointed",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Abokantaka"
+"preferred_label": "Shafaffe"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Tashi daga matattu"
 },
 {
 "id": "keyterm:Discern",
@@ -363,11 +314,11 @@
 "preferred_label": "Fahimta"
 },
 {
-"id": "keyterm:Anointed",
+"id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Shafaffe"
+"preferred_label": "Rai"
 },
 {
 "id": "person:Lazarus.2",
@@ -375,6 +326,55 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "Lazarus"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Gaskata"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Zina"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Ba da shaida"
+},
+{
+"id": "keyterm:Fast",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Ƙaurace wa abinci"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Farisiyawa"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Abokantaka"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Yanke shawara"
 },
 {
 "id": "keyterm:Disciple",
@@ -398,25 +398,11 @@
 "preferred_label": "Kamu"
 },
 {
-"id": "realia:Denarius",
+"id": "realia:Grave",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "Dinari"
-},
-{
-"id": "realia:Myrrh",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "Mur"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "Mur"
+"preferred_label": "Kabari"
 },
 {
 "id": "realia:House",
@@ -426,11 +412,11 @@
 "preferred_label": "Gida"
 },
 {
-"id": "realia:Grave",
+"id": "realia:Myrrh",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "Kabari"
+"preferred_label": "Mur"
 },
 {
 "id": "realia:Temple",
@@ -438,6 +424,20 @@
 "confidence": 0.105,
 "match_method": "canonical",
 "preferred_label": "Haikali"
+},
+{
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "Mur"
+},
+{
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "Dinari"
 }
 ]
 }
