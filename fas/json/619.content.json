@@ -172,6 +172,13 @@
 "preferred_label": "یهوه"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.312,
+"match_method": "canonical",
+"preferred_label": "مذبح خیمهٔ عبادت"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.312,
@@ -193,53 +200,11 @@
 "preferred_label": "مذبح سنگی"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.312,
-"match_method": "canonical",
-"preferred_label": "مذبح خیمهٔ عبادت"
-},
-{
 "id": "deity:Baal",
 "type": "deity",
 "confidence": 0.236,
 "match_method": "canonical",
 "preferred_label": "بعل"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "پول"
-},
-{
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "عای"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "بیت‌ئیل"
-},
-{
-"id": "person:Enosh",
-"type": "person",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "انوش"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "گاو"
 },
 {
 "id": "realia:Tent",
@@ -249,11 +214,53 @@
 "preferred_label": "خیمه"
 },
 {
-"id": "keyterm:Salvation",
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "عای"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "گاو"
+},
+{
+"id": "person:Enosh",
+"type": "person",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "انوش"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "بیت‌ئیل"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "پول"
+},
+{
+"id": "keyterm:Slaughtering",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "نجات"
+"preferred_label": "ذبح قربانی"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "غیرت"
 },
 {
 "id": "person:Seth",
@@ -263,11 +270,39 @@
 "preferred_label": "شیث"
 },
 {
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "اسحاق"
+},
+{
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "واداشتن به بندگی"
+},
+{
 "id": "person:Naaman.3",
 "type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
 "preferred_label": "نعمان"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "هارون"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "سموئیل"
 },
 {
 "id": "keyterm:Praise",
@@ -284,67 +319,18 @@
 "preferred_label": "ایلیا"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "موسی"
-},
-{
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "بیماری پوستی مسری"
+"preferred_label": "نجات"
 },
 {
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "هارون"
-},
-{
-"id": "keyterm:Slaughtering",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "ذبح قربانی"
-},
-{
-"id": "place:Beersheba",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "بئرشبع"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "اسرائیل"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "سموئیل"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "واداشتن به بندگی"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "اسحاق"
+"preferred_label": "نجاست"
 },
 {
 "id": "person:Abraham",
@@ -354,18 +340,32 @@
 "preferred_label": "ابراهیم"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
+"id": "place:Beersheba",
+"type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "غیرت"
+"preferred_label": "بئرشبع"
 },
 {
-"id": "keyterm:Defilement",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "موسی"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "اسرائیل"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "نجاست"
+"preferred_label": "بیماری پوستی مسری"
 },
 {
 "id": "flora:Tamarisk",

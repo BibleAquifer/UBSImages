@@ -119,13 +119,6 @@
 "preferred_label": "آهو"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "پاک"
-},
-{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.34,
@@ -133,25 +126,11 @@
 "preferred_label": "نجاست"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:Pure",
 "type": "keyterm",
-"confidence": 0.26,
+"confidence": 0.34,
 "match_method": "canonical",
-"preferred_label": "سوگند یاد کردن"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "یهوه"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "اورشلیم"
+"preferred_label": "پاک"
 },
 {
 "id": "keyterm:Love",
@@ -161,18 +140,32 @@
 "preferred_label": "محبت"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "اورشلیم"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "یهوه"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "سوگند یاد کردن"
+},
+{
 "id": "place:BetherMountain",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "باتِر"
-},
-{
-"id": "person:Asahel",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "عسائیل"
 },
 {
 "id": "person:Abishai",
@@ -182,18 +175,25 @@
 "preferred_label": "ابیشای"
 },
 {
-"id": "person:Zeruiah",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "صرویه"
-},
-{
 "id": "place:Bath-rabbim",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "بیت ربیم"
+},
+{
+"id": "person:Asahel",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "عسائیل"
+},
+{
+"id": "person:Zeruiah",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "صرویه"
 },
 {
 "id": "place:Heshbon",
@@ -203,20 +203,6 @@
 "preferred_label": "حشبون"
 },
 {
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "دمشق"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "داوود"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.18,
@@ -224,11 +210,11 @@
 "preferred_label": "برکت دادن"
 },
 {
-"id": "person:Joab",
-"type": "person",
+"id": "place:Damascus",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "یوآب"
+"preferred_label": "دمشق"
 },
 {
 "id": "place:Lebanon",
@@ -238,25 +224,25 @@
 "preferred_label": "لبنان"
 },
 {
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "یوآب"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "داوود"
+},
+{
 "id": "fauna:Ibex",
 "type": "fauna",
 "confidence": 0.1333,
 "match_method": "canonical",
 "preferred_label": "بز کوهی"
-},
-{
-"id": "fauna:Oryx",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "تیل یا غزال تیزشاخ"
-},
-{
-"id": "fauna:BubalHartebeest",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "گاو کوهی شامی"
 },
 {
 "id": "fauna:Hartebeest",
@@ -266,6 +252,20 @@
 "preferred_label": "گاوکوهی آفریقایی"
 },
 {
+"id": "fauna:BubalHartebeest",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "گاو کوهی شامی"
+},
+{
+"id": "fauna:Oryx",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "تیل یا غزال تیزشاخ"
+},
+{
 "id": "fauna:Addax",
 "type": "fauna",
 "confidence": 0.1333,
@@ -273,11 +273,11 @@
 "preferred_label": "آداکس"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
+"id": "realia:Tower",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "بز"
+"preferred_label": "برج"
 },
 {
 "id": "realia:Trap",
@@ -287,11 +287,11 @@
 "preferred_label": "تله"
 },
 {
-"id": "flora:BalsamTree",
-"type": "flora",
+"id": "fauna:Flock",
+"type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "درخت بلسان"
+"preferred_label": "گله"
 },
 {
 "id": "realia:Window",
@@ -299,6 +299,13 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "پنجره"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "بز"
 },
 {
 "id": "fauna:Bird",
@@ -322,18 +329,11 @@
 "preferred_label": "سوسن"
 },
 {
-"id": "realia:Tower",
-"type": "realia",
+"id": "flora:BalsamTree",
+"type": "flora",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "برج"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "گله"
+"preferred_label": "درخت بلسان"
 }
 ]
 }

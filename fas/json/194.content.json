@@ -71,18 +71,18 @@
 "preferred_label": "جلعاد"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "اسرائیل"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "مصر"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "اسرائیل"
 },
 {
 "id": "flora:Ladanum",
@@ -113,6 +113,13 @@
 "preferred_label": "منیت"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "یهودا"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.2143,
@@ -120,11 +127,25 @@
 "preferred_label": "سبط یهودا"
 },
 {
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "اسماعیل"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "یهوه"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "هدیه"
 },
 {
 "id": "person:Moses",
@@ -141,60 +162,11 @@
 "preferred_label": "بابل"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "هدیه"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "اسماعیل"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "یهودا"
-},
-{
 "id": "fauna:Onycha",
 "type": "fauna",
 "confidence": 0.1829,
 "match_method": "canonical",
 "preferred_label": "اظفار"
-},
-{
-"id": "flora:Almond",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "بادام"
-},
-{
-"id": "flora:PistachioNuts",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "پسته"
-},
-{
-"id": "flora:Frankincense",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "کندر"
-},
-{
-"id": "flora:Fennel",
-"type": "flora",
-"confidence": 0.1829,
-"match_method": "canonical",
-"preferred_label": "رازیانه"
 },
 {
 "id": "flora:Millet",
@@ -204,11 +176,32 @@
 "preferred_label": "ارزن"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1543,
+"id": "flora:PistachioNuts",
+"type": "flora",
+"confidence": 0.1829,
 "match_method": "canonical",
-"preferred_label": "شتر"
+"preferred_label": "پسته"
+},
+{
+"id": "flora:Almond",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "بادام"
+},
+{
+"id": "flora:Fennel",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "رازیانه"
+},
+{
+"id": "flora:Frankincense",
+"type": "flora",
+"confidence": 0.1829,
+"match_method": "canonical",
+"preferred_label": "کندر"
 },
 {
 "id": "flora:Wheat",
@@ -218,11 +211,18 @@
 "preferred_label": "گندم"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:AnointingOil",
+"type": "realia",
 "confidence": 0.1543,
 "match_method": "canonical",
-"preferred_label": "سقز"
+"preferred_label": "روغن مسح"
+},
+{
+"id": "fauna:Camel",
+"type": "fauna",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "شتر"
 },
 {
 "id": "realia:OliveOil",
@@ -232,11 +232,11 @@
 "preferred_label": "روغن زیتون"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
+"id": "flora:Terebinth",
+"type": "flora",
 "confidence": 0.1543,
 "match_method": "canonical",
-"preferred_label": "روغن مسح"
+"preferred_label": "سقز"
 }
 ]
 }

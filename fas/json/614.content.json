@@ -152,25 +152,18 @@
 "preferred_label": "یک فرشته"
 },
 {
-"id": "deity:ThirdLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "موجود زندهٔ سوم"
-},
-{
-"id": "deity:SecondLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "موجود زنده دوم"
-},
-{
 "id": "deity:FirstLivingCreature",
 "type": "deity",
 "confidence": 0.2765,
 "match_method": "canonical",
 "preferred_label": "نخستین موجود زنده"
+},
+{
+"id": "deity:ThirdLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
+"match_method": "canonical",
+"preferred_label": "موجود زندهٔ سوم"
 },
 {
 "id": "deity:FourthLivingCreature",
@@ -180,18 +173,11 @@
 "preferred_label": "چهارمین موجود زنده"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2529,
+"id": "deity:SecondLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
 "match_method": "canonical",
-"preferred_label": "مقدس"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "حیات"
+"preferred_label": "موجود زنده دوم"
 },
 {
 "id": "keyterm:Always",
@@ -208,6 +194,20 @@
 "preferred_label": "یقیناً!"
 },
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "حیات"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "مقدس"
+},
+{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1929,
@@ -215,11 +215,32 @@
 "preferred_label": "کاسه"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "جلال"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "روح"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "فدیه دادن"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "صدای غیبی"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -236,34 +257,6 @@
 "preferred_label": "دعا کردن"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "روح"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "جلال"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "صدای غیبی"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "دینار"
-},
-{
 "id": "realia:Balance",
 "type": "realia",
 "confidence": 0.1282,
@@ -278,53 +271,11 @@
 "preferred_label": "کوارت"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "جو"
-},
-{
-"id": "fauna:Vulture",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "لاشخور"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "گندم"
-},
-{
-"id": "realia:Incense",
+"id": "realia:Denarius",
 "type": "realia",
-"confidence": 0.1165,
+"confidence": 0.1282,
 "match_method": "canonical",
-"preferred_label": "بخور"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "بربط"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "گاو"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "روغن زیتون"
+"preferred_label": "دینار"
 },
 {
 "id": "fauna:Lion",
@@ -341,6 +292,27 @@
 "preferred_label": "اسب"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "گندم"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "گاو"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "بربط"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
@@ -348,11 +320,39 @@
 "preferred_label": "طومار"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "بخور"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "شراب"
+},
+{
+"id": "fauna:Vulture",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "لاشخور"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "روغن زیتون"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "جو"
 }
 ]
 }

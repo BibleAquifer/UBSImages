@@ -288,13 +288,6 @@
 "preferred_label": "یهوه"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
-"confidence": 0.3483,
-"match_method": "canonical",
-"preferred_label": "انار"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.3483,
@@ -302,11 +295,11 @@
 "preferred_label": "درخت زیتون"
 },
 {
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.3429,
+"id": "flora:Pomegranate",
+"type": "flora",
+"confidence": 0.3483,
 "match_method": "canonical",
-"preferred_label": "سبط یهودا"
+"preferred_label": "انار"
 },
 {
 "id": "person:Judah.4",
@@ -314,6 +307,13 @@
 "confidence": 0.3429,
 "match_method": "canonical",
 "preferred_label": "یهودا"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.3429,
+"match_method": "canonical",
+"preferred_label": "سبط یهودا"
 },
 {
 "id": "place:Jerusalem",
@@ -344,6 +344,20 @@
 "preferred_label": "اشعیا"
 },
 {
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "آشور"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "مصر"
+},
+{
 "id": "person:Hezekiah",
 "type": "person",
 "confidence": 0.2214,
@@ -358,20 +372,6 @@
 "preferred_label": "اسرائیل"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "مصر"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "آشور"
-},
-{
 "id": "place:EshcolValley",
 "type": "place",
 "confidence": 0.1655,
@@ -379,32 +379,32 @@
 "preferred_label": "دره اشکول"
 },
 {
+"id": "realia:Pit",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "چاه"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "سبد"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "گله"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1614,
 "match_method": "canonical",
 "preferred_label": "بز"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "بوته خار"
-},
-{
-"id": "realia:FigCake",
-"type": "realia",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "قرص انجیر"
-},
-{
-"id": "flora:Thistle",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "خار"
 },
 {
 "id": "flora:Coriander",
@@ -421,11 +421,11 @@
 "preferred_label": "گاو"
 },
 {
-"id": "realia:Basket",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "سبد"
+"preferred_label": "عوسج"
 },
 {
 "id": "flora:Acacia",
@@ -435,60 +435,25 @@
 "preferred_label": "اقاقیا"
 },
 {
-"id": "realia:Pit",
+"id": "realia:FigCake",
 "type": "realia",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "چاه"
+"preferred_label": "قرص انجیر"
 },
 {
-"id": "flora:Boxthorn",
+"id": "flora:Brier",
 "type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "عوسج"
+"preferred_label": "بوته خار"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "flora:Thistle",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "گله"
-},
-{
-"id": "person:Zedekiah.3",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "صدقیا"
-},
-{
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "شَبّات"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "بابل"
-},
-{
-"id": "person:Jehoiachin",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "یهویاکین"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "آسمان"
+"preferred_label": "خار"
 },
 {
 "id": "keyterm:BringHonorAndGloryOnOneself",
@@ -498,18 +463,11 @@
 "preferred_label": "برای خود عزت و جلال آوردن"
 },
 {
-"id": "person:David",
-"type": "person",
+"id": "keyterm:Fear",
+"type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "داوود"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "ارمیا"
+"preferred_label": "ترس"
 },
 {
 "id": "keyterm:Love",
@@ -519,39 +477,25 @@
 "preferred_label": "محبت"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:WithdrawOneself",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "ترس"
+"preferred_label": "کناره‌گیری کردن"
 },
 {
-"id": "keyterm:DetestedThing",
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "چیز نفرت‌انگیز"
+"preferred_label": "شَبّات"
 },
 {
-"id": "keyterm:LeanOn",
-"type": "keyterm",
+"id": "person:Jehoiachin",
+"type": "person",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "توکل کردن"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "بعل"
-},
-{
-"id": "group:Chaldea",
-"type": "group",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "کلدانی‌ها"
+"preferred_label": "یهویاکین"
 },
 {
 "id": "person:Jehoiakim",
@@ -568,11 +512,39 @@
 "preferred_label": "نبوکدنصر"
 },
 {
-"id": "keyterm:WithdrawOneself",
+"id": "person:Zedekiah.3",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "صدقیا"
+},
+{
+"id": "keyterm:DetestedThing",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "کناره‌گیری کردن"
+"preferred_label": "چیز نفرت‌انگیز"
+},
+{
+"id": "deity:Baal",
+"type": "deity",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "بعل"
+},
+{
+"id": "group:Chaldea",
+"type": "group",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "کلدانی‌ها"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "ارمیا"
 },
 {
 "id": "place:Chaldea",
@@ -582,11 +554,32 @@
 "preferred_label": "کلدانیه"
 },
 {
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.1007,
+"id": "person:David",
+"type": "person",
+"confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "صنعتگر"
+"preferred_label": "داوود"
+},
+{
+"id": "keyterm:LeanOn",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "توکل کردن"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "بابل"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "آسمان"
 },
 {
 "id": "realia:AnimalPen",
@@ -596,11 +589,11 @@
 "preferred_label": "آغل"
 },
 {
-"id": "flora:DatePalm",
-"type": "flora",
+"id": "fauna:Mule",
+"type": "fauna",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "درخت خرما"
+"preferred_label": "قاطر"
 },
 {
 "id": "realia:Image",
@@ -610,25 +603,18 @@
 "preferred_label": "تصویر"
 },
 {
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "روغن زیتون"
+},
+{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "غله"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "علف"
-},
-{
-"id": "realia:Scroll",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "طومار"
 },
 {
 "id": "flora:Wheat",
@@ -638,11 +624,11 @@
 "preferred_label": "گندم"
 },
 {
-"id": "realia:Wine",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "شراب"
+"preferred_label": "روغن مسح"
 },
 {
 "id": "realia:House",
@@ -652,32 +638,25 @@
 "preferred_label": "خانه"
 },
 {
+"id": "realia:Scroll",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "طومار"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "علف"
+},
+{
 "id": "realia:Winepress",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "چرخشت"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "روغن زیتون"
-},
-{
-"id": "fauna:Locust",
-"type": "fauna",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "ملخ"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "روغن مسح"
 },
 {
 "id": "fauna:Donkey",
@@ -687,11 +666,18 @@
 "preferred_label": "الاغ"
 },
 {
-"id": "fauna:Mule",
-"type": "fauna",
+"id": "realia:Wine",
+"type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "قاطر"
+"preferred_label": "شراب"
+},
+{
+"id": "flora:DatePalm",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "درخت خرما"
 },
 {
 "id": "realia:Sheepfold",
@@ -699,6 +685,20 @@
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "آغل گوسفندان"
+},
+{
+"id": "fauna:Locust",
+"type": "fauna",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "ملخ"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "صنعتگر"
 }
 ]
 }

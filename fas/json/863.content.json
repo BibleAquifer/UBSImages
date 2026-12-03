@@ -296,11 +296,11 @@
 "preferred_label": "ذراع"
 },
 {
-"id": "realia:ArkOfTheCovenant",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.3498,
 "match_method": "canonical",
-"preferred_label": "صندوق عهد"
+"preferred_label": "مذبح خیمهٔ عبادت"
 },
 {
 "id": "realia:TempleAltar",
@@ -310,11 +310,11 @@
 "preferred_label": "مذبح معبد"
 },
 {
-"id": "realia:TabernacleAltar",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
 "confidence": 0.3498,
 "match_method": "canonical",
-"preferred_label": "مذبح خیمهٔ عبادت"
+"preferred_label": "صندوق عهد"
 },
 {
 "id": "realia:Altar",
@@ -380,13 +380,6 @@
 "preferred_label": "دوگونگ"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.1668,
-"match_method": "canonical",
-"preferred_label": "پارچه رنگ‌شده"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.1668,
@@ -394,11 +387,11 @@
 "preferred_label": "چرم"
 },
 {
-"id": "person:Bezalel",
-"type": "person",
-"confidence": 0.1659,
+"id": "realia:DyedCloth",
+"type": "realia",
+"confidence": 0.1668,
 "match_method": "canonical",
-"preferred_label": "بِصَلئیل"
+"preferred_label": "پارچه رنگ‌شده"
 },
 {
 "id": "keyterm:DailyLife",
@@ -408,11 +401,11 @@
 "preferred_label": "زندگی روزمره"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.162,
+"id": "person:Bezalel",
+"type": "person",
+"confidence": 0.1659,
 "match_method": "canonical",
-"preferred_label": "انجیر"
+"preferred_label": "بِصَلئیل"
 },
 {
 "id": "realia:Cloak",
@@ -422,13 +415,6 @@
 "preferred_label": "ردا"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.162,
-"match_method": "canonical",
-"preferred_label": "بره"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.162,
@@ -436,18 +422,18 @@
 "preferred_label": "مو"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.161,
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "یهودیان"
+"preferred_label": "انجیر"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.161,
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "یهوه"
+"preferred_label": "بره"
 },
 {
 "id": "keyterm:Always",
@@ -457,11 +443,11 @@
 "preferred_label": "همیشه"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "توانایی"
+"preferred_label": "یهوه"
 },
 {
 "id": "person:Jesus.2",
@@ -471,11 +457,18 @@
 "preferred_label": "عیسی"
 },
 {
-"id": "flora:Laurustinus",
-"type": "flora",
-"confidence": 0.1059,
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "هفت‌کول"
+"preferred_label": "توانایی"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "یهودیان"
 },
 {
 "id": "flora:Juniper",
@@ -492,32 +485,18 @@
 "preferred_label": "پارچه ارغوانی"
 },
 {
-"id": "realia:Screen",
-"type": "realia",
-"confidence": 0.101,
+"id": "flora:Laurustinus",
+"type": "flora",
+"confidence": 0.1059,
 "match_method": "canonical",
-"preferred_label": "پرده"
+"preferred_label": "هفت‌کول"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:Myrtle",
 "type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "درخت زیتون"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "سرو آزاد"
-},
-{
-"id": "realia:Tablet",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "لوح"
+"preferred_label": "آس"
 },
 {
 "id": "flora:Reed",
@@ -527,6 +506,20 @@
 "preferred_label": "نی"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "سرو آزاد"
+},
+{
+"id": "realia:Screen",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "پرده"
+},
+{
 "id": "flora:PineTree",
 "type": "flora",
 "confidence": 0.101,
@@ -534,25 +527,11 @@
 "preferred_label": "کاج حلب"
 },
 {
-"id": "realia:HornsOfAltar",
+"id": "realia:Tablet",
 "type": "realia",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "شاخ‌های مذبح"
-},
-{
-"id": "flora:Fir",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "صنوبر"
-},
-{
-"id": "flora:Myrtle",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "آس"
+"preferred_label": "لوح"
 },
 {
 "id": "flora:JuniperTree",
@@ -567,6 +546,27 @@
 "confidence": 0.101,
 "match_method": "canonical",
 "preferred_label": "سرو"
+},
+{
+"id": "realia:HornsOfAltar",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "شاخ‌های مذبح"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "درخت زیتون"
+},
+{
+"id": "flora:Fir",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "صنوبر"
 }
 ]
 }

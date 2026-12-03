@@ -191,18 +191,18 @@
 "preferred_label": "مُرّ"
 },
 {
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.3807,
-"match_method": "canonical",
-"preferred_label": "درخت بلسان"
-},
-{
 "id": "flora:Frankincense",
 "type": "flora",
 "confidence": 0.3807,
 "match_method": "canonical",
 "preferred_label": "کندر"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.3807,
+"match_method": "canonical",
+"preferred_label": "درخت بلسان"
 },
 {
 "id": "keyterm:Anointed",
@@ -254,13 +254,6 @@
 "preferred_label": "روغن زیتون"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.2333,
-"match_method": "canonical",
-"preferred_label": "بدن"
-},
-{
 "id": "keyterm:Pure",
 "type": "keyterm",
 "confidence": 0.2333,
@@ -273,6 +266,27 @@
 "confidence": 0.2333,
 "match_method": "canonical",
 "preferred_label": "عیسی"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2333,
+"match_method": "canonical",
+"preferred_label": "بدن"
+},
+{
+"id": "realia:Aloes",
+"type": "realia",
+"confidence": 0.1881,
+"match_method": "canonical",
+"preferred_label": "عود"
+},
+{
+"id": "realia:Pound",
+"type": "realia",
+"confidence": 0.1881,
+"match_method": "canonical",
+"preferred_label": "پوند رومی"
 },
 {
 "id": "realia:OilOfNard",
@@ -289,16 +303,9 @@
 "preferred_label": "صبر زرد"
 },
 {
-"id": "realia:Pound",
-"type": "realia",
-"confidence": 0.1881,
-"match_method": "canonical",
-"preferred_label": "پوند رومی"
-},
-{
-"id": "realia:Aloes",
-"type": "realia",
-"confidence": 0.1881,
+"id": "flora:Agarwood",
+"type": "flora",
+"confidence": 0.1807,
 "match_method": "canonical",
 "preferred_label": "عود"
 },
@@ -308,27 +315,6 @@
 "confidence": 0.1807,
 "match_method": "canonical",
 "preferred_label": "قصب‌الذریره"
-},
-{
-"id": "flora:Agarwood",
-"type": "flora",
-"confidence": 0.1807,
-"match_method": "canonical",
-"preferred_label": "عود"
-},
-{
-"id": "person:Nicodemus",
-"type": "person",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "نیقودیموس"
-},
-{
-"id": "person:Simon.4",
-"type": "person",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "شمعون"
 },
 {
 "id": "keyterm:BowDown",
@@ -345,11 +331,18 @@
 "preferred_label": "بیت‌عنیا"
 },
 {
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1733,
+"id": "person:Simon.4",
+"type": "person",
+"confidence": 0.1741,
 "match_method": "canonical",
-"preferred_label": "دینار"
+"preferred_label": "شمعون"
+},
+{
+"id": "person:Nicodemus",
+"type": "person",
+"confidence": 0.1741,
+"match_method": "canonical",
+"preferred_label": "نیقودیموس"
 },
 {
 "id": "realia:Incense",
@@ -366,39 +359,18 @@
 "preferred_label": "شراب"
 },
 {
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1733,
+"match_method": "canonical",
+"preferred_label": "دینار"
+},
+{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1667,
 "match_method": "canonical",
 "preferred_label": "شَبّات"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "فریسیان"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "گروهی از شاگردان"
-},
-{
-"id": "place:Ophir",
-"type": "place",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "اوفیر"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "هدیه"
 },
 {
 "id": "keyterm:Commandment",
@@ -408,11 +380,11 @@
 "preferred_label": "حکم"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
+"id": "place:Ophir",
+"type": "place",
 "confidence": 0.1667,
 "match_method": "canonical",
-"preferred_label": "خشایارشا"
+"preferred_label": "اوفیر"
 },
 {
 "id": "person:Lazarus.2",
@@ -429,18 +401,32 @@
 "preferred_label": "مریم"
 },
 {
-"id": "realia:MyrrhedWine",
-"type": "realia",
-"confidence": 0.1141,
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1667,
 "match_method": "canonical",
-"preferred_label": "شراب آمیخته با مُر"
+"preferred_label": "هدیه"
 },
 {
-"id": "realia:MoneyBox",
-"type": "realia",
-"confidence": 0.1141,
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1667,
 "match_method": "canonical",
-"preferred_label": "صندوق پول"
+"preferred_label": "گروهی از شاگردان"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "فریسیان"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "خشایارشا"
 },
 {
 "id": "flora:SaffronPlant",
@@ -450,6 +436,27 @@
 "preferred_label": "زعفران"
 },
 {
+"id": "realia:MoneyBox",
+"type": "realia",
+"confidence": 0.1141,
+"match_method": "canonical",
+"preferred_label": "صندوق پول"
+},
+{
+"id": "realia:MyrrhedWine",
+"type": "realia",
+"confidence": 0.1141,
+"match_method": "canonical",
+"preferred_label": "شراب آمیخته با مُر"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "اسب"
+},
+{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.1067,
@@ -457,11 +464,11 @@
 "preferred_label": "تختخواب"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
+"id": "realia:Wagon",
+"type": "realia",
 "confidence": 0.1067,
 "match_method": "canonical",
-"preferred_label": "بره"
+"preferred_label": "ارابه"
 },
 {
 "id": "flora:Wheat",
@@ -469,20 +476,6 @@
 "confidence": 0.1067,
 "match_method": "canonical",
 "preferred_label": "گندم"
-},
-{
-"id": "flora:Lily",
-"type": "flora",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "سوسن"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "کیسه"
 },
 {
 "id": "flora:Vine",
@@ -499,18 +492,25 @@
 "preferred_label": "روغن مسح"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "اسب"
-},
-{
-"id": "realia:Wagon",
+"id": "realia:Bag",
 "type": "realia",
 "confidence": 0.1067,
 "match_method": "canonical",
-"preferred_label": "ارابه"
+"preferred_label": "کیسه"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "بره"
+},
+{
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "سوسن"
 }
 ]
 }

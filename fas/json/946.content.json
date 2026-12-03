@@ -309,18 +309,11 @@
 "preferred_label": "اعلام کردن"
 },
 {
-"id": "place:Judea",
-"type": "place",
+"id": "group:MilitaryMembers",
+"type": "group",
 "confidence": 0.1655,
 "match_method": "canonical",
-"preferred_label": "یهودیه"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.1655,
-"match_method": "canonical",
-"preferred_label": "یحیی"
+"preferred_label": "نظامیان"
 },
 {
 "id": "keyterm:Example",
@@ -330,6 +323,13 @@
 "preferred_label": "نماد"
 },
 {
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.1655,
+"match_method": "canonical",
+"preferred_label": "حقیقت"
+},
+{
 "id": "keyterm:Baptist",
 "type": "keyterm",
 "confidence": 0.1655,
@@ -337,18 +337,11 @@
 "preferred_label": "تعمیددهنده"
 },
 {
-"id": "group:MilitaryMembers",
-"type": "group",
-"confidence": 0.1655,
-"match_method": "canonical",
-"preferred_label": "نظامیان"
-},
-{
-"id": "person:Jonah.2",
+"id": "person:John",
 "type": "person",
 "confidence": 0.1655,
 "match_method": "canonical",
-"preferred_label": "یونس"
+"preferred_label": "یحیی"
 },
 {
 "id": "keyterm:Disbelieve",
@@ -358,60 +351,25 @@
 "preferred_label": "ایمان نیاوردن"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
+"id": "person:Jonah.2",
+"type": "person",
 "confidence": 0.1655,
 "match_method": "canonical",
-"preferred_label": "حقیقت"
+"preferred_label": "یونس"
 },
 {
-"id": "group:Pharisee",
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.1655,
+"match_method": "canonical",
+"preferred_label": "یهودیه"
+},
+{
+"id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "فریسیان"
-},
-{
-"id": "keyterm:Unfaithful",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "خیانت کردن"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "نجات"
-},
-{
-"id": "group:GenericOfficials",
-"type": "group",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "مقامات دولتی"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "تقدیس"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "ایمان آوردن"
-},
-{
-"id": "keyterm:Teaching",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "تعلیم"
+"preferred_label": "مقامات مذهبی"
 },
 {
 "id": "person:Peter",
@@ -421,6 +379,20 @@
 "preferred_label": "پطرس"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "ترس"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "یقیناً!"
+},
+{
 "id": "keyterm:Ought",
 "type": "keyterm",
 "confidence": 0.1607,
@@ -428,11 +400,18 @@
 "preferred_label": "موظف"
 },
 {
-"id": "deity:Satan",
+"id": "keyterm:Consecration.2",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "تقدیس"
+},
+{
+"id": "deity:Angel",
 "type": "deity",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "شیطان"
+"preferred_label": "یک فرشته"
 },
 {
 "id": "keyterm:Heaven",
@@ -442,32 +421,25 @@
 "preferred_label": "آسمان"
 },
 {
-"id": "keyterm:GoodNews",
-"type": "keyterm",
+"id": "deity:Satan",
+"type": "deity",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "مژده"
+"preferred_label": "شیطان"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "زندگی کردن"
-},
-{
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "دل"
-},
-{
-"id": "group:ReligiousOfficials",
+"id": "group:GenericOfficials",
 "type": "group",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "مقامات مذهبی"
+"preferred_label": "مقامات دولتی"
+},
+{
+"id": "keyterm:Parable",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "مَثَل"
 },
 {
 "id": "keyterm:Commandment",
@@ -484,67 +456,11 @@
 "preferred_label": "طلبیدن"
 },
 {
-"id": "keyterm:Fornication",
+"id": "keyterm:GoodNews",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "زنا"
-},
-{
-"id": "place:Nazareth",
-"type": "place",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "ناصره"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "ترس"
-},
-{
-"id": "person:Pilate",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "پیلاتُس"
-},
-{
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "نجاست"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "یک فرشته"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "گناه کردن"
-},
-{
-"id": "keyterm:Parable",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "مَثَل"
-},
-{
-"id": "person:GenericServant",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "یک خادم"
+"preferred_label": "مژده"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -554,18 +470,95 @@
 "preferred_label": "مایه شادی"
 },
 {
-"id": "keyterm:Surely",
+"id": "place:Nazareth",
+"type": "place",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "ناصره"
+},
+{
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "یقیناً!"
+"preferred_label": "نجاست"
 },
 {
-"id": "realia:Bowl",
-"type": "realia",
-"confidence": 0.1055,
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "تشت"
+"preferred_label": "نجات"
+},
+{
+"id": "keyterm:Unfaithful",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "خیانت کردن"
+},
+{
+"id": "keyterm:Teaching",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "تعلیم"
+},
+{
+"id": "keyterm:Live.3",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "زندگی کردن"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "ایمان آوردن"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "زنا"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "دل"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "فریسیان"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "گناه کردن"
+},
+{
+"id": "person:Pilate",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "پیلاتُس"
+},
+{
+"id": "person:GenericServant",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "یک خادم"
 },
 {
 "id": "realia:Cushion",
@@ -589,6 +582,13 @@
 "preferred_label": "حوله"
 },
 {
+"id": "realia:Bowl",
+"type": "realia",
+"confidence": 0.1055,
+"match_method": "canonical",
+"preferred_label": "تشت"
+},
+{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1007,
@@ -596,18 +596,18 @@
 "preferred_label": "غله"
 },
 {
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "علف"
-},
-{
 "id": "realia:Synagogue",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "کنیسه"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "علف"
 },
 {
 "id": "realia:Trumpet",

@@ -88,11 +88,11 @@
 "preferred_label": "فلاخن"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "فلسطینیان"
+"preferred_label": "فلسطین"
 },
 {
 "id": "deity:Lord",
@@ -102,11 +102,11 @@
 "preferred_label": "یهوه"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "فلسطین"
+"preferred_label": "فلسطینیان"
 },
 {
 "id": "person:David",
@@ -114,20 +114,6 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "داوود"
-},
-{
-"id": "person:Uzziah",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "عُزیا"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "نادان"
 },
 {
 "id": "place:Kir",
@@ -144,11 +130,18 @@
 "preferred_label": "جلال"
 },
 {
-"id": "realia:Pouch",
-"type": "realia",
-"confidence": 0.1491,
+"id": "person:Uzziah",
+"type": "person",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "کیسه"
+"preferred_label": "عُزیا"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "نادان"
 },
 {
 "id": "realia:Breastplate",
@@ -165,6 +158,27 @@
 "preferred_label": "بوریا"
 },
 {
+"id": "realia:Pouch",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "کیسه"
+},
+{
+"id": "realia:Rod",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "عصا"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "گله"
+},
+{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.1309,
@@ -172,25 +186,11 @@
 "preferred_label": "شمشیر"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "بز"
-},
-{
-"id": "realia:CookingPot",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "دیگ پخت‌وپز"
-},
-{
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "کمان"
+"preferred_label": "مذبح خیمهٔ عبادت"
 },
 {
 "id": "realia:TempleAltar",
@@ -200,6 +200,41 @@
 "preferred_label": "مذبح معبد"
 },
 {
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "بز"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "عصا"
+},
+{
+"id": "realia:CookingPot",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "دیگ پخت‌وپز"
+},
+{
+"id": "realia:Helmet",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "کلاه‌خود"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "مو"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.1309,
@@ -207,11 +242,25 @@
 "preferred_label": "مذبح"
 },
 {
-"id": "realia:Spear",
+"id": "realia:Bag",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "نیزه"
+"preferred_label": "کیسه"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "کمان"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "شراب"
 },
 {
 "id": "fauna:Lamb",
@@ -228,39 +277,11 @@
 "preferred_label": "مذبح سنگی"
 },
 {
-"id": "realia:Rod",
+"id": "realia:Spear",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "عصا"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "مذبح خیمهٔ عبادت"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "کیسه"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "مو"
-},
-{
-"id": "realia:Staff",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "عصا"
+"preferred_label": "نیزه"
 },
 {
 "id": "realia:SmallShield",
@@ -268,27 +289,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "سپر کوچک"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "شراب"
-},
-{
-"id": "realia:Helmet",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "کلاه‌خود"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "گله"
 }
 ]
 }

@@ -242,18 +242,18 @@
 "preferred_label": "یهوه"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2963,
-"match_method": "canonical",
-"preferred_label": "خانه"
-},
-{
 "id": "realia:Staff",
 "type": "realia",
 "confidence": 0.2963,
 "match_method": "canonical",
 "preferred_label": "عصا"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2963,
+"match_method": "canonical",
+"preferred_label": "خانه"
 },
 {
 "id": "realia:MeasuringRod",
@@ -277,18 +277,18 @@
 "preferred_label": "ذراع"
 },
 {
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.2281,
+"match_method": "canonical",
+"preferred_label": "تعظیم کردن"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
 "preferred_label": "یحیی"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2281,
-"match_method": "canonical",
-"preferred_label": "اسرائیل"
 },
 {
 "id": "keyterm:LeanOn",
@@ -298,11 +298,11 @@
 "preferred_label": "توکل کردن"
 },
 {
-"id": "keyterm:BowDown",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
-"preferred_label": "تعظیم کردن"
+"preferred_label": "اسرائیل"
 },
 {
 "id": "realia:SourWine",
@@ -312,11 +312,11 @@
 "preferred_label": "شراب ترشیده"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Doorstep",
 "type": "realia",
 "confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "شالوده"
+"preferred_label": "آستانه در"
 },
 {
 "id": "flora:Grass",
@@ -326,13 +326,6 @@
 "preferred_label": "علف"
 },
 {
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1681,
-"match_method": "canonical",
-"preferred_label": "آستانه در"
-},
-{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1681,
@@ -340,11 +333,11 @@
 "preferred_label": "معبد"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1641,
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "داوری"
+"preferred_label": "شالوده"
 },
 {
 "id": "place:Euphrates",
@@ -354,25 +347,11 @@
 "preferred_label": "رود فرات"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "یهودیان"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "ایلیا"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "رود نیل"
+"preferred_label": "اشیره"
 },
 {
 "id": "keyterm:Truth",
@@ -382,6 +361,20 @@
 "preferred_label": "حقیقت"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "رود نیل"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "داوری"
+},
+{
 "id": "place:Cush.2",
 "type": "place",
 "confidence": 0.1641,
@@ -389,18 +382,11 @@
 "preferred_label": "کوش"
 },
 {
-"id": "deity:Asherah",
-"type": "deity",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "اشیره"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "یک فرشته"
+"preferred_label": "ایلیا"
 },
 {
 "id": "person:Jesus.2",
@@ -410,11 +396,18 @@
 "preferred_label": "عیسی"
 },
 {
-"id": "flora:Cattails",
-"type": "flora",
-"confidence": 0.1103,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "نی لویی"
+"preferred_label": "یهودیان"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "یک فرشته"
 },
 {
 "id": "realia:Crown.2",
@@ -424,32 +417,11 @@
 "preferred_label": "تاج"
 },
 {
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "بوته خار"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "تاج"
-},
-{
-"id": "realia:Pen",
-"type": "realia",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "قلم"
-},
-{
-"id": "flora:LotusPlants",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "کُنار"
 },
 {
 "id": "realia:Ink",
@@ -466,11 +438,39 @@
 "preferred_label": "اقاقیا"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
+"id": "flora:LotusPlants",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "کُنار"
+},
+{
+"id": "flora:Cattails",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "نی لویی"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "بوته خار"
+},
+{
+"id": "realia:Pen",
+"type": "realia",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "قلم"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "شغال"
+"preferred_label": "تیرک مقدس"
 },
 {
 "id": "realia:Thread",
@@ -480,11 +480,18 @@
 "preferred_label": "نخ"
 },
 {
-"id": "realia:Room",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "اتاق"
+"preferred_label": "عوسج"
+},
+{
+"id": "flora:Papyrus",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "پاپیروس"
 },
 {
 "id": "realia:Lamp",
@@ -508,18 +515,18 @@
 "preferred_label": "کتان"
 },
 {
-"id": "flora:Papyrus",
-"type": "flora",
+"id": "fauna:Jackal",
+"type": "fauna",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "پاپیروس"
+"preferred_label": "شغال"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Room",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "تیرک مقدس"
+"preferred_label": "اتاق"
 },
 {
 "id": "realia:CityWall",
@@ -527,13 +534,6 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "حصار شهر"
-},
-{
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "عوسج"
 }
 ]
 }
