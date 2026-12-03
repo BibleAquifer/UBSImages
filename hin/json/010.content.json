@@ -162,6 +162,13 @@
 "preferred_label": "यहोवा"
 },
 {
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.44,
+"match_method": "canonical",
+"preferred_label": "लकड़बग्घा"
+},
+{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.44,
@@ -169,11 +176,18 @@
 "preferred_label": "सियार"
 },
 {
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.44,
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "लकड़बग्घा"
+"preferred_label": "शाऊल"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "पलिश्त"
 },
 {
 "id": "keyterm:IntactState",
@@ -190,25 +204,11 @@
 "preferred_label": "पलिश्ती"
 },
 {
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "शाऊल"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "दाऊद"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "पलिश्त"
 },
 {
 "id": "fauna:Dove",
@@ -225,32 +225,11 @@
 "preferred_label": "चन्दन"
 },
 {
-"id": "keyterm:Salvation",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "उद्धार"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "मूर्ख"
-},
-{
-"id": "keyterm:UncircumcisedPerson",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "खतनारहित व्यक्ति"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
+"preferred_label": "वाचा"
 },
 {
 "id": "keyterm:Foolish",
@@ -260,32 +239,32 @@
 "preferred_label": "मूर्खतापूर्ण"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "यरूशलेम"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "उद्धार"
+},
+{
+"id": "keyterm:UncircumcisedPerson",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "खतनारहित व्यक्ति"
+},
+{
 "id": "person:Hushai",
 "type": "person",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "हूशै"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "यूसुफ"
-},
-{
-"id": "keyterm:Safety",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "सुरक्षा"
 },
 {
 "id": "keyterm:Authority.2",
@@ -295,18 +274,32 @@
 "preferred_label": "अधिकार"
 },
 {
-"id": "keyterm:Covenant",
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "यूसुफ"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "वाचा"
+"preferred_label": "योग्यता"
 },
 {
-"id": "fauna:WildCat",
-"type": "fauna",
-"confidence": 0.121,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "जंगली बिल्ली"
+"preferred_label": "मूर्ख"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "सुरक्षा"
 },
 {
 "id": "fauna:Leopard",
@@ -316,53 +309,11 @@
 "preferred_label": "चीता"
 },
 {
-"id": "fauna:Dragon",
+"id": "fauna:WildCat",
 "type": "fauna",
-"confidence": 0.1114,
+"confidence": 0.121,
 "match_method": "canonical",
-"preferred_label": "अजगर"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "बकरी"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "अंगरखा"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "भेड़"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "घर"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "जहाज"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "गाय-बैल"
+"preferred_label": "जंगली बिल्ली"
 },
 {
 "id": "realia:Pit",
@@ -372,11 +323,11 @@
 "preferred_label": "गड्ढा"
 },
 {
-"id": "fauna:Snake",
-"type": "fauna",
+"id": "realia:Tunic.2",
+"type": "realia",
 "confidence": 0.1114,
 "match_method": "canonical",
-"preferred_label": "साँप"
+"preferred_label": "अंगरखा"
 },
 {
 "id": "fauna:Flock",
@@ -384,6 +335,55 @@
 "confidence": 0.1114,
 "match_method": "canonical",
 "preferred_label": "झुंड"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "बकरी"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "साँप"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "गाय-बैल"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "घर"
+},
+{
+"id": "fauna:Dragon",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "अजगर"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "भेड़"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "जहाज"
 }
 ]
 }

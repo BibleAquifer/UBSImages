@@ -101,20 +101,6 @@
 "preferred_label": "इस्राएल"
 },
 {
-"id": "person:Amaziah",
-"type": "person",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "अमस्याह"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.275,
@@ -127,6 +113,20 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "योआश"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
+},
+{
+"id": "person:Amaziah",
+"type": "person",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "अमस्याह"
 },
 {
 "id": "place:Lebanon",
@@ -150,13 +150,6 @@
 "preferred_label": "देवदार"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "जेबह"
-},
-{
 "id": "place:Memphis",
 "type": "place",
 "confidence": 0.1875,
@@ -164,18 +157,18 @@
 "preferred_label": "नोप"
 },
 {
-"id": "keyterm:Stupid",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "मूर्ख"
+"preferred_label": "खरा / सिद्ध"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Saying",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "यहोवा"
+"preferred_label": "नीतिवचन"
 },
 {
 "id": "person:Zalmunna",
@@ -185,11 +178,25 @@
 "preferred_label": "सल्मुन्ना"
 },
 {
-"id": "keyterm:Saying",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "नीतिवचन"
+"preferred_label": "यहोवा"
+},
+{
+"id": "place:Succoth",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "सुक्कोत"
+},
+{
+"id": "person:Gideon",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "गिदोन"
 },
 {
 "id": "keyterm:Dispossess",
@@ -206,27 +213,6 @@
 "preferred_label": "मिस्र"
 },
 {
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "गिदोन"
-},
-{
-"id": "place:Succoth",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "सुक्कोत"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "खरा / सिद्ध"
-},
-{
 "id": "person:Job",
 "type": "person",
 "confidence": 0.1875,
@@ -234,39 +220,25 @@
 "preferred_label": "अय्यूब"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1275,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "जौ"
+"preferred_label": "मूर्ख"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "शुतुर्मुर्ग"
+"preferred_label": "जेबह"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "सियार"
-},
-{
-"id": "realia:Money",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "रुपया"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "कँटीली झाड़ी"
+"preferred_label": "गड्ढा"
 },
 {
 "id": "flora:Wheat",
@@ -276,18 +248,11 @@
 "preferred_label": "गेहूँ"
 },
 {
-"id": "flora:Lily",
-"type": "flora",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "सोसन"
-},
-{
-"id": "flora:Sandalwood",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "चन्दन"
+"preferred_label": "उल्लू"
 },
 {
 "id": "flora:Weed",
@@ -297,18 +262,53 @@
 "preferred_label": "जंगली बीज"
 },
 {
-"id": "fauna:Owl",
+"id": "fauna:Ostrich",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "उल्लू"
+"preferred_label": "शुतुर्मुर्ग"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "सोसन"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "कँटीली झाड़ी"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "सियार"
+},
+{
+"id": "flora:Sandalwood",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "चन्दन"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "जौ"
+},
+{
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "गड्ढा"
+"preferred_label": "रुपया"
 }
 ]
 }

@@ -229,18 +229,18 @@
 "preferred_label": "सोने के गहने"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2935,
-"match_method": "canonical",
-"preferred_label": "मूसा"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.2935,
 "match_method": "canonical",
 "preferred_label": "मिस्र"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2935,
+"match_method": "canonical",
+"preferred_label": "मूसा"
 },
 {
 "id": "realia:Earring",
@@ -264,25 +264,11 @@
 "preferred_label": "आकोर की तराई"
 },
 {
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "चोगा"
-},
-{
 "id": "realia:Image",
 "type": "realia",
 "confidence": 0.169,
 "match_method": "canonical",
 "preferred_label": "प्रतिमा"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "घर"
 },
 {
 "id": "realia:Clothing",
@@ -292,18 +278,18 @@
 "preferred_label": "वस्त्र"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "उद्धार"
+"preferred_label": "चोगा"
 },
 {
-"id": "keyterm:PlayTheProstitute",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "व्यभिचार करना"
+"preferred_label": "घर"
 },
 {
 "id": "group:Egypt",
@@ -313,13 +299,6 @@
 "preferred_label": "मिस्री"
 },
 {
-"id": "person:Eleazar.2",
-"type": "person",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "एलीआजर"
-},
-{
 "id": "keyterm:Appease",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -327,11 +306,11 @@
 "preferred_label": "शांत करना"
 },
 {
-"id": "place:SinaiMount",
-"type": "place",
+"id": "keyterm:Disaster",
+"type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "सीनै पर्वत"
+"preferred_label": "विपत्ति"
 },
 {
 "id": "person:Saul.2",
@@ -341,6 +320,20 @@
 "preferred_label": "शाऊल"
 },
 {
+"id": "keyterm:PlayTheProstitute",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "व्यभिचार करना"
+},
+{
+"id": "place:SinaiMount",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "सीनै पर्वत"
+},
+{
 "id": "keyterm:Abomination",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -348,18 +341,25 @@
 "preferred_label": "घृणित काम"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "हठीला"
+"preferred_label": "अशुद्ध करना"
 },
 {
-"id": "keyterm:Priesthood",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "याजकपद"
+"preferred_label": "उद्धार"
+},
+{
+"id": "keyterm:DetestedThing",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "घिनौनी वस्तु"
 },
 {
 "id": "person:Rebekah",
@@ -376,32 +376,25 @@
 "preferred_label": "व्यभिचार"
 },
 {
+"id": "person:Eleazar.2",
+"type": "person",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "एलीआजर"
+},
+{
+"id": "keyterm:Stubborn",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "हठीला"
+},
+{
 "id": "keyterm:Hope",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
 "preferred_label": "आशा"
-},
-{
-"id": "keyterm:DetestedThing",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "घिनौनी वस्तु"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "विपत्ति"
-},
-{
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "अशुद्ध करना"
 },
 {
 "id": "deity:Angel",
@@ -411,11 +404,25 @@
 "preferred_label": "एक स्वर्गदूत"
 },
 {
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "याजकपद"
+},
+{
 "id": "realia:Robe",
 "type": "realia",
 "confidence": 0.111,
 "match_method": "canonical",
 "preferred_label": "बागा"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "ऊँचा स्थान"
 },
 {
 "id": "realia:PurpleCloth",
@@ -432,11 +439,11 @@
 "preferred_label": "गेहूँ"
 },
 {
-"id": "flora:Lily",
+"id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1045,
 "match_method": "canonical",
-"preferred_label": "सोसन"
+"preferred_label": "दाखलता"
 },
 {
 "id": "realia:Linen",
@@ -446,25 +453,18 @@
 "preferred_label": "सनी का कपड़ा"
 },
 {
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "ऊँचा स्थान"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "दाखलता"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "दाखमधु"
+},
+{
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "सोसन"
 }
 ]
 }

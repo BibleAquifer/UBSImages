@@ -221,11 +221,11 @@
 "preferred_label": "फरात नदी"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.236,
 "match_method": "canonical",
-"preferred_label": "फ़िरौन"
+"preferred_label": "यरदन नदी"
 },
 {
 "id": "place:Edom",
@@ -235,11 +235,11 @@
 "preferred_label": "एदोम"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "person:Pharaoh.6",
+"type": "person",
 "confidence": 0.236,
 "match_method": "canonical",
-"preferred_label": "यरदन नदी"
+"preferred_label": "फ़िरौन"
 },
 {
 "id": "place:SeirMount",
@@ -247,6 +247,13 @@
 "confidence": 0.176,
 "match_method": "canonical",
 "preferred_label": "सेईर पहाड़"
+},
+{
+"id": "place:GreatSea",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "भूमध्य सागर"
 },
 {
 "id": "place:Shur",
@@ -263,39 +270,11 @@
 "preferred_label": "मिस्र का समुद्र"
 },
 {
-"id": "place:GreatSea",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "भूमध्य सागर"
-},
-{
-"id": "place:Ezion-geber",
+"id": "place:Amalek",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "एस्योनगेबेर"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "पलिश्ती"
-},
-{
-"id": "place:Ham.2",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "हाम"
-},
-{
-"id": "group:Amalek",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "अमालेकी"
+"preferred_label": "अमालेक"
 },
 {
 "id": "group:Egypt",
@@ -305,39 +284,11 @@
 "preferred_label": "मिस्री"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "मूसा"
-},
-{
-"id": "group:Canaan",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "कनानी"
-},
-{
-"id": "person:Sihon",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "सीहोन"
-},
-{
-"id": "keyterm:Proscribe.2",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "सत्यानाश के लिए अर्पण करना"
-},
-{
-"id": "place:HorMount",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "होर पर्वत"
+"preferred_label": "भय"
 },
 {
 "id": "place:Elim",
@@ -347,6 +298,13 @@
 "preferred_label": "एलीम"
 },
 {
+"id": "group:Canaan",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "कनानी"
+},
+{
 "id": "person:Og",
 "type": "person",
 "confidence": 0.168,
@@ -354,32 +312,25 @@
 "preferred_label": "ओग"
 },
 {
-"id": "keyterm:HaveInsight",
+"id": "keyterm:Proscribe.2",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "समझ रखना"
+"preferred_label": "सत्यानाश के लिए अर्पण करना"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "भय"
+"preferred_label": "सुलैमान"
 },
 {
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "एमोरी"
-},
-{
-"id": "place:Sin",
+"id": "place:HorMount",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "सीन का जंगल"
+"preferred_label": "होर पर्वत"
 },
 {
 "id": "place:Philistine",
@@ -389,18 +340,18 @@
 "preferred_label": "पलिश्त"
 },
 {
+"id": "place:Kadesh-barnea",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "कादेश-बर्ने"
+},
+{
 "id": "place:Canaan",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
 "preferred_label": "कनान"
-},
-{
-"id": "place:Amalek",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "अमालेक"
 },
 {
 "id": "place:Elath",
@@ -410,6 +361,34 @@
 "preferred_label": "एलत"
 },
 {
+"id": "place:Sin",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "सीन का जंगल"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "एमोरी"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "समझ रखना"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "पलिश्ती"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.168,
@@ -417,18 +396,46 @@
 "preferred_label": "बलवा करना"
 },
 {
-"id": "place:Kadesh-barnea",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "कादेश-बर्ने"
-},
-{
-"id": "person:Solomon",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "सुलैमान"
+"preferred_label": "मूसा"
+},
+{
+"id": "person:Sihon",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "सीहोन"
+},
+{
+"id": "place:Ezion-geber",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "एस्योनगेबेर"
+},
+{
+"id": "group:Amalek",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "अमालेकी"
+},
+{
+"id": "place:Ham.2",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "हाम"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.108,
+"match_method": "canonical",
+"preferred_label": "घोड़ा"
 },
 {
 "id": "realia:Ship",
@@ -443,13 +450,6 @@
 "confidence": 0.108,
 "match_method": "canonical",
 "preferred_label": "टिड्डी"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.108,
-"match_method": "canonical",
-"preferred_label": "घोड़ा"
 }
 ]
 }

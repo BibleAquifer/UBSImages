@@ -295,13 +295,6 @@
 "preferred_label": "भेंट की रोटी"
 },
 {
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.2914,
-"match_method": "canonical",
-"preferred_label": "हाथ"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.2914,
@@ -316,11 +309,11 @@
 "preferred_label": "बबूल"
 },
 {
-"id": "keyterm:Stain",
-"type": "keyterm",
-"confidence": 0.2257,
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.2914,
 "match_method": "canonical",
-"preferred_label": "अपवित्र करना"
+"preferred_label": "हाथ"
 },
 {
 "id": "person:Solomon",
@@ -330,25 +323,18 @@
 "preferred_label": "सुलैमान"
 },
 {
+"id": "keyterm:Stain",
+"type": "keyterm",
+"confidence": 0.2257,
+"match_method": "canonical",
+"preferred_label": "अपवित्र करना"
+},
+{
 "id": "realia:Dish",
 "type": "realia",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "परात"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1657,
-"match_method": "canonical",
-"preferred_label": "वाचा का संदूक"
-},
-{
-"id": "realia:Jug",
-"type": "realia",
-"confidence": 0.1657,
-"match_method": "canonical",
-"preferred_label": "सुराही"
 },
 {
 "id": "realia:Lamp",
@@ -358,11 +344,11 @@
 "preferred_label": "दीपक"
 },
 {
-"id": "realia:Curtain",
+"id": "realia:Jug",
 "type": "realia",
 "confidence": 0.1657,
 "match_method": "canonical",
-"preferred_label": "परदा"
+"preferred_label": "सुराही"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -370,6 +356,41 @@
 "confidence": 0.1657,
 "match_method": "canonical",
 "preferred_label": "मिलापवाला तम्बू"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1657,
+"match_method": "canonical",
+"preferred_label": "वाचा का संदूक"
+},
+{
+"id": "realia:Curtain",
+"type": "realia",
+"confidence": 0.1657,
+"match_method": "canonical",
+"preferred_label": "परदा"
+},
+{
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "पशुबलि"
+},
+{
+"id": "keyterm:Dishonor",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "अपमान करना"
+},
+{
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "वाचा का सन्दूक"
 },
 {
 "id": "keyterm:Holy",
@@ -386,39 +407,11 @@
 "preferred_label": "हिजकिय्याह"
 },
 {
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "पशुबलि"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "वाचा का सन्दूक"
-},
-{
-"id": "keyterm:Dishonor",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "अपमान करना"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1629,
 "match_method": "canonical",
 "preferred_label": "पाप करना"
-},
-{
-"id": "realia:Screen",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "परदा"
 },
 {
 "id": "realia:Bed",
@@ -428,11 +421,25 @@
 "preferred_label": "पलंग"
 },
 {
-"id": "realia:Money",
+"id": "realia:PurpleCloth",
 "type": "realia",
 "confidence": 0.1029,
 "match_method": "canonical",
-"preferred_label": "रुपया"
+"preferred_label": "बैंगनी वस्त्र"
+},
+{
+"id": "realia:Screen",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "परदा"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "अभिषेक का तेल"
 },
 {
 "id": "realia:Handbreadth",
@@ -440,6 +447,13 @@
 "confidence": 0.1029,
 "match_method": "canonical",
 "preferred_label": "चार अंगुल"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "दाखमधु"
 },
 {
 "id": "realia:OliveOil",
@@ -456,25 +470,11 @@
 "preferred_label": "तराशा हुआ पत्थर"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1029,
 "match_method": "canonical",
-"preferred_label": "अभिषेक का तेल"
-},
-{
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "बैंगनी वस्त्र"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "दाखमधु"
+"preferred_label": "रुपया"
 }
 ]
 }

@@ -253,6 +253,13 @@
 "preferred_label": "कैंची"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.1721,
+"match_method": "canonical",
+"preferred_label": "निवास की वेदी"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.1721,
@@ -274,25 +281,25 @@
 "preferred_label": "पत्थर की वेदी"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1721,
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "निवास की वेदी"
+"preferred_label": "यहूदा"
 },
 {
-"id": "keyterm:Woe",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "यरूशलेम"
+},
+{
+"id": "keyterm:Lot",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "हाय"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "मूर्ख"
+"preferred_label": "चिट्ठी"
 },
 {
 "id": "group:Judah",
@@ -309,25 +316,32 @@
 "preferred_label": "नीतिवचन"
 },
 {
+"id": "keyterm:Woe",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "हाय"
+},
+{
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "यहोवा का वचन"
+},
+{
+"id": "place:Gilgal.3",
+"type": "place",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "गिलगाल"
+},
+{
 "id": "person:Elisha",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "एलीशा"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "यहूदा"
 },
 {
 "id": "place:Edom",
@@ -344,32 +358,18 @@
 "preferred_label": "मिस्र"
 },
 {
-"id": "place:Gilgal.3",
-"type": "place",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "गिलगाल"
-},
-{
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "यहोवा का वचन"
-},
-{
-"id": "keyterm:Lot",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "चिट्ठी"
-},
-{
 "id": "keyterm:Passover",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "फसह"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "मूर्ख"
 },
 {
 "id": "flora:Colocynth",
@@ -379,6 +379,13 @@
 "preferred_label": "इंद्रायण"
 },
 {
+"id": "flora:Ivy",
+"type": "flora",
+"confidence": 0.1132,
+"match_method": "canonical",
+"preferred_label": "आइवी"
+},
+{
 "id": "realia:Bowl",
 "type": "realia",
 "confidence": 0.1132,
@@ -386,11 +393,25 @@
 "preferred_label": "तसला"
 },
 {
-"id": "flora:Ivy",
-"type": "flora",
-"confidence": 0.1132,
+"id": "realia:Lampstand.2",
+"type": "realia",
+"confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "आइवी"
+"preferred_label": "दीवट"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "घोड़ा"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "दाखलता"
 },
 {
 "id": "realia:Money",
@@ -405,27 +426,6 @@
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "कँटीली झाड़ी"
-},
-{
-"id": "realia:Lampstand.2",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "दीवट"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "दाखलता"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "घोड़ा"
 }
 ]
 }

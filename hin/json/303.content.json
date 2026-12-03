@@ -167,18 +167,18 @@
 "preferred_label": "यदूतून"
 },
 {
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.4906,
-"match_method": "canonical",
-"preferred_label": "लेवी का गोत्र"
-},
-{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.4906,
 "match_method": "canonical",
 "preferred_label": "लेवी"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.4906,
+"match_method": "canonical",
+"preferred_label": "लेवी का गोत्र"
 },
 {
 "id": "realia:Trumpet",
@@ -216,6 +216,13 @@
 "preferred_label": "डफ"
 },
 {
+"id": "person:Eliab.5",
+"type": "person",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "एलीआब"
+},
+{
 "id": "person:Jeiel.4",
 "type": "person",
 "confidence": 0.1906,
@@ -237,18 +244,60 @@
 "preferred_label": "शमीरामोत"
 },
 {
-"id": "person:Eliab.5",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "एलीआब"
-},
-{
 "id": "person:Jehiel",
 "type": "person",
 "confidence": 0.1906,
 "match_method": "canonical",
 "preferred_label": "यहीएल"
+},
+{
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "वाचा"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "प्रेम"
+},
+{
+"id": "person:Gad.2",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "गाद"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "यरूशलेम"
+},
+{
+"id": "person:Obed-edom",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "ओबेदेदोम"
+},
+{
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "वाचा का सन्दूक"
+},
+{
+"id": "person:Zechariah.2",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "जकर्याह"
 },
 {
 "id": "keyterm:Praise",
@@ -263,13 +312,6 @@
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "नातान"
-},
-{
-"id": "person:Obed-edom",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "ओबेदेदोम"
 },
 {
 "id": "keyterm:Kindness",
@@ -293,53 +335,11 @@
 "preferred_label": "भेंट"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "वाचा का सन्दूक"
-},
-{
-"id": "person:Gad.2",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "गाद"
-},
-{
-"id": "person:Zechariah.2",
-"type": "person",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "जकर्याह"
-},
-{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "एक स्वर्गदूत"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "वाचा"
 },
 {
 "id": "realia:Shaker",
@@ -356,11 +356,18 @@
 "preferred_label": "सनोवर"
 },
 {
-"id": "realia:ArkOfTheCovenant",
+"id": "flora:Juniper",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "ग्रीक सनोवर"
+},
+{
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "वाचा का संदूक"
+"preferred_label": "निवास की वेदी"
 },
 {
 "id": "realia:TempleAltar",
@@ -377,18 +384,11 @@
 "preferred_label": "वेदी"
 },
 {
-"id": "flora:Juniper",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "ग्रीक सनोवर"
-},
-{
-"id": "realia:StoneAltar",
+"id": "realia:Linen",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "पत्थर की वेदी"
+"preferred_label": "सनी का कपड़ा"
 },
 {
 "id": "flora:JuniperTree",
@@ -398,25 +398,11 @@
 "preferred_label": "फोनीशियन सनोवर"
 },
 {
-"id": "realia:TabernacleAltar",
+"id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "निवास की वेदी"
-},
-{
-"id": "realia:Linen",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "सनी का कपड़ा"
-},
-{
-"id": "flora:Fir",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "सनोवर"
+"preferred_label": "पत्थर की वेदी"
 },
 {
 "id": "realia:RamsHorn",
@@ -424,6 +410,20 @@
 "confidence": 0.1181,
 "match_method": "canonical",
 "preferred_label": "मेढ़े का सींग"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "वाचा का संदूक"
+},
+{
+"id": "flora:Fir",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "सनोवर"
 }
 ]
 }

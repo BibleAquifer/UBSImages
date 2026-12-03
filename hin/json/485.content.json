@@ -871,13 +871,6 @@
 "preferred_label": "मापने का बाँस"
 },
 {
-"id": "realia:Entrance",
-"type": "realia",
-"confidence": 0.3226,
-"match_method": "canonical",
-"preferred_label": "प्रवेशद्वार"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.3226,
@@ -885,11 +878,11 @@
 "preferred_label": "सरकण्डा"
 },
 {
-"id": "realia:TempleAltar",
+"id": "realia:Entrance",
 "type": "realia",
-"confidence": 0.319,
+"confidence": 0.3226,
 "match_method": "canonical",
-"preferred_label": "मन्दिर की वेदी"
+"preferred_label": "प्रवेशद्वार"
 },
 {
 "id": "realia:PerimiterCurtain",
@@ -897,6 +890,13 @@
 "confidence": 0.319,
 "match_method": "canonical",
 "preferred_label": "आँगन का परदा"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.319,
+"match_method": "canonical",
+"preferred_label": "मन्दिर की वेदी"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -969,6 +969,13 @@
 "preferred_label": "परमपवित्र स्थान"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2598,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.2598,
@@ -990,25 +997,11 @@
 "preferred_label": "शुद्ध"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2598,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
 "id": "realia:Room",
 "type": "realia",
 "confidence": 0.2545,
 "match_method": "canonical",
 "preferred_label": "कमरा"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.253,
-"match_method": "canonical",
-"preferred_label": "देवदार"
 },
 {
 "id": "realia:Spindle",
@@ -1018,18 +1011,18 @@
 "preferred_label": "तकली"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.253,
+"match_method": "canonical",
+"preferred_label": "देवदार"
+},
+{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.253,
 "match_method": "canonical",
 "preferred_label": "खिड़की"
-},
-{
-"id": "place:EphraimGate",
-"type": "place",
-"confidence": 0.2094,
-"match_method": "canonical",
-"preferred_label": "एप्रैम का फाटक"
 },
 {
 "id": "place:CornerGate",
@@ -1039,18 +1032,25 @@
 "preferred_label": "कोने का फाटक"
 },
 {
+"id": "place:EphraimGate",
+"type": "place",
+"confidence": 0.2094,
+"match_method": "canonical",
+"preferred_label": "एप्रैम का फाटक"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.208,
+"match_method": "canonical",
+"preferred_label": "योआश"
+},
+{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.208,
 "match_method": "canonical",
 "preferred_label": "वाचा का सन्दूक"
-},
-{
-"id": "person:Joash.3",
-"type": "person",
-"confidence": 0.208,
-"match_method": "canonical",
-"preferred_label": "योआश"
 }
 ]
 }
