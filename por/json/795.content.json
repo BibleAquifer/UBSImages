@@ -147,32 +147,11 @@
 "preferred_label": "Dagom"
 },
 {
-"id": "realia:Window",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "janela"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "caniço"
-},
-{
-"id": "realia:Reed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "vara de medir"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "caniço de medir"
 },
 {
 "id": "realia:Doorpost",
@@ -182,25 +161,32 @@
 "preferred_label": "batente"
 },
 {
+"id": "realia:Window",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "janela"
+},
+{
+"id": "realia:MeasuringReed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "caniço de medir"
+},
+{
+"id": "realia:Reed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "vara de medir"
+},
+{
 "id": "place:Tirzah",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "Tirza"
-},
-{
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "designar"
-},
-{
-"id": "place:Ashdod",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Asdode"
 },
 {
 "id": "keyterm:Deceit",
@@ -210,32 +196,18 @@
 "preferred_label": "Engano"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "oferta"
-},
-{
-"id": "person:Jeroboam",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Jeroboão"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "arca da aliança"
+},
+{
+"id": "place:Ashdod",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Asdode"
 },
 {
 "id": "keyterm:Defilement",
@@ -245,6 +217,34 @@
 "preferred_label": "contaminação"
 },
 {
+"id": "person:Jeroboam",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Jeroboão"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "oferta"
+},
+{
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "designar"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
 "id": "fauna:Owl.3",
 "type": "fauna",
 "confidence": 0.1333,
@@ -252,60 +252,11 @@
 "preferred_label": "coruja-do-deserto"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Arca da Aliança"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "bode"
-},
-{
-"id": "realia:Capital",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "capitel"
-},
-{
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "côvado"
-},
-{
-"id": "realia:WritingCase",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "estojo de escriba"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "altar do templo"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "altar"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "altar de pedra"
+"preferred_label": "rebanho"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -315,11 +266,25 @@
 "preferred_label": "altar do tabernáculo"
 },
 {
-"id": "realia:Linen",
+"id": "realia:Capital",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "linho"
+"preferred_label": "capitel"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "altar do templo"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "bode"
 },
 {
 "id": "fauna:Jackdaw",
@@ -329,6 +294,13 @@
 "preferred_label": "Gralha"
 },
 {
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "côvado"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.12,
@@ -336,11 +308,39 @@
 "preferred_label": "corvo"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Altar",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "rebanho"
+"preferred_label": "altar"
+},
+{
+"id": "realia:Linen",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "linho"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "altar de pedra"
+},
+{
+"id": "realia:WritingCase",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "estojo de escriba"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Arca da Aliança"
 }
 ]
 }

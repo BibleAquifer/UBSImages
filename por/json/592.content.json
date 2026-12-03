@@ -658,18 +658,18 @@
 "preferred_label": "Tenda do Encontro"
 },
 {
-"id": "realia:WingedCreature",
-"type": "realia",
-"confidence": 0.3173,
-"match_method": "canonical",
-"preferred_label": "criatura alada"
-},
-{
 "id": "realia:Tent",
 "type": "realia",
 "confidence": 0.3173,
 "match_method": "canonical",
 "preferred_label": "tenda"
+},
+{
+"id": "realia:WingedCreature",
+"type": "realia",
+"confidence": 0.3173,
+"match_method": "canonical",
+"preferred_label": "criatura alada"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -693,13 +693,6 @@
 "preferred_label": "testemunho"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "santo"
-},
-{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.2091,
@@ -712,6 +705,13 @@
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "abençoar"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "santo"
 },
 {
 "id": "person:Miriam",
@@ -728,11 +728,11 @@
 "preferred_label": "Arca da Aliança"
 },
 {
-"id": "person:Ichabod",
-"type": "person",
+"id": "keyterm:Speak",
+"type": "keyterm",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "Icabode"
+"preferred_label": "profetizar"
 },
 {
 "id": "place:SinaiMount",
@@ -749,11 +749,18 @@
 "preferred_label": "preceito"
 },
 {
-"id": "keyterm:Speak",
-"type": "keyterm",
+"id": "person:Ichabod",
+"type": "person",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "profetizar"
+"preferred_label": "Icabode"
+},
+{
+"id": "place:Paran",
+"type": "place",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "Parã"
 },
 {
 "id": "group:Egypt",
@@ -763,46 +770,18 @@
 "preferred_label": "egípcios"
 },
 {
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "doença infecciosa da pele"
+"preferred_label": "Temor"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:TheWay",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "oferta"
-},
-{
-"id": "keyterm:MiraculousSign",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "sinal miraculoso"
-},
-{
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "sacrifício de animais"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "força"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
+"preferred_label": "O Caminho"
 },
 {
 "id": "keyterm:Love",
@@ -812,11 +791,32 @@
 "preferred_label": "amor"
 },
 {
-"id": "place:Chebar",
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "sacrifício de animais"
+},
+{
+"id": "person:Solomon",
+"type": "person",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "Salomão"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "Um Anjo"
+},
+{
+"id": "place:HolyPlace",
 "type": "place",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "Quebar"
+"preferred_label": "Lugar Santo"
 }
 ]
 }

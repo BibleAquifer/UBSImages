@@ -332,6 +332,13 @@
 "preferred_label": "côvado"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.357,
+"match_method": "canonical",
+"preferred_label": "altar do tabernáculo"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.357,
@@ -351,13 +358,6 @@
 "confidence": 0.357,
 "match_method": "canonical",
 "preferred_label": "altar de pedra"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.357,
-"match_method": "canonical",
-"preferred_label": "altar do tabernáculo"
 },
 {
 "id": "realia:Tent",
@@ -381,13 +381,6 @@
 "preferred_label": "Moisés"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.3379,
-"match_method": "canonical",
-"preferred_label": "Arca da Aliança"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.3379,
@@ -395,11 +388,11 @@
 "preferred_label": "corda"
 },
 {
-"id": "realia:Covering",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
-"confidence": 0.2826,
+"confidence": 0.3379,
 "match_method": "canonical",
-"preferred_label": "cobertura"
+"preferred_label": "Arca da Aliança"
 },
 {
 "id": "realia:EmbroideredCloth",
@@ -407,6 +400,13 @@
 "confidence": 0.2826,
 "match_method": "canonical",
 "preferred_label": "tecido bordado"
+},
+{
+"id": "realia:Covering",
+"type": "realia",
+"confidence": 0.2826,
+"match_method": "canonical",
+"preferred_label": "cobertura"
 },
 {
 "id": "keyterm:Witness.2",
@@ -423,18 +423,18 @@
 "preferred_label": "fuso"
 },
 {
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.2783,
+"match_method": "canonical",
+"preferred_label": "tecido de púrpura"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
 "preferred_label": "linho"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.2783,
-"match_method": "canonical",
-"preferred_label": "cortina"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -444,21 +444,21 @@
 "preferred_label": "Tenda do Encontro"
 },
 {
-"id": "realia:PurpleCloth",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
-"preferred_label": "tecido de púrpura"
+"preferred_label": "cortina"
 },
 {
-"id": "realia:Peg",
+"id": "realia:Peg.2",
 "type": "realia",
 "confidence": 0.2187,
 "match_method": "canonical",
 "preferred_label": "estaca"
 },
 {
-"id": "realia:Peg.2",
+"id": "realia:Peg",
 "type": "realia",
 "confidence": 0.2187,
 "match_method": "canonical",
@@ -479,6 +479,27 @@
 "preferred_label": "Merari"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "forçar a servir"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Arão"
+},
+{
+"id": "person:Gershon",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Gérson"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1596,
@@ -491,27 +512,6 @@
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "santo"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Arão"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "forçar a servir"
-},
-{
-"id": "person:Gershon",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Gérson"
 },
 {
 "id": "fauna:Dugong",
@@ -528,18 +528,18 @@
 "preferred_label": "laço"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "azeite de oliva"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "óleo da unção"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1591,
+"match_method": "canonical",
+"preferred_label": "azeite de oliva"
 },
 {
 "id": "realia:GoatHairStrips",
@@ -549,18 +549,25 @@
 "preferred_label": "cortinas de pelo de cabra"
 },
 {
-"id": "realia:CoverLid",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "propiciatório"
-},
-{
 "id": "realia:LinenStrips",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "cortinas de linho"
+},
+{
+"id": "realia:Lampstand.2",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "candelabro"
+},
+{
+"id": "realia:CoverLid",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "propiciatório"
 },
 {
 "id": "fauna:Lamb",
@@ -570,13 +577,6 @@
 "preferred_label": "Cordeiro"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "tecido tingido"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.0996,
@@ -584,11 +584,11 @@
 "preferred_label": "couro"
 },
 {
-"id": "realia:Lampstand.2",
+"id": "realia:DyedCloth",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
-"preferred_label": "candelabro"
+"preferred_label": "tecido tingido"
 }
 ]
 }
