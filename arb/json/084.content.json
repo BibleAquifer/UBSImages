@@ -91,18 +91,18 @@
 "preferred_label": "مَلَاك"
 },
 {
-"id": "realia:Leather",
-"type": "realia",
-"confidence": 0.2775,
-"match_method": "canonical",
-"preferred_label": "جِلْد"
-},
-{
 "id": "realia:Belt",
 "type": "realia",
 "confidence": 0.2775,
 "match_method": "canonical",
 "preferred_label": "مِنْطَقَة"
+},
+{
+"id": "realia:Leather",
+"type": "realia",
+"confidence": 0.2775,
+"match_method": "canonical",
+"preferred_label": "جِلْد"
 },
 {
 "id": "fauna:Locust",
@@ -119,13 +119,6 @@
 "preferred_label": "جَمَل"
 },
 {
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.2525,
-"match_method": "canonical",
-"preferred_label": "كِيس"
-},
-{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.2525,
@@ -133,11 +126,11 @@
 "preferred_label": "دَرْج"
 },
 {
-"id": "place:Zephath",
-"type": "place",
-"confidence": 0.2063,
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.2525,
 "match_method": "canonical",
-"preferred_label": "صَفَاةَ"
+"preferred_label": "كِيس"
 },
 {
 "id": "place:Seir",
@@ -154,11 +147,18 @@
 "preferred_label": "خِتان"
 },
 {
-"id": "group:Amorites",
-"type": "group",
+"id": "place:Assyria",
+"type": "place",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "الأموريون"
+"preferred_label": "أَشُّور"
+},
+{
+"id": "place:Zephath",
+"type": "place",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "صَفَاةَ"
 },
 {
 "id": "place:Egypt",
@@ -168,11 +168,11 @@
 "preferred_label": "مِصْر"
 },
 {
-"id": "place:Assyria",
-"type": "place",
+"id": "group:Amorites",
+"type": "group",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "أَشُّور"
+"preferred_label": "الأموريون"
 },
 {
 "id": "fauna:Fly",
@@ -180,13 +180,6 @@
 "confidence": 0.1713,
 "match_method": "canonical",
 "preferred_label": "ذباب"
-},
-{
-"id": "fauna:Hornet",
-"type": "fauna",
-"confidence": 0.1463,
-"match_method": "canonical",
-"preferred_label": "زُنْبور"
 },
 {
 "id": "fauna:Lion",
@@ -201,6 +194,13 @@
 "confidence": 0.1463,
 "match_method": "canonical",
 "preferred_label": "ثِياب"
+},
+{
+"id": "fauna:Hornet",
+"type": "fauna",
+"confidence": 0.1463,
+"match_method": "canonical",
+"preferred_label": "زُنْبور"
 }
 ]
 }

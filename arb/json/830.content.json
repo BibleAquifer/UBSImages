@@ -181,11 +181,11 @@
 "preferred_label": "كُرسيّ"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.2391,
 "match_method": "canonical",
-"preferred_label": "الفريسيون"
+"preferred_label": "أُورُشَلِيم"
 },
 {
 "id": "person:Eli",
@@ -195,11 +195,11 @@
 "preferred_label": "عَالِي"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "person:Jonathan.3",
+"type": "person",
 "confidence": 0.2391,
 "match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
+"preferred_label": "يُونَاثَانُ"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -209,11 +209,11 @@
 "preferred_label": "تابوت العهد"
 },
 {
-"id": "person:Jonathan.3",
-"type": "person",
+"id": "group:Pharisee",
+"type": "group",
 "confidence": 0.2391,
 "match_method": "canonical",
-"preferred_label": "يُونَاثَانُ"
+"preferred_label": "الفريسيون"
 },
 {
 "id": "keyterm:Friendship",
@@ -230,13 +230,6 @@
 "preferred_label": "الهيكل"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1791,
-"match_method": "canonical",
-"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
-},
-{
 "id": "fauna:Dove",
 "type": "fauna",
 "confidence": 0.1791,
@@ -244,11 +237,11 @@
 "preferred_label": "حمامة"
 },
 {
-"id": "group:Agag",
-"type": "group",
-"confidence": 0.1783,
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1791,
 "match_method": "canonical",
-"preferred_label": "ٱلْأَجَاجِيُّونَ"
+"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
 },
 {
 "id": "person:Haman",
@@ -258,123 +251,18 @@
 "preferred_label": "هَامَان"
 },
 {
+"id": "group:Agag",
+"type": "group",
+"confidence": 0.1783,
+"match_method": "canonical",
+"preferred_label": "ٱلْأَجَاجِيُّونَ"
+},
+{
 "id": "person:Hammedatha",
 "type": "person",
 "confidence": 0.1783,
 "match_method": "canonical",
 "preferred_label": "هَمَدَاثَا"
-},
-{
-"id": "place:Shiloh",
-"type": "place",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "شِيلُوه"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "person:Adonijah",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "أَدُونِيَّا"
-},
-{
-"id": "person:Agag.2",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "أَجَاج"
-},
-{
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "شَاوُل"
-},
-{
-"id": "person:Abner",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "أَبْنَيْر"
-},
-{
-"id": "place:Tyre",
-"type": "place",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "صُورُ"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "داود"
-},
-{
-"id": "person:Ehud",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "إِهُود"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
-},
-{
-"id": "keyterm:Vision",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "رُؤْيَا"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "keyterm:Zealous",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "يَغَار"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "غَيْرَة"
-},
-{
-"id": "keyterm:NewMoonFestival",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "عِيدُ رَأْسِ الشَّهْرِ"
 },
 {
 "id": "keyterm:Disaster",
@@ -384,25 +272,32 @@
 "preferred_label": "وَيْل"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "أَحَشْوِيرُوش"
-},
-{
-"id": "keyterm:Sin",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
+"preferred_label": "محبة"
 },
 {
-"id": "person:Bathsheba",
+"id": "person:Saul.2",
 "type": "person",
 "confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "بَثْشَبَع"
+"preferred_label": "شَاوُل"
+},
+{
+"id": "place:Shiloh",
+"type": "place",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "شِيلُوه"
+},
+{
+"id": "person:Agag.2",
+"type": "person",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "أَجَاج"
 },
 {
 "id": "person:Solomon",
@@ -412,18 +307,32 @@
 "preferred_label": "سُلَيْمَان"
 },
 {
-"id": "person:Hannah",
-"type": "person",
+"id": "keyterm:Ardour",
+"type": "keyterm",
 "confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "حَنَّة"
+"preferred_label": "غَيْرَة"
 },
 {
-"id": "person:Jesus.2",
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "صُورُ"
+},
+{
+"id": "person:Bathsheba",
 "type": "person",
 "confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "يَسوع"
+"preferred_label": "بَثْشَبَع"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "مجد"
 },
 {
 "id": "keyterm:Counsel",
@@ -433,32 +342,95 @@
 "preferred_label": "مشورة"
 },
 {
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1096,
+"id": "person:Hannah",
+"type": "person",
+"confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "رِدَاء"
+"preferred_label": "حَنَّة"
 },
 {
-"id": "realia:Tassel",
-"type": "realia",
-"confidence": 0.1096,
+"id": "person:Adonijah",
+"type": "person",
+"confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "هُدْب"
+"preferred_label": "أَدُونِيَّا"
 },
 {
-"id": "realia:Bed",
-"type": "realia",
-"confidence": 0.1096,
+"id": "person:Abner",
+"type": "person",
+"confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "سَرِير"
+"preferred_label": "أَبْنَيْر"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1096,
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "بَيْت"
+"preferred_label": "يَسوع"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "داود"
+},
+{
+"id": "keyterm:Vision",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "رُؤْيَا"
+},
+{
+"id": "keyterm:Zealous",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "يَغَار"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "keyterm:NewMoonFestival",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "عِيدُ رَأْسِ الشَّهْرِ"
+},
+{
+"id": "person:Ehud",
+"type": "person",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "إِهُود"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "أَحَشْوِيرُوش"
 },
 {
 "id": "realia:Lampstand.2",
@@ -473,6 +445,34 @@
 "confidence": 0.1096,
 "match_method": "canonical",
 "preferred_label": "قائمة الباب"
+},
+{
+"id": "realia:Bed",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "سَرِير"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "رِدَاء"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "بَيْت"
+},
+{
+"id": "realia:Tassel",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "هُدْب"
 }
 ]
 }

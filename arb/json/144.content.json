@@ -199,6 +199,13 @@
 "preferred_label": "بَقَر"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.3092,
+"match_method": "canonical",
+"preferred_label": "قطيع"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.3092,
@@ -213,11 +220,11 @@
 "preferred_label": "كَرْمَة"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.3092,
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "قطيع"
+"preferred_label": "يبارك"
 },
 {
 "id": "keyterm:Swear",
@@ -234,13 +241,6 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1823,
@@ -248,18 +248,11 @@
 "preferred_label": "حُبُوب"
 },
 {
-"id": "keyterm:LandFlowingOfMilkAndHoney",
-"type": "keyterm",
+"id": "place:Paran",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "أَرْضٌ تَفيضُ لَبَنًا وعَسَلًا"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "تَقْدِمَة"
+"preferred_label": "فَارَانُ"
 },
 {
 "id": "place:Kadesh-barnea",
@@ -269,11 +262,39 @@
 "preferred_label": "قادش برنيع"
 },
 {
-"id": "place:Paran",
-"type": "place",
+"id": "keyterm:Offering",
+"type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "فَارَانُ"
+"preferred_label": "تَقْدِمَة"
+},
+{
+"id": "keyterm:LandFlowingOfMilkAndHoney",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "أَرْضٌ تَفيضُ لَبَنًا وعَسَلًا"
+},
+{
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "بغل"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "دُهْنُ المَسْحَة"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "بَيْت"
 },
 {
 "id": "realia:Must",
@@ -290,13 +311,6 @@
 "preferred_label": "عُشْب"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "بَيْت"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1746,
@@ -304,67 +318,11 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "دُهْنُ المَسْحَة"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1746,
 "match_method": "canonical",
 "preferred_label": "شَجَرَةُ زَيْتُونٍ"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "بغل"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "بَابِلُ"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
-},
-{
-"id": "person:Cain",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "قَايِين"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "هَارون"
 },
 {
 "id": "keyterm:Love",
@@ -381,11 +339,25 @@
 "preferred_label": "مجد"
 },
 {
-"id": "keyterm:Safety",
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "هَارون"
+},
+{
+"id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "أمان"
+"preferred_label": "يُمَلِّكُ"
+},
+{
+"id": "person:Cain",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "قَايِين"
 },
 {
 "id": "keyterm:Defilement",
@@ -395,11 +367,11 @@
 "preferred_label": "تنجيس"
 },
 {
-"id": "keyterm:Curse",
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "لَعْن"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "place:Lebanon",
@@ -409,11 +381,32 @@
 "preferred_label": "لُبْنَانَ"
 },
 {
-"id": "flora:Bean",
-"type": "flora",
-"confidence": 0.115,
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "فول"
+"preferred_label": "لَعْن"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "بَابِلُ"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "أمان"
 },
 {
 "id": "flora:Millet",
@@ -423,25 +416,18 @@
 "preferred_label": "دُخْن"
 },
 {
+"id": "flora:Bean",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "فول"
+},
+{
 "id": "flora:Lentil",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "عَدَس"
-},
-{
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "شعير"
-},
-{
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "تِمْثَال"
 },
 {
 "id": "realia:Basket",
@@ -451,11 +437,25 @@
 "preferred_label": "سَلَّة"
 },
 {
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "تِمْثَال"
+},
+{
 "id": "fauna:Locust",
 "type": "fauna",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "جَرَاد"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "شعير"
 }
 ]
 }

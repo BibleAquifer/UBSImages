@@ -242,6 +242,13 @@
 "preferred_label": "سَارِيَة مُقَدَّسَة"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.4025,
+"match_method": "canonical",
+"preferred_label": "مذبح المسكن"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.4025,
@@ -261,13 +268,6 @@
 "confidence": 0.4025,
 "match_method": "canonical",
 "preferred_label": "مذبح حجري"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.4025,
-"match_method": "canonical",
-"preferred_label": "مذبح المسكن"
 },
 {
 "id": "flora:Pine",
@@ -305,18 +305,18 @@
 "preferred_label": "مُرْتَفَعَة"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2281,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.2281,
 "match_method": "canonical",
 "preferred_label": "مِصْر"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2281,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
 },
 {
 "id": "realia:AnointingOil",
@@ -354,116 +354,11 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "person:Rachel",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "رَاحِيل"
-},
-{
-"id": "group:Ephraim",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "سبط أفرايم"
-},
-{
-"id": "person:Ephraim",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "أَفْرَايِم"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "سِبْطُ يَهوذَا"
-},
-{
-"id": "group:Manasseh",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "سِبْط مَنَسَّى"
-},
-{
-"id": "person:Benjamin",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "بَنْيَامِين"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "تَقْدِمَة"
-},
-{
-"id": "person:Manasseh",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "مَنَسَّى"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "بَيْت إِيل"
-},
-{
-"id": "deity:Teraphim",
-"type": "deity",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "تَرَافِيم"
-},
-{
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "ذبح"
-},
-{
-"id": "keyterm:Witness",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "شَاهِد"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
 "id": "person:Laban",
 "type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
 "preferred_label": "لابان"
-},
-{
-"id": "person:Absalom",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "أَبْشَالُوم"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "إغواء للخدمة"
 },
 {
 "id": "person:Asa",
@@ -473,6 +368,20 @@
 "preferred_label": "آسَا"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "يهوذا"
+},
+{
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "ذبح"
+},
+{
 "id": "keyterm:Idol",
 "type": "keyterm",
 "confidence": 0.1641,
@@ -480,25 +389,46 @@
 "preferred_label": "وَثَن"
 },
 {
-"id": "keyterm:Vow",
-"type": "keyterm",
+"id": "person:Absalom",
+"type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "نَذْر"
+"preferred_label": "أَبْشَالُوم"
 },
 {
-"id": "group:Benjamin",
+"id": "deity:Teraphim",
+"type": "deity",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "تَرَافِيم"
+},
+{
+"id": "person:Manasseh",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "مَنَسَّى"
+},
+{
+"id": "group:Judah",
 "type": "group",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "سِبْط بَنْيَامِينَ"
+"preferred_label": "سِبْطُ يَهوذَا"
 },
 {
-"id": "place:On",
-"type": "place",
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "أُون"
+"preferred_label": "إغواء للخدمة"
+},
+{
+"id": "group:Manasseh",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "سِبْط مَنَسَّى"
 },
 {
 "id": "keyterm:Smear",
@@ -508,11 +438,74 @@
 "preferred_label": "مسح"
 },
 {
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.1041,
+"id": "person:Ephraim",
+"type": "person",
+"confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "تِمْثَال"
+"preferred_label": "أَفْرَايِم"
+},
+{
+"id": "place:On",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "أُون"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "بَنْيَامِين"
+},
+{
+"id": "keyterm:Vow",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "نَذْر"
+},
+{
+"id": "person:Rachel",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "رَاحِيل"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "تَقْدِمَة"
+},
+{
+"id": "group:Ephraim",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "سبط أفرايم"
+},
+{
+"id": "keyterm:Witness",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "شَاهِد"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "بَيْت إِيل"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "سِبْط بَنْيَامِينَ"
 },
 {
 "id": "realia:Ephod",
@@ -520,6 +513,27 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "إفود"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "حِصان"
+},
+{
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "تِمْثَال"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "حية"
 },
 {
 "id": "flora:Vine",
@@ -534,20 +548,6 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "تَرَافِيم"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "حِصان"
-},
-{
-"id": "fauna:Snake",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "حية"
 },
 {
 "id": "realia:Wine",

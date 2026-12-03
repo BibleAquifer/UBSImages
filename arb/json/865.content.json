@@ -296,11 +296,11 @@
 "preferred_label": "ذِراع"
 },
 {
-"id": "realia:ArkOfTheCovenant",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.3498,
 "match_method": "canonical",
-"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
+"preferred_label": "مذبح المسكن"
 },
 {
 "id": "realia:TempleAltar",
@@ -310,11 +310,11 @@
 "preferred_label": "مذبح الهيكل"
 },
 {
-"id": "realia:TabernacleAltar",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
 "confidence": 0.3498,
 "match_method": "canonical",
-"preferred_label": "مذبح المسكن"
+"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
 },
 {
 "id": "realia:Altar",
@@ -380,13 +380,6 @@
 "preferred_label": "تُخَس"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.1668,
-"match_method": "canonical",
-"preferred_label": "ثوب مصبوغ"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.1668,
@@ -394,11 +387,11 @@
 "preferred_label": "جِلْد"
 },
 {
-"id": "person:Bezalel",
-"type": "person",
-"confidence": 0.1659,
+"id": "realia:DyedCloth",
+"type": "realia",
+"confidence": 0.1668,
 "match_method": "canonical",
-"preferred_label": "بَصَلْئِيل"
+"preferred_label": "ثوب مصبوغ"
 },
 {
 "id": "keyterm:DailyLife",
@@ -408,11 +401,11 @@
 "preferred_label": "الحياة اليومية"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.162,
+"id": "person:Bezalel",
+"type": "person",
+"confidence": 0.1659,
 "match_method": "canonical",
-"preferred_label": "تِين"
+"preferred_label": "بَصَلْئِيل"
 },
 {
 "id": "realia:Cloak",
@@ -422,13 +415,6 @@
 "preferred_label": "رِدَاء"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.162,
-"match_method": "canonical",
-"preferred_label": "حَمَل"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.162,
@@ -436,18 +422,18 @@
 "preferred_label": "كَرْمَة"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.161,
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "اليَهُود"
+"preferred_label": "تِين"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.161,
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "حَمَل"
 },
 {
 "id": "keyterm:Always",
@@ -457,11 +443,11 @@
 "preferred_label": "إِلى الأَبَد"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "person:Jesus.2",
@@ -471,11 +457,18 @@
 "preferred_label": "يَسوع"
 },
 {
-"id": "flora:Laurustinus",
-"type": "flora",
-"confidence": 0.1059,
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "مُرَّان"
+"preferred_label": "قُدْرَة"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "اليَهُود"
 },
 {
 "id": "flora:Juniper",
@@ -492,32 +485,18 @@
 "preferred_label": "أُرْجُوان"
 },
 {
-"id": "realia:Screen",
-"type": "realia",
-"confidence": 0.101,
+"id": "flora:Laurustinus",
+"type": "flora",
+"confidence": 0.1059,
 "match_method": "canonical",
-"preferred_label": "سَجْف"
+"preferred_label": "مُرَّان"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:Myrtle",
 "type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "شَجَرَةُ زَيْتُونٍ"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "أَرْز"
-},
-{
-"id": "realia:Tablet",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "لوح"
+"preferred_label": "آس"
 },
 {
 "id": "flora:Reed",
@@ -527,6 +506,20 @@
 "preferred_label": "قَصَب"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "أَرْز"
+},
+{
+"id": "realia:Screen",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "سَجْف"
+},
+{
 "id": "flora:PineTree",
 "type": "flora",
 "confidence": 0.101,
@@ -534,25 +527,11 @@
 "preferred_label": "صَنَوْبَر حَلَبِيّ"
 },
 {
-"id": "realia:HornsOfAltar",
+"id": "realia:Tablet",
 "type": "realia",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "قُرُونُ الْمَذْبَحِ"
-},
-{
-"id": "flora:Fir",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "سَرْو"
-},
-{
-"id": "flora:Myrtle",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "آس"
+"preferred_label": "لوح"
 },
 {
 "id": "flora:JuniperTree",
@@ -563,6 +542,27 @@
 },
 {
 "id": "flora:Cypress",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "سَرْو"
+},
+{
+"id": "realia:HornsOfAltar",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "قُرُونُ الْمَذْبَحِ"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "شَجَرَةُ زَيْتُونٍ"
+},
+{
+"id": "flora:Fir",
 "type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",

@@ -871,13 +871,6 @@
 "preferred_label": "قَصَبَة"
 },
 {
-"id": "realia:Entrance",
-"type": "realia",
-"confidence": 0.3226,
-"match_method": "canonical",
-"preferred_label": "مدخل"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.3226,
@@ -885,11 +878,11 @@
 "preferred_label": "قَصَب"
 },
 {
-"id": "realia:TempleAltar",
+"id": "realia:Entrance",
 "type": "realia",
-"confidence": 0.319,
+"confidence": 0.3226,
 "match_method": "canonical",
-"preferred_label": "مذبح الهيكل"
+"preferred_label": "مدخل"
 },
 {
 "id": "realia:PerimiterCurtain",
@@ -897,6 +890,13 @@
 "confidence": 0.319,
 "match_method": "canonical",
 "preferred_label": "سِتَارَةُ ٱلدَّارِ"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.319,
+"match_method": "canonical",
+"preferred_label": "مذبح الهيكل"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -969,6 +969,13 @@
 "preferred_label": "قدس الأقداس"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2598,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.2598,
@@ -990,25 +997,11 @@
 "preferred_label": "طَاهِر"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2598,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
-},
-{
 "id": "realia:Room",
 "type": "realia",
 "confidence": 0.2545,
 "match_method": "canonical",
 "preferred_label": "غُرْفَة"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.253,
-"match_method": "canonical",
-"preferred_label": "أَرْز"
 },
 {
 "id": "realia:Spindle",
@@ -1018,18 +1011,18 @@
 "preferred_label": "مِغْزَل"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.253,
+"match_method": "canonical",
+"preferred_label": "أَرْز"
+},
+{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.253,
 "match_method": "canonical",
 "preferred_label": "نَافِذَة"
-},
-{
-"id": "place:EphraimGate",
-"type": "place",
-"confidence": 0.2094,
-"match_method": "canonical",
-"preferred_label": "بَاب أَفْرَايِمَ"
 },
 {
 "id": "place:CornerGate",
@@ -1039,18 +1032,25 @@
 "preferred_label": "باب الزاوية"
 },
 {
+"id": "place:EphraimGate",
+"type": "place",
+"confidence": 0.2094,
+"match_method": "canonical",
+"preferred_label": "بَاب أَفْرَايِمَ"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.208,
+"match_method": "canonical",
+"preferred_label": "يُوآش"
+},
+{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.208,
 "match_method": "canonical",
 "preferred_label": "تابوت العهد"
-},
-{
-"id": "person:Joash.3",
-"type": "person",
-"confidence": 0.208,
-"match_method": "canonical",
-"preferred_label": "يُوآش"
 }
 ]
 }

@@ -167,13 +167,6 @@
 "preferred_label": "داود"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "الفلسطينيون"
-},
-{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.2562,
@@ -181,11 +174,25 @@
 "preferred_label": "فِلَسْطِين"
 },
 {
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "الفلسطينيون"
+},
+{
 "id": "realia:Cymbals",
 "type": "realia",
 "confidence": 0.2088,
 "match_method": "canonical",
 "preferred_label": "صُنوج"
+},
+{
+"id": "place:Gibeath-elohim",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "جِبْعَةُ اللهِ"
 },
 {
 "id": "person:Miriam",
@@ -202,11 +209,11 @@
 "preferred_label": "عِيدُ رَأْسِ الشَّهْرِ"
 },
 {
-"id": "place:Gibeath-elohim",
+"id": "place:Mizpah.2",
 "type": "place",
-"confidence": 0.1906,
+"confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "جِبْعَةُ اللهِ"
+"preferred_label": "المصفاة"
 },
 {
 "id": "person:Saul.2",
@@ -216,18 +223,11 @@
 "preferred_label": "شَاوُل"
 },
 {
-"id": "place:Gibeah.2",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "جِبْعَة"
-},
-{
-"id": "keyterm:Offering",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "تَقْدِمَة"
+"preferred_label": "يَتَنَبَّأُ"
 },
 {
 "id": "person:Aaron",
@@ -237,6 +237,13 @@
 "preferred_label": "هَارون"
 },
 {
+"id": "place:Gibeah.2",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "جِبْعَة"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -244,25 +251,18 @@
 "preferred_label": "يبارك"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "تَقْدِمَة"
+},
+{
 "id": "person:Jephthah",
 "type": "person",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "يَفْتَاح"
-},
-{
-"id": "place:Mizpah.2",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "المصفاة"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "يَتَنَبَّأُ"
 },
 {
 "id": "realia:Shaker",
@@ -279,25 +279,39 @@
 "preferred_label": "سَرْو"
 },
 {
-"id": "flora:Pine",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "صَنَوْبَر ثَمَرِيّ"
-},
-{
-"id": "realia:Trumpet",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "بُوق"
-},
-{
 "id": "flora:Juniper",
 "type": "flora",
 "confidence": 0.1181,
 "match_method": "canonical",
 "preferred_label": "عَرْعَر يوناني"
+},
+{
+"id": "flora:Fir",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "سَرْو"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "مُرْتَفَعَة"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "كَرْمَة"
+},
+{
+"id": "flora:Pine",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "صَنَوْبَر ثَمَرِيّ"
 },
 {
 "id": "realia:House",
@@ -314,32 +328,18 @@
 "preferred_label": "عَرْعَر فينيقي"
 },
 {
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "مُرْتَفَعَة"
-},
-{
-"id": "flora:Fir",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "سَرْو"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "كَرْمَة"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
 "preferred_label": "خَمْر"
+},
+{
+"id": "realia:Trumpet",
+"type": "realia",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "بُوق"
 },
 {
 "id": "realia:RamsHorn",

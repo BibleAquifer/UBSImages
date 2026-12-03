@@ -170,39 +170,11 @@
 "preferred_label": "حِثّ"
 },
 {
-"id": "group:Hivites",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "الحويون"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.3175,
 "match_method": "canonical",
 "preferred_label": "الكنعانيون"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "الأموريون"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "الحثيون"
 },
 {
 "id": "place:Canaan",
@@ -219,18 +191,39 @@
 "preferred_label": "اليَبُوسِيُّون"
 },
 {
+"id": "group:Hivites",
+"type": "group",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "الحويون"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "الأموريون"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "الحثيون"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
 "id": "group:Perizzites",
 "type": "group",
 "confidence": 0.255,
 "match_method": "canonical",
 "preferred_label": "الفِرِزِّيون"
-},
-{
-"id": "keyterm:BearTheConsequencesOf",
-"type": "keyterm",
-"confidence": 0.245,
-"match_method": "canonical",
-"preferred_label": "تَحَمَّلَ عَوَاقِبَ"
 },
 {
 "id": "keyterm:EnticedToServe",
@@ -247,60 +240,11 @@
 "preferred_label": "أَنْ يَقْسِمَ"
 },
 {
-"id": "keyterm:Possess",
+"id": "keyterm:BearTheConsequencesOf",
 "type": "keyterm",
-"confidence": 0.1725,
+"confidence": 0.245,
 "match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "تعليم"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
-},
-{
-"id": "keyterm:Stubborn",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "عنيد"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "عَمَل"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "كَامِل"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "قَسَم"
+"preferred_label": "تَحَمَّلَ عَوَاقِبَ"
 },
 {
 "id": "keyterm:Surely",
@@ -317,6 +261,62 @@
 "preferred_label": "عهد"
 },
 {
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "قَسَم"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "عَمَل"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "كَامِل"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "تعليم"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "يُمَلِّكُ"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "keyterm:Stubborn",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "عنيد"
+},
+{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.1125,
@@ -324,18 +324,18 @@
 "preferred_label": "قَمْح"
 },
 {
-"id": "flora:Sorghum",
-"type": "flora",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "ذُرَة بيضاء"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "كَرْمَة"
+},
+{
+"id": "flora:Sorghum",
+"type": "flora",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "ذُرَة بيضاء"
 }
 ]
 }

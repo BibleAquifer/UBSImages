@@ -119,25 +119,11 @@
 "preferred_label": "حَمَل"
 },
 {
-"id": "group:Pharisee",
+"id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "الفريسيون"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "يَكُونُ تِلْمِيذًا"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "اليَهُود"
+"preferred_label": "مسؤولون دينيون"
 },
 {
 "id": "person:Peter",
@@ -147,39 +133,11 @@
 "preferred_label": "بُطْرُس"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
-"id": "group:ReligiousOfficials",
-"type": "group",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "مسؤولون دينيون"
-},
-{
-"id": "keyterm:Love",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "إِبْرَاهِيمَ"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
+"preferred_label": "حقاً!"
 },
 {
 "id": "keyterm:Truth",
@@ -189,18 +147,18 @@
 "preferred_label": "حق"
 },
 {
-"id": "keyterm:Friendship",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "صَداقَة"
+"preferred_label": "محبة"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "حقاً!"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "person:Lazarus.2",
@@ -210,6 +168,27 @@
 "preferred_label": "لِعَازَر"
 },
 {
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "إِبْرَاهِيمَ"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "اليَهُود"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
+},
+{
 "id": "person:John.4",
 "type": "person",
 "confidence": 0.18,
@@ -217,11 +196,46 @@
 "preferred_label": "يُوحَنَّا"
 },
 {
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "الفريسيون"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "صَداقَة"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "يَكُونُ تِلْمِيذًا"
+},
+{
 "id": "realia:Sheepfold",
 "type": "realia",
 "confidence": 0.1333,
 "match_method": "canonical",
 "preferred_label": "حَظِيرَة غَنَم"
+},
+{
+"id": "realia:CastingNet",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "شَبَكَةُ طَرْحٍ"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "قطيع"
 },
 {
 "id": "fauna:Goat",
@@ -238,27 +252,6 @@
 "preferred_label": "سمك"
 },
 {
-"id": "realia:Fishnet",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "شَبَكَة صيد"
-},
-{
-"id": "realia:CastingNet",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "شَبَكَةُ طَرْحٍ"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "سَفِينَة"
-},
-{
 "id": "realia:Cubit.2",
 "type": "realia",
 "confidence": 0.12,
@@ -266,11 +259,18 @@
 "preferred_label": "ذِراع"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Fishnet",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "قطيع"
+"preferred_label": "شَبَكَة صيد"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "سَفِينَة"
 }
 ]
 }

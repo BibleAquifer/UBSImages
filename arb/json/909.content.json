@@ -269,18 +269,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.4175,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
-},
-{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.4175,
 "match_method": "canonical",
 "preferred_label": "نهر الأردن"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.4175,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "place:Arabah",
@@ -290,11 +290,11 @@
 "preferred_label": "ٱلْعَرَبَةُ"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.2838,
 "match_method": "canonical",
-"preferred_label": "تَقْدِمَة"
+"preferred_label": "عهد"
 },
 {
 "id": "place:Pisgah",
@@ -304,11 +304,11 @@
 "preferred_label": "ٱلْفِسْجَةُ"
 },
 {
-"id": "keyterm:Covenant",
+"id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.2838,
 "match_method": "canonical",
-"preferred_label": "عهد"
+"preferred_label": "تَقْدِمَة"
 },
 {
 "id": "place:Sibmah",
@@ -339,32 +339,11 @@
 "preferred_label": "أَدُوم"
 },
 {
-"id": "place:Hamon-gogValley",
+"id": "place:Adam",
 "type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "وَادِي جُمْهُورِ جُوجٍ"
-},
-{
-"id": "place:Eneglaim",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "عَيْنِ عِجْلَايِمَ"
-},
-{
-"id": "place:JazerSea",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "بَحْر يَعْزِيرَ"
-},
-{
-"id": "person:Amittai",
-"type": "person",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "أَمِتَّاي"
+"preferred_label": "أَدَام"
 },
 {
 "id": "place:Beth-hoglah",
@@ -374,25 +353,11 @@
 "preferred_label": "بَيْتُ حُجْلَةَ"
 },
 {
-"id": "place:Beth-jeshimoth",
+"id": "place:Hauran",
 "type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "بَيْتُ يَشِيمُوتَ"
-},
-{
-"id": "place:TravelersValley",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "وادي العابرين"
-},
-{
-"id": "place:Zarethan",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "صَرْتَانُ"
+"preferred_label": "حَوْرَانُ"
 },
 {
 "id": "place:Chinnereth",
@@ -402,11 +367,39 @@
 "preferred_label": "كِنَّارَة"
 },
 {
-"id": "place:Gath-hepher",
+"id": "place:Zarethan",
 "type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "جَتَّ حَافِرَ"
+"preferred_label": "صَرْتَانُ"
+},
+{
+"id": "place:Beth-jeshimoth",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "بَيْتُ يَشِيمُوتَ"
+},
+{
+"id": "person:Amittai",
+"type": "person",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "أَمِتَّاي"
+},
+{
+"id": "place:JazerSea",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "بَحْر يَعْزِيرَ"
+},
+{
+"id": "place:Hamon-gogValley",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "وَادِي جُمْهُورِ جُوجٍ"
 },
 {
 "id": "person:Jonah.2",
@@ -416,18 +409,25 @@
 "preferred_label": "يُونَان"
 },
 {
-"id": "place:Hauran",
+"id": "place:TravelersValley",
 "type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "حَوْرَانُ"
+"preferred_label": "وادي العابرين"
 },
 {
-"id": "place:Adam",
+"id": "place:Eneglaim",
 "type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "أَدَام"
+"preferred_label": "عَيْنِ عِجْلَايِمَ"
+},
+{
+"id": "place:Gath-hepher",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "جَتَّ حَافِرَ"
 },
 {
 "id": "flora:Vine",
@@ -435,160 +435,6 @@
 "confidence": 0.1625,
 "match_method": "canonical",
 "preferred_label": "كَرْمَة"
-},
-{
-"id": "place:GalileeSea",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "بَحْر ٱلْجَلِيل"
-},
-{
-"id": "person:Abimelech.2",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "أَبِيمَالِك"
-},
-{
-"id": "place:Ammon",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "عَمُّون"
-},
-{
-"id": "place:Heshbon",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "حَشْبُونُ"
-},
-{
-"id": "place:Zin",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "بَرِّيَّةُ صِينَ"
-},
-{
-"id": "place:Sodom",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "سَدُوم"
-},
-{
-"id": "place:Gog",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "جُوج"
-},
-{
-"id": "place:Gomorrah",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "عَمورَة"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "مقدس"
-},
-{
-"id": "place:GreatSea",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "البحر الأبيض المتوسط"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "صلّى"
-},
-{
-"id": "person:Jehoshaphat.3",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "يَهُوشَافَاط"
-},
-{
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "دِمَشْقَ"
-},
-{
-"id": "place:Gilead",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "جِلْعَادُ"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "موآب"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "داود"
-},
-{
-"id": "place:Jericho",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "أَرِيحَا"
-},
-{
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "كَلِمَةُ ٱلرَّبِّ"
-},
-{
-"id": "keyterm:Kind.2",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "جنس"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "طَاهِر"
-},
-{
-"id": "keyterm:Decree",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "فريضة"
 },
 {
 "id": "place:Hamath",
@@ -605,11 +451,32 @@
 "preferred_label": "وادي السِّدِّيمِ"
 },
 {
-"id": "group:Ammon",
-"type": "group",
+"id": "place:Gilead",
+"type": "place",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "العمونيون"
+"preferred_label": "جِلْعَادُ"
+},
+{
+"id": "place:Heshbon",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "حَشْبُونُ"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "أُورُشَلِيم"
+},
+{
+"id": "place:GreatSea",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "البحر الأبيض المتوسط"
 },
 {
 "id": "keyterm:Complete",
@@ -617,6 +484,139 @@
 "confidence": 0.1613,
 "match_method": "canonical",
 "preferred_label": "كَامِل"
+},
+{
+"id": "place:Ammon",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "عَمُّون"
+},
+{
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "كَلِمَةُ ٱلرَّبِّ"
+},
+{
+"id": "group:Ammon",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "العمونيون"
+},
+{
+"id": "person:Jehoshaphat.3",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "يَهُوشَافَاط"
+},
+{
+"id": "keyterm:Kind.2",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "جنس"
+},
+{
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "بَحْر ٱلْجَلِيل"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "طَاهِر"
+},
+{
+"id": "person:Abimelech.2",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "أَبِيمَالِك"
+},
+{
+"id": "keyterm:Decree",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "فريضة"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "مقدس"
+},
+{
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "موآب"
+},
+{
+"id": "place:Zin",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "بَرِّيَّةُ صِينَ"
+},
+{
+"id": "place:Damascus",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "دِمَشْقَ"
+},
+{
+"id": "place:Gomorrah",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "عَمورَة"
+},
+{
+"id": "place:Jericho",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "أَرِيحَا"
+},
+{
+"id": "place:Sodom",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "سَدُوم"
+},
+{
+"id": "place:Gog",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "جُوج"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "داود"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "صلّى"
 },
 {
 "id": "flora:Mallow",
@@ -640,20 +640,6 @@
 "preferred_label": "سمك"
 },
 {
-"id": "flora:Nettle",
-"type": "flora",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "قَرِيص"
-},
-{
-"id": "realia:Dragnet",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "شبكة جارفة"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.1013,
@@ -668,11 +654,25 @@
 "preferred_label": "بَيْت"
 },
 {
+"id": "flora:Nettle",
+"type": "flora",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "قَرِيص"
+},
+{
 "id": "flora:Sorghum",
 "type": "flora",
 "confidence": 0.1013,
 "match_method": "canonical",
 "preferred_label": "ذُرَة بيضاء"
+},
+{
+"id": "realia:Dragnet",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "شبكة جارفة"
 },
 {
 "id": "realia:Net",

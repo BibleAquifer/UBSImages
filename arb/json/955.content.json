@@ -434,18 +434,18 @@
 "preferred_label": "بَيْت"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2681,
-"match_method": "canonical",
-"preferred_label": "مَاعِز"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2681,
 "match_method": "canonical",
 "preferred_label": "قطيع"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.2681,
+"match_method": "canonical",
+"preferred_label": "مَاعِز"
 },
 {
 "id": "person:Jehosheba",
@@ -455,18 +455,18 @@
 "preferred_label": "يَهُوشَبَع"
 },
 {
-"id": "person:Baal-zebub",
-"type": "person",
-"confidence": 0.2172,
-"match_method": "canonical",
-"preferred_label": "بَعْلُ زَبُوبَ"
-},
-{
 "id": "person:Athaliah",
 "type": "person",
 "confidence": 0.2172,
 "match_method": "canonical",
 "preferred_label": "عَثَلْيَا"
+},
+{
+"id": "person:Baal-zebub",
+"type": "person",
+"confidence": 0.2172,
+"match_method": "canonical",
+"preferred_label": "بَعْلُ زَبُوبَ"
 },
 {
 "id": "person:Joash.3",
@@ -483,11 +483,18 @@
 "preferred_label": "تَرَافِيم"
 },
 {
-"id": "person:David",
+"id": "place:Ekron",
+"type": "place",
+"confidence": 0.2141,
+"match_method": "canonical",
+"preferred_label": "عَقْرُون"
+},
+{
+"id": "person:Ahaziah.2",
 "type": "person",
 "confidence": 0.2141,
 "match_method": "canonical",
-"preferred_label": "داود"
+"preferred_label": "أَخَزْيَا"
 },
 {
 "id": "person:Jehoiada.2",
@@ -504,18 +511,11 @@
 "preferred_label": "يَهُورَام"
 },
 {
-"id": "person:Ahaziah.2",
+"id": "person:David",
 "type": "person",
 "confidence": 0.2141,
 "match_method": "canonical",
-"preferred_label": "أَخَزْيَا"
-},
-{
-"id": "place:Ekron",
-"type": "place",
-"confidence": 0.2141,
-"match_method": "canonical",
-"preferred_label": "عَقْرُون"
+"preferred_label": "داود"
 },
 {
 "id": "realia:HouseholdIdols",
@@ -525,60 +525,18 @@
 "preferred_label": "تَرَافِيم"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "حلف"
+"preferred_label": "سَجَدَ"
 },
 {
-"id": "group:Rephaim",
-"type": "group",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "الرفائيون"
-},
-{
-"id": "group:Astrologer",
-"type": "group",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "المنجمون"
-},
-{
-"id": "keyterm:Possess",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
-},
-{
-"id": "place:Ammon",
-"type": "place",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "عَمُّون"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "اليَهُود"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "إِيلِيَّا"
+"preferred_label": "إِلى الأَبَد"
 },
 {
 "id": "place:Arabah",
@@ -588,25 +546,67 @@
 "preferred_label": "ٱلْعَرَبَةُ"
 },
 {
-"id": "person:Belshazzar",
+"id": "person:Og",
 "type": "person",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "بَيْلْشَاصَّر"
+"preferred_label": "عوج"
 },
 {
-"id": "place:Babylon",
+"id": "person:Ahab",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "أَخْآب"
+},
+{
+"id": "person:Haman",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "هَامَان"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "شَاوُل"
+},
+{
+"id": "group:Astrologer",
+"type": "group",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "المنجمون"
+},
+{
+"id": "group:Ammon",
+"type": "group",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "العمونيون"
+},
+{
+"id": "place:Ammon",
 "type": "place",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "بَابِلُ"
+"preferred_label": "عَمُّون"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
+"id": "person:Elisha",
+"type": "person",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "مقدس"
+"preferred_label": "أَلِيشَع"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "دَانِيآل"
 }
 ]
 }
