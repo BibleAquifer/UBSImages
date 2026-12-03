@@ -203,6 +203,13 @@
 "preferred_label": "داود"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1809,
+"match_method": "canonical",
+"preferred_label": "قطيع"
+},
+{
 "id": "realia:ClayJar",
 "type": "realia",
 "confidence": 0.1809,
@@ -217,116 +224,11 @@
 "preferred_label": "جدي"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1809,
-"match_method": "canonical",
-"preferred_label": "قطيع"
-},
-{
 "id": "place:Tabor.2",
 "type": "place",
 "confidence": 0.1795,
 "match_method": "canonical",
 "preferred_label": "بلوطة تابور"
-},
-{
-"id": "person:Abigail",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "أبيجايل"
-},
-{
-"id": "place:Shiloh",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "شيلوه"
-},
-{
-"id": "keyterm:Crafty",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "مكّار"
-},
-{
-"id": "person:Ziba",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "صيبا"
-},
-{
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "شاول"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "بيت إيل"
-},
-{
-"id": "place:Beersheba",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "بئر سبع"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "إسرائيل"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "إبراهيم"
-},
-{
-"id": "person:Hagar",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "هاجر"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "قدرة"
-},
-{
-"id": "keyterm:Woe.2",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "ويل"
-},
-{
-"id": "keyterm:Decree",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "مرسوم"
-},
-{
-"id": "person:Mephibosheth",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "مفيبوشث"
 },
 {
 "id": "person:Jesse",
@@ -336,25 +238,109 @@
 "preferred_label": "يسّى"
 },
 {
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "شاول"
+},
+{
+"id": "place:Shiloh",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "شيلوه"
+},
+{
+"id": "person:Mephibosheth",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "مفيبوشث"
+},
+{
+"id": "person:Hagar",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "هاجر"
+},
+{
+"id": "person:Abigail",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "أبيجايل"
+},
+{
+"id": "person:Ziba",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "صيبا"
+},
+{
+"id": "keyterm:Woe.2",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "ويل"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "إبراهيم"
+},
+{
+"id": "keyterm:Decree",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "مرسوم"
+},
+{
+"id": "place:Beersheba",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "بئر سبع"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "قدرة"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "بيت إيل"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "إسرائيل"
+},
+{
+"id": "keyterm:Crafty",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "مكّار"
+},
+{
 "id": "realia:FigCake",
 "type": "realia",
 "confidence": 0.1195,
 "match_method": "canonical",
 "preferred_label": "قرص تين"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "رداء"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "إيفة"
 },
 {
 "id": "realia:Seah",
@@ -364,18 +350,11 @@
 "preferred_label": "سأة"
 },
 {
-"id": "realia:House",
+"id": "realia:Cloak",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "بيت"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "كيس"
+"preferred_label": "رداء"
 },
 {
 "id": "fauna:Bull",
@@ -385,6 +364,13 @@
 "preferred_label": "بقر"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "بيت"
+},
+{
 "id": "realia:ToSaddle",
 "type": "realia",
 "confidence": 0.1105,
@@ -392,11 +378,25 @@
 "preferred_label": "سرج"
 },
 {
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "كيس"
+},
+{
 "id": "flora:Oak",
 "type": "flora",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "شجرة بلوط"
+},
+{
+"id": "realia:Ephah",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "إيفة"
 }
 ]
 }

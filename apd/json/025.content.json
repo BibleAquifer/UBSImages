@@ -349,18 +349,18 @@
 "preferred_label": "الضبع"
 },
 {
-"id": "fauna:Bear",
-"type": "fauna",
-"confidence": 0.3518,
-"match_method": "canonical",
-"preferred_label": "دب"
-},
-{
 "id": "fauna:Lion",
 "type": "fauna",
 "confidence": 0.3518,
 "match_method": "canonical",
 "preferred_label": "أسد"
+},
+{
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 0.3518,
+"match_method": "canonical",
+"preferred_label": "دب"
 },
 {
 "id": "fauna:Ostrich",
@@ -384,27 +384,6 @@
 "preferred_label": "طلب"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.2176,
-"match_method": "canonical",
-"preferred_label": "سلام"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2176,
-"match_method": "canonical",
-"preferred_label": "مقدّس"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2176,
-"match_method": "canonical",
-"preferred_label": "سما"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2176,
@@ -419,6 +398,13 @@
 "preferred_label": "شياطين"
 },
 {
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.2176,
+"match_method": "canonical",
+"preferred_label": "سلام"
+},
+{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.2176,
@@ -426,11 +412,25 @@
 "preferred_label": "تنجيس"
 },
 {
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2176,
+"match_method": "canonical",
+"preferred_label": "مقدّس"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.2176,
 "match_method": "canonical",
 "preferred_label": "يسوع"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2176,
+"match_method": "canonical",
+"preferred_label": "سما"
 },
 {
 "id": "fauna:Dog",
@@ -447,48 +447,6 @@
 "preferred_label": "حاصور"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "حلف"
-},
-{
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "يعيّن"
-},
-{
-"id": "keyterm:Mischief",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "أذية"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "يورّث / يملّك"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "قبيلة يهوذا"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "بابل"
-},
-{
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
 "confidence": 0.1588,
@@ -496,25 +454,18 @@
 "preferred_label": "يجيب الكرامة والمجد لنفسه"
 },
 {
-"id": "person:GenericPerson",
+"id": "person:Samson",
 "type": "person",
 "confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "زول"
+"preferred_label": "شمشون"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "تقدمة"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "حقيقي"
+"preferred_label": "عهد"
 },
 {
 "id": "person:Judah.4",
@@ -524,11 +475,60 @@
 "preferred_label": "يهوذا"
 },
 {
-"id": "person:Israel",
+"id": "keyterm:Mischief",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "أذية"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "قبيلة يهوذا"
+},
+{
+"id": "person:GenericPerson",
 "type": "person",
 "confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "إسرائيل"
+"preferred_label": "زول"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "يورّث / يملّك"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
+"id": "keyterm:DetestedThing",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "رجاسة"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "طاهر"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "تقدمة"
 }
 ]
 }

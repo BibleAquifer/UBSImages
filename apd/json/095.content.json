@@ -236,13 +236,6 @@
 "preferred_label": "أسد"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2935,
-"match_method": "canonical",
-"preferred_label": "سما"
-},
-{
 "id": "person:Aaron",
 "type": "person",
 "confidence": 0.2935,
@@ -255,6 +248,13 @@
 "confidence": 0.2935,
 "match_method": "canonical",
 "preferred_label": "قدرة"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2935,
+"match_method": "canonical",
+"preferred_label": "سما"
 },
 {
 "id": "realia:Rod",
@@ -285,13 +285,6 @@
 "preferred_label": "الشيطان"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.229,
-"match_method": "canonical",
-"preferred_label": "فرعون"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.229,
@@ -299,11 +292,18 @@
 "preferred_label": "مصر"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
+"id": "keyterm:Authority.2",
+"type": "keyterm",
 "confidence": 0.229,
 "match_method": "canonical",
-"preferred_label": "ملاك"
+"preferred_label": "سلطة"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.229,
+"match_method": "canonical",
+"preferred_label": "فرعون"
 },
 {
 "id": "person:Hophra",
@@ -313,11 +313,11 @@
 "preferred_label": "حُفْرَع"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.229,
 "match_method": "canonical",
-"preferred_label": "سلطة"
+"preferred_label": "ملاك"
 },
 {
 "id": "keyterm:Kind.2",
@@ -341,46 +341,11 @@
 "preferred_label": "أفعى"
 },
 {
-"id": "keyterm:Appoint",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "يعيّن"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "موسى"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "بابل"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "يشهد"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "وصية"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "نهر النيل"
+"preferred_label": "سجود"
 },
 {
 "id": "keyterm:Utterance",
@@ -390,25 +355,25 @@
 "preferred_label": "وحي"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "نهر النيل"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "وصية"
+},
+{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.1645,
 "match_method": "canonical",
 "preferred_label": "فلسطين"
-},
-{
-"id": "keyterm:BowDown",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "سجود"
-},
-{
-"id": "keyterm:Curse",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "يلعن"
 },
 {
 "id": "person:Nebuchadnezzar",
@@ -432,6 +397,27 @@
 "preferred_label": "يسوع"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "يشهد"
+},
+{
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "يلعن"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "موسى"
+},
+{
 "id": "keyterm:Lamentation",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -439,11 +425,18 @@
 "preferred_label": "مرثاة"
 },
 {
-"id": "fauna:Bear",
-"type": "fauna",
-"confidence": 0.111,
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "دب"
+"preferred_label": "يعيّن"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "بابل"
 },
 {
 "id": "fauna:Frog",
@@ -460,6 +453,13 @@
 "preferred_label": "نمر"
 },
 {
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 0.111,
+"match_method": "canonical",
+"preferred_label": "دب"
+},
+{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.111,
@@ -474,39 +474,11 @@
 "preferred_label": "سيف"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "حمار"
-},
-{
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "جمل"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "حمل"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "تاج"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "الضبع"
 },
 {
 "id": "flora:Vine",
@@ -516,11 +488,39 @@
 "preferred_label": "كرمة"
 },
 {
+"id": "fauna:Camel",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "جمل"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "حمار"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "خمرة"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "حمل"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "الضبع"
 }
 ]
 }

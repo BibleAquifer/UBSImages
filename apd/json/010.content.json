@@ -162,6 +162,13 @@
 "preferred_label": "الرب"
 },
 {
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.44,
+"match_method": "canonical",
+"preferred_label": "الضبع"
+},
+{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.44,
@@ -169,11 +176,18 @@
 "preferred_label": "ابن آوى"
 },
 {
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.44,
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "الضبع"
+"preferred_label": "شاول"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "فلسطين"
 },
 {
 "id": "keyterm:IntactState",
@@ -190,25 +204,11 @@
 "preferred_label": "الفلسطينيين"
 },
 {
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "شاول"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "داود"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "فلسطين"
 },
 {
 "id": "fauna:Dove",
@@ -225,32 +225,11 @@
 "preferred_label": "صندل"
 },
 {
-"id": "keyterm:Salvation",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "خلاص"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "غبي"
-},
-{
-"id": "keyterm:UncircumcisedPerson",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "زول أغلف"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "أورشليم"
+"preferred_label": "عهد"
 },
 {
 "id": "keyterm:Foolish",
@@ -260,32 +239,32 @@
 "preferred_label": "غبي"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "أورشليم"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "خلاص"
+},
+{
+"id": "keyterm:UncircumcisedPerson",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "زول أغلف"
+},
+{
 "id": "person:Hushai",
 "type": "person",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "حوشاي"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "قدرة"
-},
-{
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "يوسف"
-},
-{
-"id": "keyterm:Safety",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "أمان"
 },
 {
 "id": "keyterm:Authority.2",
@@ -295,18 +274,32 @@
 "preferred_label": "سلطة"
 },
 {
-"id": "keyterm:Covenant",
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "يوسف"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "عهد"
+"preferred_label": "قدرة"
 },
 {
-"id": "fauna:WildCat",
-"type": "fauna",
-"confidence": 0.121,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "كدوس خلا"
+"preferred_label": "غبي"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "أمان"
 },
 {
 "id": "fauna:Leopard",
@@ -316,53 +309,11 @@
 "preferred_label": "نمر"
 },
 {
-"id": "fauna:Dragon",
+"id": "fauna:WildCat",
 "type": "fauna",
-"confidence": 0.1114,
+"confidence": 0.121,
 "match_method": "canonical",
-"preferred_label": "تنين"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "ماعز"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "قميص ملون"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "حمل"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "بيت"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "سفينة"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "بقر"
+"preferred_label": "كدوس خلا"
 },
 {
 "id": "realia:Pit",
@@ -372,11 +323,11 @@
 "preferred_label": "حفرة"
 },
 {
-"id": "fauna:Snake",
-"type": "fauna",
+"id": "realia:Tunic.2",
+"type": "realia",
 "confidence": 0.1114,
 "match_method": "canonical",
-"preferred_label": "دبيب"
+"preferred_label": "قميص ملون"
 },
 {
 "id": "fauna:Flock",
@@ -384,6 +335,55 @@
 "confidence": 0.1114,
 "match_method": "canonical",
 "preferred_label": "قطيع"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "ماعز"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "دبيب"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "بقر"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "بيت"
+},
+{
+"id": "fauna:Dragon",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "تنين"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "حمل"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "سفينة"
 }
 ]
 }

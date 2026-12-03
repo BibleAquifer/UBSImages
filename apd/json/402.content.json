@@ -72,11 +72,11 @@
 "preferred_label": "أورام"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "الفلسطينيين"
+"preferred_label": "فلسطين"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -86,18 +86,11 @@
 "preferred_label": "تابوت العهد"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "فلسطين"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "تابوت العهد"
+"preferred_label": "الفلسطينيين"
 },
 {
 "id": "realia:Image",
@@ -105,6 +98,13 @@
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "صورة"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "تابوت العهد"
 },
 {
 "id": "place:Abel",
@@ -121,39 +121,25 @@
 "preferred_label": "يشوع"
 },
 {
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "ضربة"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "مقدّس"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "تقدمة"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "إسرائيل"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "مجد"
+},
+{
+"id": "place:Beth-shemesh",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "بيت شمس"
+},
+{
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "تنجيس"
 },
 {
 "id": "keyterm:Kind.2",
@@ -170,25 +156,32 @@
 "preferred_label": "طاهر"
 },
 {
-"id": "keyterm:Defilement",
+"id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "تنجيس"
+"preferred_label": "تقدمة"
 },
 {
-"id": "place:Beth-shemesh",
-"type": "place",
+"id": "keyterm:Blow",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "بيت شمس"
+"preferred_label": "ضربة"
 },
 {
-"id": "fauna:Pig",
-"type": "fauna",
-"confidence": 0.1983,
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "خنزير"
+"preferred_label": "مقدّس"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "إسرائيل"
 },
 {
 "id": "fauna:Lizard",
@@ -205,11 +198,11 @@
 "preferred_label": "نمس"
 },
 {
-"id": "fauna:Jackal",
+"id": "fauna:Pig",
 "type": "fauna",
-"confidence": 0.165,
+"confidence": 0.1983,
 "match_method": "canonical",
-"preferred_label": "ابن آوى"
+"preferred_label": "خنزير"
 },
 {
 "id": "realia:Wagon",
@@ -217,6 +210,13 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "عجلة جر"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "ابن آوى"
 }
 ]
 }

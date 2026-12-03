@@ -229,18 +229,18 @@
 "preferred_label": "مجوهرات دهب"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2935,
-"match_method": "canonical",
-"preferred_label": "موسى"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.2935,
 "match_method": "canonical",
 "preferred_label": "مصر"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2935,
+"match_method": "canonical",
+"preferred_label": "موسى"
 },
 {
 "id": "realia:Earring",
@@ -264,25 +264,11 @@
 "preferred_label": "وادي عخور"
 },
 {
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "رداء"
-},
-{
 "id": "realia:Image",
 "type": "realia",
 "confidence": 0.169,
 "match_method": "canonical",
 "preferred_label": "صورة"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "بيت"
 },
 {
 "id": "realia:Clothing",
@@ -292,18 +278,18 @@
 "preferred_label": "هدوم"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "خلاص"
+"preferred_label": "رداء"
 },
 {
-"id": "keyterm:PlayTheProstitute",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "يزني"
+"preferred_label": "بيت"
 },
 {
 "id": "group:Egypt",
@@ -313,13 +299,6 @@
 "preferred_label": "المصريين"
 },
 {
-"id": "person:Eleazar.2",
-"type": "person",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "ألعازار"
-},
-{
 "id": "keyterm:Appease",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -327,11 +306,11 @@
 "preferred_label": "يسترضي"
 },
 {
-"id": "place:SinaiMount",
-"type": "place",
+"id": "keyterm:Disaster",
+"type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "جبل سيناء"
+"preferred_label": "كارثة"
 },
 {
 "id": "person:Saul.2",
@@ -341,6 +320,20 @@
 "preferred_label": "شاول"
 },
 {
+"id": "keyterm:PlayTheProstitute",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "يزني"
+},
+{
+"id": "place:SinaiMount",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "جبل سيناء"
+},
+{
 "id": "keyterm:Abomination",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -348,18 +341,25 @@
 "preferred_label": "رجاسة"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "عنيد"
+"preferred_label": "تنجيس"
 },
 {
-"id": "keyterm:Priesthood",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "كهنوت"
+"preferred_label": "خلاص"
+},
+{
+"id": "keyterm:DetestedThing",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "رجاسة"
 },
 {
 "id": "person:Rebekah",
@@ -376,32 +376,25 @@
 "preferred_label": "زنا"
 },
 {
+"id": "person:Eleazar.2",
+"type": "person",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "ألعازار"
+},
+{
+"id": "keyterm:Stubborn",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "عنيد"
+},
+{
 "id": "keyterm:Hope",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
 "preferred_label": "رجاء"
-},
-{
-"id": "keyterm:DetestedThing",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "رجاسة"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "كارثة"
-},
-{
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "تنجيس"
 },
 {
 "id": "deity:Angel",
@@ -411,11 +404,25 @@
 "preferred_label": "ملاك"
 },
 {
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "كهنوت"
+},
+{
 "id": "realia:Robe",
 "type": "realia",
 "confidence": 0.111,
 "match_method": "canonical",
 "preferred_label": "جبة"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "مرتفعة"
 },
 {
 "id": "realia:PurpleCloth",
@@ -432,11 +439,11 @@
 "preferred_label": "قمح"
 },
 {
-"id": "flora:Lily",
+"id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1045,
 "match_method": "canonical",
-"preferred_label": "سوسن"
+"preferred_label": "كرمة"
 },
 {
 "id": "realia:Linen",
@@ -446,25 +453,18 @@
 "preferred_label": "كتان"
 },
 {
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "مرتفعة"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "كرمة"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "خمرة"
+},
+{
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "سوسن"
 }
 ]
 }

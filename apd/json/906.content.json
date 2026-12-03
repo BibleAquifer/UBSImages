@@ -206,13 +206,6 @@
 "preferred_label": "ياهو"
 },
 {
-"id": "deity:Nisroch",
-"type": "deity",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "نسروخ"
-},
-{
 "id": "person:Sharezer",
 "type": "person",
 "confidence": 0.25,
@@ -241,6 +234,13 @@
 "preferred_label": "أَسَرْحَدُّون"
 },
 {
+"id": "deity:Nisroch",
+"type": "deity",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "نسروخ"
+},
+{
 "id": "place:Ararat",
 "type": "place",
 "confidence": 0.2423,
@@ -255,11 +255,11 @@
 "preferred_label": "صورة"
 },
 {
-"id": "flora:Pine",
-"type": "flora",
+"id": "realia:TabernacleAltar",
+"type": "realia",
 "confidence": 0.2419,
 "match_method": "canonical",
-"preferred_label": "صنوبر ثمري"
+"preferred_label": "مذبح خيمة الاجتماع"
 },
 {
 "id": "realia:TempleAltar",
@@ -267,6 +267,20 @@
 "confidence": 0.2419,
 "match_method": "canonical",
 "preferred_label": "مذبح الهيكل"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.2419,
+"match_method": "canonical",
+"preferred_label": "مرتفعة"
+},
+{
+"id": "flora:Pine",
+"type": "flora",
+"confidence": 0.2419,
+"match_method": "canonical",
+"preferred_label": "صنوبر ثمري"
 },
 {
 "id": "realia:Altar",
@@ -283,18 +297,25 @@
 "preferred_label": "مذبح حجر"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.2419,
+"id": "keyterm:Dishonor",
+"type": "keyterm",
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "مذبح خيمة الاجتماع"
+"preferred_label": "يهين"
 },
 {
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.2419,
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "مرتفعة"
+"preferred_label": "يجبر على الخدمة"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.2346,
+"match_method": "canonical",
+"preferred_label": "فلسطين"
 },
 {
 "id": "group:Philistine",
@@ -318,25 +339,25 @@
 "preferred_label": "إسرائيل"
 },
 {
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.2346,
+"id": "deity:El-berith",
+"type": "deity",
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "يجبر على الخدمة"
+"preferred_label": "إيل بريث"
 },
 {
-"id": "place:Philistine",
+"id": "place:Beth-ashtoreth",
 "type": "place",
-"confidence": 0.2346,
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "فلسطين"
+"preferred_label": "بيت عشتاروث"
 },
 {
-"id": "keyterm:Dishonor",
-"type": "keyterm",
-"confidence": 0.2346,
+"id": "place:Shinar",
+"type": "place",
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "يهين"
+"preferred_label": "شنعار"
 },
 {
 "id": "deity:Rimmon",
@@ -346,11 +367,11 @@
 "preferred_label": "رمون"
 },
 {
-"id": "place:Beth-ashtoreth",
+"id": "place:Nebo",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "بيت عشتاروث"
+"preferred_label": "نبو"
 },
 {
 "id": "place:Medeba",
@@ -367,25 +388,11 @@
 "preferred_label": "بايِث"
 },
 {
-"id": "place:Nebo",
-"type": "place",
-"confidence": 0.175,
+"id": "realia:SacredPillar",
+"type": "realia",
+"confidence": 0.1746,
 "match_method": "canonical",
-"preferred_label": "نبو"
-},
-{
-"id": "place:Shinar",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "شنعار"
-},
-{
-"id": "deity:El-berith",
-"type": "deity",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "إيل بريث"
+"preferred_label": "نصب مقدس"
 },
 {
 "id": "realia:Sword",
@@ -395,109 +402,11 @@
 "preferred_label": "سيف"
 },
 {
-"id": "realia:SacredPillar",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "نصب مقدس"
-},
-{
-"id": "person:Rechab.2",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "ركاب"
-},
-{
-"id": "place:Dibon",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "ديبون"
-},
-{
-"id": "place:Ashdod",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "أشدود"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "يطرد ويمتلك"
-},
-{
-"id": "person:Jonadab",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "يوناداب"
-},
-{
 "id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "غفر"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "تقدمة"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "بيت إيل"
-},
-{
-"id": "place:Beth-shan",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "بيت شان"
-},
-{
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "السامرة"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "تابوت العهد"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "إسحاق"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "ريحة رضا"
-},
-{
-"id": "place:Shechem",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "شكيم"
 },
 {
 "id": "keyterm:Ardour",
@@ -514,11 +423,81 @@
 "preferred_label": "يتنبأ"
 },
 {
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "إسحاق"
+},
+{
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "تابوت العهد"
+},
+{
+"id": "place:Ashdod",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "أشدود"
+},
+{
+"id": "person:Jonadab",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "يوناداب"
+},
+{
+"id": "person:Rechab.2",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "ركاب"
+},
+{
+"id": "place:Beth-shan",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "بيت شان"
+},
+{
 "id": "person:Jeroboam.2",
 "type": "person",
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "يربعام"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "يطرد ويمتلك"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "تقدمة"
+},
+{
+"id": "place:Shechem",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "شكيم"
+},
+{
+"id": "keyterm:PleasingOdor",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "ريحة رضا"
 },
 {
 "id": "deity:Ashtoreth",
@@ -528,11 +507,25 @@
 "preferred_label": "عشتوريت"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1073,
+"id": "place:Dibon",
+"type": "place",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "تابوت العهد"
+"preferred_label": "ديبون"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "بيت إيل"
+},
+{
+"id": "place:Samaria",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "السامرة"
 },
 {
 "id": "realia:Tower",
@@ -540,6 +533,13 @@
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "برج"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "تابوت العهد"
 }
 ]
 }

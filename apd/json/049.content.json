@@ -360,13 +360,6 @@
 "preferred_label": "خيمة الاجتماع"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "مصر"
-},
-{
 "id": "place:Assyria",
 "type": "place",
 "confidence": 0.2191,
@@ -381,6 +374,13 @@
 "preferred_label": "طاهر"
 },
 {
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "مصر"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.2191,
@@ -388,18 +388,18 @@
 "preferred_label": "يسوع"
 },
 {
-"id": "realia:Seat",
-"type": "realia",
-"confidence": 0.1677,
-"match_method": "canonical",
-"preferred_label": "كرسي"
-},
-{
 "id": "fauna:Crane",
 "type": "fauna",
 "confidence": 0.1677,
 "match_method": "canonical",
 "preferred_label": "رهو"
+},
+{
+"id": "realia:Seat",
+"type": "realia",
+"confidence": 0.1677,
+"match_method": "canonical",
+"preferred_label": "كرسي"
 },
 {
 "id": "keyterm:Baptism",
@@ -423,32 +423,11 @@
 "preferred_label": "سنونو"
 },
 {
-"id": "group:Ephraim",
-"type": "group",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "قبيلة أفرايم"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "خلاص"
-},
-{
-"id": "person:Ephraim",
+"id": "person:Noah",
 "type": "person",
 "confidence": 0.1596,
 "match_method": "canonical",
-"preferred_label": "أفرايم"
-},
-{
-"id": "person:John",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "يوحنا"
+"preferred_label": "نوح"
 },
 {
 "id": "keyterm:Appease",
@@ -458,74 +437,11 @@
 "preferred_label": "يسترضي"
 },
 {
-"id": "place:Nineveh",
-"type": "place",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "نينوى"
-},
-{
-"id": "keyterm:Beloved",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "حبيب"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "يشهد"
-},
-{
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "السامرة"
-},
-{
 "id": "place:Gilead",
 "type": "place",
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "جلعاد"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "شريعة"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "أورشليم"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "مؤاب"
-},
-{
-"id": "person:Noah",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "نوح"
-},
-{
-"id": "place:EbalMount",
-"type": "place",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "جبل عيبال"
 },
 {
 "id": "keyterm:Ardour",
@@ -535,11 +451,95 @@
 "preferred_label": "غيرة"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "أورشليم"
+},
+{
+"id": "keyterm:Beloved",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "حبيب"
+},
+{
+"id": "person:Ephraim",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "أفرايم"
+},
+{
+"id": "place:EbalMount",
+"type": "place",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "جبل عيبال"
+},
+{
+"id": "place:Nineveh",
+"type": "place",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "نينوى"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "يوحنا"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "خلاص"
+},
+{
+"id": "group:Ephraim",
+"type": "group",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "قبيلة أفرايم"
+},
+{
 "id": "keyterm:KindlyDisposed",
 "type": "keyterm",
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "يترأف"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "يشهد"
+},
+{
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "مؤاب"
+},
+{
+"id": "place:Samaria",
+"type": "place",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "السامرة"
+},
+{
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "شريعة"
 },
 {
 "id": "fauna:Flock",
@@ -549,13 +549,6 @@
 "preferred_label": "قطيع"
 },
 {
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "سفينة"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1591,
@@ -563,11 +556,11 @@
 "preferred_label": "بقر"
 },
 {
-"id": "fauna:Wolf",
-"type": "fauna",
-"confidence": 0.1038,
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1591,
 "match_method": "canonical",
-"preferred_label": "ذئب"
+"preferred_label": "سفينة"
 },
 {
 "id": "realia:Kab",
@@ -575,6 +568,13 @@
 "confidence": 0.1038,
 "match_method": "canonical",
 "preferred_label": "قاب"
+},
+{
+"id": "fauna:Wolf",
+"type": "fauna",
+"confidence": 0.1038,
+"match_method": "canonical",
+"preferred_label": "ذئب"
 },
 {
 "id": "fauna:Stork",
@@ -591,60 +591,11 @@
 "preferred_label": "شجرة زيتون"
 },
 {
-"id": "fauna:Bear",
-"type": "fauna",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "دب"
-},
-{
 "id": "fauna:Rooster",
 "type": "fauna",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "ديك"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "إيفة"
-},
-{
-"id": "flora:Frankincense",
-"type": "flora",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "لبان ذكر"
-},
-{
-"id": "fauna:Snake",
-"type": "fauna",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "دبيب"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "قروش"
-},
-{
-"id": "realia:MoltenImage",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "تمثال مسبوك"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "بيت"
 },
 {
 "id": "fauna:Sparrow",
@@ -654,11 +605,11 @@
 "preferred_label": "عصفور"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
+"id": "fauna:Snake",
+"type": "fauna",
 "confidence": 0.0996,
 "match_method": "canonical",
-"preferred_label": "زيت زيتون"
+"preferred_label": "دبيب"
 },
 {
 "id": "realia:AnointingOil",
@@ -668,6 +619,13 @@
 "preferred_label": "زيت المسحة"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "بيت"
+},
+{
 "id": "fauna:Donkey",
 "type": "fauna",
 "confidence": 0.0996,
@@ -675,11 +633,53 @@
 "preferred_label": "حمار"
 },
 {
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "دب"
+},
+{
+"id": "realia:Ephah",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "إيفة"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "زيت زيتون"
+},
+{
+"id": "realia:MoltenImage",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "تمثال مسبوك"
+},
+{
 "id": "realia:Veil",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "برقع"
+},
+{
+"id": "flora:Frankincense",
+"type": "flora",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "لبان ذكر"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "قروش"
 }
 ]
 }

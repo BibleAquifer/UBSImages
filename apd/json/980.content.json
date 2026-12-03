@@ -209,18 +209,18 @@
 "preferred_label": "حقاً!"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.23,
-"match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.23,
 "match_method": "canonical",
 "preferred_label": "يسوع"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.23,
+"match_method": "canonical",
+"preferred_label": "اسم"
 },
 {
 "id": "keyterm:Judgment",
@@ -237,13 +237,6 @@
 "preferred_label": "لاوي"
 },
 {
-"id": "person:Jannai",
-"type": "person",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "يناي"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1717,
@@ -256,20 +249,6 @@
 "confidence": 0.1717,
 "match_method": "canonical",
 "preferred_label": "ملكي"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "قضية في المحكمة"
-},
-{
-"id": "person:Matthat",
-"type": "person",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "متثات"
 },
 {
 "id": "person:Joseph.7",
@@ -286,60 +265,25 @@
 "preferred_label": "سبب فرح"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.165,
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "الفريسيين"
+"preferred_label": "قضية في المحكمة"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "person:Jannai",
+"type": "person",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "قرر"
+"preferred_label": "يناي"
 },
 {
-"id": "keyterm:Fast",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "person:Matthat",
+"type": "person",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "يمتنع عن الأكل"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "يؤمن"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "يشهد"
-},
-{
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "زنا"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "حياة"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "قيامة"
+"preferred_label": "متثات"
 },
 {
 "id": "person:Judas.2",
@@ -349,11 +293,18 @@
 "preferred_label": "يهوذا"
 },
 {
-"id": "keyterm:Friendship",
+"id": "keyterm:Anointed",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "صداقة"
+"preferred_label": "ممسوح"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "قيامة"
 },
 {
 "id": "keyterm:Discern",
@@ -363,11 +314,11 @@
 "preferred_label": "يميز"
 },
 {
-"id": "keyterm:Anointed",
+"id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "ممسوح"
+"preferred_label": "حياة"
 },
 {
 "id": "person:Lazarus.2",
@@ -375,6 +326,55 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "لعازر"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "زنا"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "يشهد"
+},
+{
+"id": "keyterm:Fast",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "يمتنع عن الأكل"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "الفريسيين"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "صداقة"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "قرر"
 },
 {
 "id": "keyterm:Disciple",
@@ -398,25 +398,11 @@
 "preferred_label": "ذراع"
 },
 {
-"id": "realia:Denarius",
+"id": "realia:Grave",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "دينار"
-},
-{
-"id": "realia:Myrrh",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "مر"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "مر"
+"preferred_label": "قبر"
 },
 {
 "id": "realia:House",
@@ -426,11 +412,11 @@
 "preferred_label": "بيت"
 },
 {
-"id": "realia:Grave",
+"id": "realia:Myrrh",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "قبر"
+"preferred_label": "مر"
 },
 {
 "id": "realia:Temple",
@@ -438,6 +424,20 @@
 "confidence": 0.105,
 "match_method": "canonical",
 "preferred_label": "الهيكل"
+},
+{
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "مر"
+},
+{
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "دينار"
 }
 ]
 }

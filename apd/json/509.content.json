@@ -147,18 +147,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:InfectiousSkinDisease",
-"type": "keyterm",
-"confidence": 0.3114,
-"match_method": "canonical",
-"preferred_label": "مرض جلدي معدي"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.3114,
 "match_method": "canonical",
 "preferred_label": "يغلط"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
+"type": "keyterm",
+"confidence": 0.3114,
+"match_method": "canonical",
+"preferred_label": "مرض جلدي معدي"
 },
 {
 "id": "person:Benaiah",
@@ -168,18 +168,18 @@
 "preferred_label": "بنايا"
 },
 {
-"id": "person:Jehoiada",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "يهوياداع"
-},
-{
 "id": "place:Kabzeel",
 "type": "place",
 "confidence": 0.25,
 "match_method": "canonical",
 "preferred_label": "قبصئيل"
+},
+{
+"id": "person:Jehoiada",
+"type": "person",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "يهوياداع"
 },
 {
 "id": "deity:Lord",
@@ -203,13 +203,6 @@
 "preferred_label": "صوف"
 },
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1809,
-"match_method": "canonical",
-"preferred_label": "أسد"
-},
-{
 "id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1809,
@@ -217,18 +210,11 @@
 "preferred_label": "حفرة"
 },
 {
-"id": "person:Naaman.3",
-"type": "person",
-"confidence": 0.1705,
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.1809,
 "match_method": "canonical",
-"preferred_label": "نعمان"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "غبي"
+"preferred_label": "أسد"
 },
 {
 "id": "keyterm:BeFirm",
@@ -238,6 +224,13 @@
 "preferred_label": "راسخ"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "خوف"
+},
+{
 "id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.1705,
@@ -245,25 +238,18 @@
 "preferred_label": "غفر"
 },
 {
-"id": "place:HermonMount",
-"type": "place",
+"id": "keyterm:Ardour",
+"type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "جبل حرمون"
+"preferred_label": "غيرة"
 },
 {
-"id": "person:Aaron",
+"id": "person:Naaman.3",
 "type": "person",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "هارون"
-},
-{
-"id": "place:Hell",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "جهنم"
+"preferred_label": "نعمان"
 },
 {
 "id": "keyterm:Glory",
@@ -273,18 +259,25 @@
 "preferred_label": "مجد"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
+"id": "person:Aaron",
+"type": "person",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "خوف"
+"preferred_label": "هارون"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
+"id": "place:HermonMount",
+"type": "place",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "غيرة"
+"preferred_label": "جبل حرمون"
+},
+{
+"id": "place:Hell",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "جهنم"
 },
 {
 "id": "person:Miriam",
@@ -301,6 +294,13 @@
 "preferred_label": "لبنان"
 },
 {
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "غبي"
+},
+{
 "id": "flora:Soap",
 "type": "flora",
 "confidence": 0.1195,
@@ -308,18 +308,11 @@
 "preferred_label": "حمادة"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "شعير"
-},
-{
-"id": "realia:Clothing",
+"id": "realia:Tent",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "هدوم"
+"preferred_label": "خيمة"
 },
 {
 "id": "flora:Coriander",
@@ -329,6 +322,13 @@
 "preferred_label": "كزبرة"
 },
 {
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "هدوم"
+},
+{
 "id": "realia:PurpleCloth",
 "type": "realia",
 "confidence": 0.1105,
@@ -336,11 +336,11 @@
 "preferred_label": "قماش أرجواني"
 },
 {
-"id": "realia:Tent",
-"type": "realia",
+"id": "flora:Barley",
+"type": "flora",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "خيمة"
+"preferred_label": "شعير"
 }
 ]
 }
