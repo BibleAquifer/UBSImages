@@ -658,18 +658,18 @@
 "preferred_label": "Tent of Meeting"
 },
 {
-"id": "realia:WingedCreature",
-"type": "realia",
-"confidence": 0.3173,
-"match_method": "canonical",
-"preferred_label": "Winged Creature"
-},
-{
 "id": "realia:Tent",
 "type": "realia",
 "confidence": 0.3173,
 "match_method": "canonical",
 "preferred_label": "Tent"
+},
+{
+"id": "realia:WingedCreature",
+"type": "realia",
+"confidence": 0.3173,
+"match_method": "canonical",
+"preferred_label": "Winged Creature"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -693,13 +693,6 @@
 "preferred_label": "Testimony"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Holy"
-},
-{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.2091,
@@ -712,6 +705,13 @@
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "Bless"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Holy"
 },
 {
 "id": "person:Miriam",
@@ -728,11 +728,11 @@
 "preferred_label": "Ark of the Covenant"
 },
 {
-"id": "person:Ichabod",
-"type": "person",
+"id": "keyterm:Speak",
+"type": "keyterm",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "Ichabod"
+"preferred_label": "Speak as a Prophet"
 },
 {
 "id": "place:SinaiMount",
@@ -749,11 +749,18 @@
 "preferred_label": "Precept"
 },
 {
-"id": "keyterm:Speak",
-"type": "keyterm",
+"id": "person:Ichabod",
+"type": "person",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "Speak as a Prophet"
+"preferred_label": "Ichabod"
+},
+{
+"id": "place:Paran",
+"type": "place",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "Paran"
 },
 {
 "id": "group:Egypt",
@@ -763,46 +770,18 @@
 "preferred_label": "Egyptians"
 },
 {
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "Infectious Skin Disease"
+"preferred_label": "Fear"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:TheWay",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "Offering"
-},
-{
-"id": "keyterm:MiraculousSign",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "Miraculous Sign"
-},
-{
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "Slaughtering"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "Strength"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "The Way"
 },
 {
 "id": "keyterm:Love",
@@ -812,11 +791,32 @@
 "preferred_label": "Love"
 },
 {
-"id": "place:Chebar",
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "Slaughtering"
+},
+{
+"id": "person:Solomon",
+"type": "person",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "Solomon"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "An Angel"
+},
+{
+"id": "place:HolyPlace",
 "type": "place",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "Kebar"
+"preferred_label": "Holy Place"
 }
 ]
 }
