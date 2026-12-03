@@ -288,13 +288,6 @@
 "preferred_label": "HAE GOD"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
-"confidence": 0.3483,
-"match_method": "canonical",
-"preferred_label": "grenadin"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.3483,
@@ -302,11 +295,11 @@
 "preferred_label": "Oliftri"
 },
 {
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.3429,
+"id": "flora:Pomegranate",
+"type": "flora",
+"confidence": 0.3483,
 "match_method": "canonical",
-"preferred_label": "laen blong Juda"
+"preferred_label": "grenadin"
 },
 {
 "id": "person:Judah.4",
@@ -314,6 +307,13 @@
 "confidence": 0.3429,
 "match_method": "canonical",
 "preferred_label": "Juda"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.3429,
+"match_method": "canonical",
+"preferred_label": "laen blong Juda"
 },
 {
 "id": "place:Jerusalem",
@@ -344,6 +344,20 @@
 "preferred_label": "Aesea"
 },
 {
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "Asiria"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "Ijip"
+},
+{
 "id": "person:Hezekiah",
 "type": "person",
 "confidence": 0.2214,
@@ -358,20 +372,6 @@
 "preferred_label": "Isrel"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "Ijip"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "Asiria"
-},
-{
 "id": "place:EshcolValley",
 "type": "place",
 "confidence": 0.1655,
@@ -379,32 +379,32 @@
 "preferred_label": "Vale ya Eskol"
 },
 {
+"id": "realia:Pit",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "Hol"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "Basket"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "hip sipsip"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1614,
 "match_method": "canonical",
 "preferred_label": "nani"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "ropnil"
-},
-{
-"id": "realia:FigCake",
-"type": "realia",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "kek blong fig"
-},
-{
-"id": "flora:Thistle",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "ropnil"
 },
 {
 "id": "flora:Coriander",
@@ -421,11 +421,11 @@
 "preferred_label": "buluk"
 },
 {
-"id": "realia:Basket",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "Basket"
+"preferred_label": "piko"
 },
 {
 "id": "flora:Acacia",
@@ -435,60 +435,25 @@
 "preferred_label": "kasis"
 },
 {
-"id": "realia:Pit",
+"id": "realia:FigCake",
 "type": "realia",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "Hol"
+"preferred_label": "kek blong fig"
 },
 {
-"id": "flora:Boxthorn",
+"id": "flora:Brier",
 "type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "piko"
+"preferred_label": "ropnil"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "flora:Thistle",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "hip sipsip"
-},
-{
-"id": "person:Zedekiah.3",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Jedekia"
-},
-{
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Sabat dei"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Babilon"
-},
-{
-"id": "person:Jehoiachin",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Jehoeakin"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Skae"
+"preferred_label": "ropnil"
 },
 {
 "id": "keyterm:BringHonorAndGloryOnOneself",
@@ -498,18 +463,11 @@
 "preferred_label": "Karem ona mo glori i kam long yu wan"
 },
 {
-"id": "person:David",
-"type": "person",
+"id": "keyterm:Fear",
+"type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Deved"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Jeremaea"
+"preferred_label": "fraet"
 },
 {
 "id": "keyterm:Love",
@@ -519,39 +477,25 @@
 "preferred_label": "Lav"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:WithdrawOneself",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "fraet"
+"preferred_label": "seraotem hem wan"
 },
 {
-"id": "keyterm:DetestedThing",
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Samting we i nogud we i nogud"
+"preferred_label": "Sabat dei"
 },
 {
-"id": "keyterm:LeanOn",
-"type": "keyterm",
+"id": "person:Jehoiachin",
+"type": "person",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "trastem"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Bal"
-},
-{
-"id": "group:Chaldea",
-"type": "group",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "ol man Kaldea"
+"preferred_label": "Jehoeakin"
 },
 {
 "id": "person:Jehoiakim",
@@ -568,11 +512,39 @@
 "preferred_label": "Nebukadnesa"
 },
 {
-"id": "keyterm:WithdrawOneself",
+"id": "person:Zedekiah.3",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Jedekia"
+},
+{
+"id": "keyterm:DetestedThing",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "seraotem hem wan"
+"preferred_label": "Samting we i nogud we i nogud"
+},
+{
+"id": "deity:Baal",
+"type": "deity",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Bal"
+},
+{
+"id": "group:Chaldea",
+"type": "group",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "ol man Kaldea"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Jeremaea"
 },
 {
 "id": "place:Chaldea",
@@ -582,11 +554,32 @@
 "preferred_label": "Koldia"
 },
 {
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.1007,
+"id": "person:David",
+"type": "person",
+"confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "man blong mekem ol samting"
+"preferred_label": "Deved"
+},
+{
+"id": "keyterm:LeanOn",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "trastem"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Babilon"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Skae"
 },
 {
 "id": "realia:AnimalPen",
@@ -596,11 +589,11 @@
 "preferred_label": "Yad blong anamol"
 },
 {
-"id": "flora:DatePalm",
-"type": "flora",
+"id": "fauna:Mule",
+"type": "fauna",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "pamtri"
+"preferred_label": "hafkas dongki"
 },
 {
 "id": "realia:Image",
@@ -610,25 +603,18 @@
 "preferred_label": "pija"
 },
 {
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "olifoel"
+},
+{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "kakae"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "gras"
-},
-{
-"id": "realia:Scroll",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "rol pepa"
 },
 {
 "id": "flora:Wheat",
@@ -638,11 +624,11 @@
 "preferred_label": "wit"
 },
 {
-"id": "realia:Wine",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "waen"
+"preferred_label": "Oel blong makemaot man"
 },
 {
 "id": "realia:House",
@@ -652,32 +638,25 @@
 "preferred_label": "haos"
 },
 {
+"id": "realia:Scroll",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "rol pepa"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "gras"
+},
+{
 "id": "realia:Winepress",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "ples blong mekem waen"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "olifoel"
-},
-{
-"id": "fauna:Locust",
-"type": "fauna",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "lokis"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "Oel blong makemaot man"
 },
 {
 "id": "fauna:Donkey",
@@ -687,11 +666,18 @@
 "preferred_label": "dongki"
 },
 {
-"id": "fauna:Mule",
-"type": "fauna",
+"id": "realia:Wine",
+"type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "hafkas dongki"
+"preferred_label": "waen"
+},
+{
+"id": "flora:DatePalm",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "pamtri"
 },
 {
 "id": "realia:Sheepfold",
@@ -699,6 +685,20 @@
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "yad blong sipsip"
+},
+{
+"id": "fauna:Locust",
+"type": "fauna",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "lokis"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "man blong mekem ol samting"
 }
 ]
 }

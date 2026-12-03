@@ -229,18 +229,18 @@
 "preferred_label": "flas samting blong gol"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2935,
-"match_method": "canonical",
-"preferred_label": "Moses"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.2935,
 "match_method": "canonical",
 "preferred_label": "Ijip"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2935,
+"match_method": "canonical",
+"preferred_label": "Moses"
 },
 {
 "id": "realia:Earring",
@@ -264,25 +264,11 @@
 "preferred_label": "Valae blong Akoro"
 },
 {
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "longfala klos blong werem antap"
-},
-{
 "id": "realia:Image",
 "type": "realia",
 "confidence": 0.169,
 "match_method": "canonical",
 "preferred_label": "pija"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.169,
-"match_method": "canonical",
-"preferred_label": "haos"
 },
 {
 "id": "realia:Clothing",
@@ -292,18 +278,18 @@
 "preferred_label": "klos"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "Rod blong sevem man"
+"preferred_label": "longfala klos blong werem antap"
 },
 {
-"id": "keyterm:PlayTheProstitute",
-"type": "keyterm",
-"confidence": 0.1645,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.169,
 "match_method": "canonical",
-"preferred_label": "mekem fasin blong pampro"
+"preferred_label": "haos"
 },
 {
 "id": "group:Egypt",
@@ -313,13 +299,6 @@
 "preferred_label": "ol man Ijip"
 },
 {
-"id": "person:Eleazar.2",
-"type": "person",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "Eleasara"
-},
-{
 "id": "keyterm:Appease",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -327,11 +306,11 @@
 "preferred_label": "mekem man i kolkol daon"
 },
 {
-"id": "place:SinaiMount",
-"type": "place",
+"id": "keyterm:Disaster",
+"type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "Hil ya Sinae"
+"preferred_label": "Bigfala trabol"
 },
 {
 "id": "person:Saul.2",
@@ -341,6 +320,20 @@
 "preferred_label": "Sol"
 },
 {
+"id": "keyterm:PlayTheProstitute",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "mekem fasin blong pampro"
+},
+{
+"id": "place:SinaiMount",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "Hil ya Sinae"
+},
+{
 "id": "keyterm:Abomination",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -348,18 +341,25 @@
 "preferred_label": "Rabisfala samting"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "stronghed"
+"preferred_label": "Fasin blong mekem i kam doti"
 },
 {
-"id": "keyterm:Priesthood",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "Wok blong pris"
+"preferred_label": "Rod blong sevem man"
+},
+{
+"id": "keyterm:DetestedThing",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "Samting we i nogud we i nogud"
 },
 {
 "id": "person:Rebekah",
@@ -376,32 +376,25 @@
 "preferred_label": "Fasin blong slip olbaot"
 },
 {
+"id": "person:Eleazar.2",
+"type": "person",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "Eleasara"
+},
+{
+"id": "keyterm:Stubborn",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "stronghed"
+},
+{
 "id": "keyterm:Hope",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
 "preferred_label": "hop"
-},
-{
-"id": "keyterm:DetestedThing",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "Samting we i nogud we i nogud"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "Bigfala trabol"
-},
-{
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "Fasin blong mekem i kam doti"
 },
 {
 "id": "deity:Angel",
@@ -411,11 +404,25 @@
 "preferred_label": "Wan Enjel"
 },
 {
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "Wok blong pris"
+},
+{
 "id": "realia:Robe",
 "type": "realia",
 "confidence": 0.111,
 "match_method": "canonical",
 "preferred_label": "longfala klos"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "hae ples blong mekem wosip"
 },
 {
 "id": "realia:PurpleCloth",
@@ -432,11 +439,11 @@
 "preferred_label": "wit"
 },
 {
-"id": "flora:Lily",
+"id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1045,
 "match_method": "canonical",
-"preferred_label": "lili"
+"preferred_label": "rop blong grep"
 },
 {
 "id": "realia:Linen",
@@ -446,25 +453,18 @@
 "preferred_label": "linen"
 },
 {
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "hae ples blong mekem wosip"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "rop blong grep"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "waen"
+},
+{
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "lili"
 }
 ]
 }

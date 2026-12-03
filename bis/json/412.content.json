@@ -213,6 +213,20 @@
 "preferred_label": "Jisas"
 },
 {
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.2346,
+"match_method": "canonical",
+"preferred_label": "promes"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2346,
+"match_method": "canonical",
+"preferred_label": "advwaes"
+},
+{
 "id": "person:Barabbas",
 "type": "person",
 "confidence": 0.2346,
@@ -234,25 +248,18 @@
 "preferred_label": "Paelat"
 },
 {
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "advwaes"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "promes"
-},
-{
 "id": "person:Oreb",
 "type": "person",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "Oreb"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "hos"
 },
 {
 "id": "realia:Rod",
@@ -269,74 +276,11 @@
 "preferred_label": "haos blong prea"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "hos"
-},
-{
-"id": "keyterm:Lawful",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "stret long Loa"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Ol Jentael"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Rom"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "no gat hed"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "mekem wok blong givhan"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "ronemaot blong tekem graon"
-},
-{
 "id": "keyterm:Exempt",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "fri long"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Lav"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Pol"
 },
 {
 "id": "keyterm:Fear",
@@ -346,11 +290,32 @@
 "preferred_label": "fraet"
 },
 {
-"id": "place:Egypt",
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Lav"
+},
+{
+"id": "keyterm:Lawful",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "stret long Loa"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Pol"
+},
+{
+"id": "place:Rome",
 "type": "place",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Ijip"
+"preferred_label": "Rom"
 },
 {
 "id": "keyterm:Resurrection",
@@ -360,11 +325,32 @@
 "preferred_label": "laef bakegen"
 },
 {
-"id": "keyterm:Refuge",
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Ol Jentael"
+},
+{
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Ples blong haed"
+"preferred_label": "ronemaot blong tekem graon"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Ijip"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "mekem wok blong givhan"
 },
 {
 "id": "place:Midian",
@@ -372,6 +358,20 @@
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "Midian"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "no gat hed"
+},
+{
+"id": "keyterm:Refuge",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Ples blong haed"
 },
 {
 "id": "realia:Trap",
@@ -388,11 +388,11 @@
 "preferred_label": "rop"
 },
 {
-"id": "realia:Chain",
+"id": "realia:Prison",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "jen"
+"preferred_label": "kalabus"
 },
 {
 "id": "realia:BitAndBridle",
@@ -402,46 +402,11 @@
 "preferred_label": "rop mo aean blong maot blong hos"
 },
 {
-"id": "realia:Prison",
+"id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "kalabus"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "smol sipsip"
-},
-{
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "Haos blong God"
-},
-{
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "kat blong faet"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "buluk"
-},
-{
-"id": "realia:Strap",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "strap"
+"preferred_label": "kat"
 },
 {
 "id": "realia:Staff",
@@ -451,11 +416,25 @@
 "preferred_label": "stik blong wokbaot"
 },
 {
-"id": "realia:Wagon",
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "buluk"
+},
+{
+"id": "realia:Chariot",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "kat"
+"preferred_label": "kat blong faet"
+},
+{
+"id": "realia:Strap",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "strap"
 },
 {
 "id": "fauna:Donkey",
@@ -463,6 +442,27 @@
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "dongki"
+},
+{
+"id": "realia:Chain",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "jen"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "Haos blong God"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "smol sipsip"
 }
 ]
 }
