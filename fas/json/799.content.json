@@ -158,11 +158,11 @@
 "preferred_label": "مو"
 },
 {
-"id": "keyterm:CleanOut",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "پاکسازی کردن"
+"preferred_label": "سلیمان"
 },
 {
 "id": "place:Jerusalem",
@@ -172,18 +172,18 @@
 "preferred_label": "اورشلیم"
 },
 {
+"id": "keyterm:CleanOut",
+"type": "keyterm",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "پاکسازی کردن"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.25,
 "match_method": "canonical",
 "preferred_label": "برکت دادن"
-},
-{
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "سلیمان"
 },
 {
 "id": "place:Lebanon",
@@ -228,6 +228,13 @@
 "preferred_label": "درخت زیتون"
 },
 {
+"id": "place:Hamath",
+"type": "place",
+"confidence": 0.1861,
+"match_method": "canonical",
+"preferred_label": "حمات"
+},
+{
 "id": "place:Ijon",
 "type": "place",
 "confidence": 0.1861,
@@ -249,13 +256,6 @@
 "preferred_label": "تدمور"
 },
 {
-"id": "place:Baalath.2",
-"type": "place",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "بعلت"
-},
-{
 "id": "place:Abel-beth-maacah",
 "type": "place",
 "confidence": 0.1861,
@@ -263,18 +263,39 @@
 "preferred_label": "آبل بیت‌معکه"
 },
 {
-"id": "place:Hamath",
+"id": "place:Baalath.2",
 "type": "place",
 "confidence": 0.1861,
 "match_method": "canonical",
-"preferred_label": "حمات"
+"preferred_label": "بعلت"
 },
 {
-"id": "place:Dan",
-"type": "place",
+"id": "group:Dan",
+"type": "group",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "دان"
+"preferred_label": "سبط دان"
+},
+{
+"id": "person:Asa",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "آسا"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "یهودا"
+},
+{
+"id": "group:Naphtali",
+"type": "group",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "سبط نفتالی"
 },
 {
 "id": "group:Judah",
@@ -291,18 +312,11 @@
 "preferred_label": "رعمسیس"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "place:Dan",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "آسمان"
-},
-{
-"id": "group:Dan",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "سبط دان"
+"preferred_label": "دان"
 },
 {
 "id": "person:Jehoshaphat.3",
@@ -312,53 +326,11 @@
 "preferred_label": "یهوشافاط"
 },
 {
-"id": "person:Naphtali",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "نفتالی"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "یهودا"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "اسرائیل"
-},
-{
-"id": "person:Ben-hadad",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "بنهدد"
-},
-{
 "id": "keyterm:Heavenly",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "آسمانی"
-},
-{
-"id": "person:Asa",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "آسا"
-},
-{
-"id": "group:Naphtali",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "سبط نفتالی"
 },
 {
 "id": "person:Pharaoh.5",
@@ -368,18 +340,39 @@
 "preferred_label": "فرعون"
 },
 {
+"id": "person:Naphtali",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "نفتالی"
+},
+{
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "بنهدد"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "اسرائیل"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "آسمان"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1261,
 "match_method": "canonical",
 "preferred_label": "آغل"
-},
-{
-"id": "realia:Storeroom",
-"type": "realia",
-"confidence": 0.1261,
-"match_method": "canonical",
-"preferred_label": "انبار"
 },
 {
 "id": "fauna:Bird",
@@ -389,6 +382,13 @@
 "preferred_label": "پرنده"
 },
 {
+"id": "realia:Storeroom",
+"type": "realia",
+"confidence": 0.1261,
+"match_method": "canonical",
+"preferred_label": "انبار"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.1261,
@@ -396,81 +396,11 @@
 "preferred_label": "کلاغ"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "جو"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "بز"
-},
-{
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "انجیر"
-},
-{
-"id": "flora:Pomegranate",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "انار"
-},
-{
 "id": "fauna:Rooster",
 "type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "خروس"
-},
-{
-"id": "flora:Coriander",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "گشنیز"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "چرخشت"
-},
-{
-"id": "flora:Weed",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "علف هرز"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "گاو"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "روغن زیتون"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "روغن مسح"
 },
 {
 "id": "fauna:Mule",
@@ -485,6 +415,76 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "گله"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "بز"
+},
+{
+"id": "flora:Coriander",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "گشنیز"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "گاو"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "روغن مسح"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "چرخشت"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "انجیر"
+},
+{
+"id": "flora:Weed",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "علف هرز"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "روغن زیتون"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "جو"
+},
+{
+"id": "flora:Pomegranate",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "انار"
 }
 ]
 }

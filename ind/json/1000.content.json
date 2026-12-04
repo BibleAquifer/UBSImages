@@ -137,11 +137,18 @@
 "preferred_label": "Israel"
 },
 {
-"id": "person:Amaziah",
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Amazia"
+"preferred_label": "Yehuda"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Yoas"
 },
 {
 "id": "group:Judah",
@@ -158,18 +165,11 @@
 "preferred_label": "TUHAN"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Amaziah",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Yehuda"
-},
-{
-"id": "person:Joash.4",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Yoas"
+"preferred_label": "Amazia"
 },
 {
 "id": "place:Lebanon",
@@ -193,13 +193,6 @@
 "preferred_label": "aras"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "Danau Galilea"
-},
-{
 "id": "person:Andrew",
 "type": "person",
 "confidence": 0.1861,
@@ -207,25 +200,11 @@
 "preferred_label": "Andreas"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Zebah"
-},
-{
-"id": "place:Memphis",
+"id": "place:GalileeSea",
 "type": "place",
-"confidence": 0.175,
+"confidence": 0.1861,
 "match_method": "canonical",
-"preferred_label": "Memfis"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "bodoh"
+"preferred_label": "Danau Galilea"
 },
 {
 "id": "person:Peter",
@@ -235,11 +214,18 @@
 "preferred_label": "Petrus"
 },
 {
-"id": "person:Zalmunna",
-"type": "person",
+"id": "place:Memphis",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Salmuna"
+"preferred_label": "Memfis"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "tidak bercela"
 },
 {
 "id": "keyterm:Saying",
@@ -249,18 +235,25 @@
 "preferred_label": "amsal"
 },
 {
-"id": "keyterm:Dispossess",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "mengusir"
+"preferred_label": "mencobai"
 },
 {
-"id": "place:Egypt",
+"id": "person:Zalmunna",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Salmuna"
+},
+{
+"id": "place:Succoth",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Mesir"
+"preferred_label": "Sukot"
 },
 {
 "id": "keyterm:Bless",
@@ -277,32 +270,18 @@
 "preferred_label": "Gideon"
 },
 {
-"id": "place:Succoth",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "mengusir"
+},
+{
+"id": "place:Egypt",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Sukot"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "tidak bercela"
-},
-{
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "mencobai"
-},
-{
-"id": "person:Job",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Ayub"
+"preferred_label": "Mesir"
 },
 {
 "id": "person:Jesus.2",
@@ -312,18 +291,39 @@
 "preferred_label": "Yesus"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.115,
+"id": "person:Job",
+"type": "person",
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "jelai"
+"preferred_label": "Ayub"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "bodoh"
+},
+{
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Zebah"
+},
+{
+"id": "realia:Pit",
+"type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "burung unta"
+"preferred_label": "lubang"
+},
+{
+"id": "realia:CastingNet",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "jala"
 },
 {
 "id": "fauna:Fish",
@@ -333,27 +333,6 @@
 "preferred_label": "ikan"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "anjing hutan"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "uang"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "puteri malu"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.115,
@@ -361,11 +340,25 @@
 "preferred_label": "gandum"
 },
 {
-"id": "realia:CastingNet",
-"type": "realia",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "jala"
+"preferred_label": "burung hantu"
+},
+{
+"id": "flora:Weed",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "lalang"
+},
+{
+"id": "fauna:Ostrich",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "burung unta"
 },
 {
 "id": "flora:Lily",
@@ -382,6 +375,20 @@
 "preferred_label": "kapal"
 },
 {
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "puteri malu"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "anjing hutan"
+},
+{
 "id": "flora:Sandalwood",
 "type": "flora",
 "confidence": 0.115,
@@ -389,25 +396,18 @@
 "preferred_label": "kayu cendana"
 },
 {
-"id": "flora:Weed",
+"id": "flora:Barley",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "lalang"
+"preferred_label": "jelai"
 },
 {
-"id": "fauna:Owl",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "burung hantu"
-},
-{
-"id": "realia:Pit",
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "lubang"
+"preferred_label": "uang"
 }
 ]
 }

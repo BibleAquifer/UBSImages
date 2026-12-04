@@ -288,13 +288,6 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
-"confidence": 0.3483,
-"match_method": "canonical",
-"preferred_label": "romãzeira"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.3483,
@@ -302,11 +295,11 @@
 "preferred_label": "oliveira"
 },
 {
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.3429,
+"id": "flora:Pomegranate",
+"type": "flora",
+"confidence": 0.3483,
 "match_method": "canonical",
-"preferred_label": "Tribo de Judá"
+"preferred_label": "romãzeira"
 },
 {
 "id": "person:Judah.4",
@@ -314,6 +307,13 @@
 "confidence": 0.3429,
 "match_method": "canonical",
 "preferred_label": "Judá"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.3429,
+"match_method": "canonical",
+"preferred_label": "Tribo de Judá"
 },
 {
 "id": "place:Jerusalem",
@@ -344,6 +344,20 @@
 "preferred_label": "Isaías"
 },
 {
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "Assíria"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "Egito"
+},
+{
 "id": "person:Hezekiah",
 "type": "person",
 "confidence": 0.2214,
@@ -358,20 +372,6 @@
 "preferred_label": "Israel"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "Egito"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "Assíria"
-},
-{
 "id": "place:EshcolValley",
 "type": "place",
 "confidence": 0.1655,
@@ -379,32 +379,32 @@
 "preferred_label": "Vale de Escol"
 },
 {
+"id": "realia:Pit",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "cova"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "cesto"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "rebanho"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1614,
 "match_method": "canonical",
 "preferred_label": "bode"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "sarça"
-},
-{
-"id": "realia:FigCake",
-"type": "realia",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "bolo de figo"
-},
-{
-"id": "flora:Thistle",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "cardo"
 },
 {
 "id": "flora:Coriander",
@@ -421,11 +421,11 @@
 "preferred_label": "gado"
 },
 {
-"id": "realia:Basket",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "cesto"
+"preferred_label": "espinheiro"
 },
 {
 "id": "flora:Acacia",
@@ -435,60 +435,25 @@
 "preferred_label": "acácia"
 },
 {
-"id": "realia:Pit",
+"id": "realia:FigCake",
 "type": "realia",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "cova"
+"preferred_label": "bolo de figo"
 },
 {
-"id": "flora:Boxthorn",
+"id": "flora:Brier",
 "type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "espinheiro"
+"preferred_label": "sarça"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "flora:Thistle",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "rebanho"
-},
-{
-"id": "person:Zedekiah.3",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Zedequias"
-},
-{
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "sábado"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Babilônia"
-},
-{
-"id": "person:Jehoiachin",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Joaquim"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "céu"
+"preferred_label": "cardo"
 },
 {
 "id": "keyterm:BringHonorAndGloryOnOneself",
@@ -498,18 +463,11 @@
 "preferred_label": "granjear honra e glória para si mesmo"
 },
 {
-"id": "person:David",
-"type": "person",
+"id": "keyterm:Fear",
+"type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Davi"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Jeremias"
+"preferred_label": "Temor"
 },
 {
 "id": "keyterm:Love",
@@ -519,39 +477,25 @@
 "preferred_label": "amor"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:WithdrawOneself",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Temor"
+"preferred_label": "separar-se"
 },
 {
-"id": "keyterm:DetestedThing",
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "abominação"
+"preferred_label": "sábado"
 },
 {
-"id": "keyterm:LeanOn",
-"type": "keyterm",
+"id": "person:Jehoiachin",
+"type": "person",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "confiar"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Baal"
-},
-{
-"id": "group:Chaldea",
-"type": "group",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "caldeus"
+"preferred_label": "Joaquim"
 },
 {
 "id": "person:Jehoiakim",
@@ -568,11 +512,39 @@
 "preferred_label": "Nabucodonosor"
 },
 {
-"id": "keyterm:WithdrawOneself",
+"id": "person:Zedekiah.3",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Zedequias"
+},
+{
+"id": "keyterm:DetestedThing",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "separar-se"
+"preferred_label": "abominação"
+},
+{
+"id": "deity:Baal",
+"type": "deity",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Baal"
+},
+{
+"id": "group:Chaldea",
+"type": "group",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "caldeus"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Jeremias"
 },
 {
 "id": "place:Chaldea",
@@ -582,11 +554,32 @@
 "preferred_label": "Caldeia"
 },
 {
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.1007,
+"id": "person:David",
+"type": "person",
+"confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "artesão"
+"preferred_label": "Davi"
+},
+{
+"id": "keyterm:LeanOn",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "confiar"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Babilônia"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "céu"
 },
 {
 "id": "realia:AnimalPen",
@@ -596,11 +589,11 @@
 "preferred_label": "curral"
 },
 {
-"id": "flora:DatePalm",
-"type": "flora",
+"id": "fauna:Mule",
+"type": "fauna",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "tamareira"
+"preferred_label": "mula"
 },
 {
 "id": "realia:Image",
@@ -610,25 +603,18 @@
 "preferred_label": "imagem"
 },
 {
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "azeite de oliva"
+},
+{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "cereal"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "erva"
-},
-{
-"id": "realia:Scroll",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "rolo"
 },
 {
 "id": "flora:Wheat",
@@ -638,11 +624,11 @@
 "preferred_label": "trigo"
 },
 {
-"id": "realia:Wine",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "vinho"
+"preferred_label": "óleo da unção"
 },
 {
 "id": "realia:House",
@@ -652,32 +638,25 @@
 "preferred_label": "casa"
 },
 {
+"id": "realia:Scroll",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "rolo"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "erva"
+},
+{
 "id": "realia:Winepress",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "lagar"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "azeite de oliva"
-},
-{
-"id": "fauna:Locust",
-"type": "fauna",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "Gafanhoto"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "óleo da unção"
 },
 {
 "id": "fauna:Donkey",
@@ -687,11 +666,18 @@
 "preferred_label": "jumento"
 },
 {
-"id": "fauna:Mule",
-"type": "fauna",
+"id": "realia:Wine",
+"type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "mula"
+"preferred_label": "vinho"
+},
+{
+"id": "flora:DatePalm",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "tamareira"
 },
 {
 "id": "realia:Sheepfold",
@@ -699,6 +685,20 @@
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "aprisco"
+},
+{
+"id": "fauna:Locust",
+"type": "fauna",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "Gafanhoto"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "artesão"
 }
 ]
 }

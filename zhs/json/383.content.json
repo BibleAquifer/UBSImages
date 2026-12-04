@@ -184,13 +184,6 @@
 "preferred_label": "玛挪亚"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.185,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.185,
@@ -198,11 +191,11 @@
 "preferred_label": "葡萄树"
 },
 {
-"id": "realia:Skin-bottle",
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "皮袋"
+"preferred_label": "房屋"
 },
 {
 "id": "realia:Wine",
@@ -210,6 +203,13 @@
 "confidence": 0.185,
 "match_method": "canonical",
 "preferred_label": "酒"
+},
+{
+"id": "realia:Skin-bottle",
+"type": "realia",
+"confidence": 0.185,
+"match_method": "canonical",
+"preferred_label": "皮袋"
 },
 {
 "id": "place:Tabor.2",
@@ -226,67 +226,11 @@
 "preferred_label": "亚杜兰人"
 },
 {
-"id": "keyterm:Serve.2",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "作奴仆"
-},
-{
-"id": "place:Adullam",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "亚杜兰"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "圣洁"
-},
-{
-"id": "person:Saul.2",
+"id": "person:Jesse",
 "type": "person",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "扫罗"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "奉献"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "伯特利（以法莲）"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "诫命"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "大卫"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "爱"
+"preferred_label": "耶西"
 },
 {
 "id": "person:Samson",
@@ -296,6 +240,34 @@
 "preferred_label": "参孙"
 },
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "爱"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "扫罗"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "诫命"
+},
+{
+"id": "keyterm:Serve.2",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "作奴仆"
+},
+{
 "id": "person:Gideon",
 "type": "person",
 "confidence": 0.1725,
@@ -303,18 +275,46 @@
 "preferred_label": "基甸"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "奉献"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "圣洁"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "伯特利（以法莲）"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "大卫"
+},
+{
+"id": "place:Adullam",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "亚杜兰"
+},
+{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "一位天使"
-},
-{
-"id": "person:Jesse",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "耶西"
 },
 {
 "id": "fauna:Wolf",
@@ -331,11 +331,11 @@
 "preferred_label": "豹"
 },
 {
-"id": "realia:Ephah",
-"type": "realia",
+"id": "fauna:Lion",
+"type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "伊法"
+"preferred_label": "狮子"
 },
 {
 "id": "realia:UnleavenedBread",
@@ -345,11 +345,11 @@
 "preferred_label": "无酵饼"
 },
 {
-"id": "realia:MoltenImage",
+"id": "realia:Basket",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "铸造的偶像"
+"preferred_label": "篮子"
 },
 {
 "id": "flora:Wheat",
@@ -359,32 +359,11 @@
 "preferred_label": "小麦"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "笃耨香树"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "牛"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "篮子"
-},
-{
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "狮子"
 },
 {
 "id": "fauna:Donkey",
@@ -399,6 +378,27 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "橡树"
+},
+{
+"id": "realia:Ephah",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "伊法"
+},
+{
+"id": "realia:MoltenImage",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "铸造的偶像"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "笃耨香树"
 }
 ]
 }

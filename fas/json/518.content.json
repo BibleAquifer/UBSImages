@@ -221,25 +221,18 @@
 "preferred_label": "یهوه"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2322,
-"match_method": "canonical",
-"preferred_label": "خانه"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.2322,
-"match_method": "canonical",
-"preferred_label": "روغن زیتون"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.2322,
 "match_method": "canonical",
 "preferred_label": "روغن مسح"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2322,
+"match_method": "canonical",
+"preferred_label": "خانه"
 },
 {
 "id": "realia:Wine",
@@ -249,6 +242,13 @@
 "preferred_label": "شراب"
 },
 {
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.2322,
+"match_method": "canonical",
+"preferred_label": "روغن زیتون"
+},
+{
 "id": "person:Melzar",
 "type": "person",
 "confidence": 0.1703,
@@ -256,18 +256,53 @@
 "preferred_label": "ملتصر"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:RegardAsForbidden",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "سوگند یاد کردن"
+"preferred_label": "حرام شمردن"
 },
 {
-"id": "keyterm:Believe",
+"id": "place:Sidon",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "صیدون"
+},
+{
+"id": "group:Tyre",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "اهالی صور"
+},
+{
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "ایمان آوردن"
+"preferred_label": "محبت"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "یهودا"
+},
+{
+"id": "person:Pharaoh.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "فرعون"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "اورشلیم"
 },
 {
 "id": "person:GenericOfficial",
@@ -284,18 +319,32 @@
 "preferred_label": "سبط یهودا"
 },
 {
-"id": "person:Pharaoh.4",
-"type": "person",
+"id": "place:Tyre",
+"type": "place",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "فرعون"
+"preferred_label": "صور"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "مقدس"
+"preferred_label": "کامل"
+},
+{
+"id": "place:Joppa",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "یافا"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "مشورت"
 },
 {
 "id": "keyterm:Intention",
@@ -305,11 +354,32 @@
 "preferred_label": "قصد"
 },
 {
-"id": "place:Joppa",
-"type": "place",
+"id": "keyterm:LoyalPerson",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "یافا"
+"preferred_label": "شخص وفادار"
+},
+{
+"id": "keyterm:Forbidden",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "ممنوع"
+},
+{
+"id": "person:Cyrus",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "کوروش"
+},
+{
+"id": "keyterm:Foreskin",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "غلفه"
 },
 {
 "id": "person:Daniel.3",
@@ -333,39 +403,11 @@
 "preferred_label": "هدیه"
 },
 {
-"id": "place:Tyre",
-"type": "place",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "صور"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "اورشلیم"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "یهودا"
-},
-{
-"id": "place:Persia",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "پارس"
-},
-{
-"id": "group:Tyre",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "اهالی صور"
+"preferred_label": "ایمان آوردن"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -375,74 +417,11 @@
 "preferred_label": "بصیرت داشتن"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "محبت"
-},
-{
-"id": "person:Cyrus",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "کوروش"
-},
-{
-"id": "keyterm:LoyalPerson",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "شخص وفادار"
-},
-{
-"id": "group:Sidon",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "صیدونی‌ها"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "کامل"
-},
-{
-"id": "place:Sidon",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "صیدون"
-},
-{
-"id": "keyterm:Forbidden",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "ممنوع"
-},
-{
-"id": "keyterm:Foreskin",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "غلفه"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "مشورت"
-},
-{
-"id": "keyterm:RegardAsForbidden",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "حرام شمردن"
+"preferred_label": "مقدس"
 },
 {
 "id": "place:Lebanon",
@@ -452,130 +431,32 @@
 "preferred_label": "لبنان"
 },
 {
+"id": "group:Sidon",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "صیدونی‌ها"
+},
+{
+"id": "place:Persia",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "پارس"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "سوگند یاد کردن"
+},
+{
 "id": "fauna:GiantCroccodile",
 "type": "fauna",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "لِویاتان"
-},
-{
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "صنعتگر"
-},
-{
-"id": "fauna:Dragon",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "اژدها"
-},
-{
-"id": "flora:OliveTree",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "درخت زیتون"
-},
-{
-"id": "realia:Stew",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "آش"
-},
-{
-"id": "realia:Must",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "شیره انگور"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "سرو آزاد"
-},
-{
-"id": "realia:Shekel",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "شِکِل"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "پول"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "غله"
-},
-{
-"id": "realia:Dragnet",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "تور گسترده"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "علف"
-},
-{
-"id": "realia:Siege-works",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "ادوات محاصره"
-},
-{
-"id": "realia:CastingNet",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "تور ماهیگیری پرتابی"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "کفتار"
-},
-{
-"id": "realia:Net",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "تور"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "گاو"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "سبد"
 },
 {
 "id": "realia:Pit",
@@ -585,11 +466,32 @@
 "preferred_label": "چاه"
 },
 {
-"id": "realia:Fortification",
+"id": "realia:CastingNet",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "استحکامات"
+"preferred_label": "تور ماهیگیری پرتابی"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "سبد"
+},
+{
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "غله"
+},
+{
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "سرو آزاد"
 },
 {
 "id": "realia:SiegeTower",
@@ -597,6 +499,104 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "برج محاصره"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "گاو"
+},
+{
+"id": "realia:Net",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "تور"
+},
+{
+"id": "realia:Must",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "شیره انگور"
+},
+{
+"id": "realia:Siege-works",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "ادوات محاصره"
+},
+{
+"id": "realia:Shekel",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "شِکِل"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "علف"
+},
+{
+"id": "fauna:Dragon",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "اژدها"
+},
+{
+"id": "realia:Stew",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "آش"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "کفتار"
+},
+{
+"id": "realia:Dragnet",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "تور گسترده"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "صنعتگر"
+},
+{
+"id": "realia:Fortification",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "استحکامات"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "پول"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "درخت زیتون"
 }
 ]
 }

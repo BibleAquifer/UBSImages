@@ -199,6 +199,13 @@
 "preferred_label": "buluk"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.3092,
+"match_method": "canonical",
+"preferred_label": "hip sipsip"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.3092,
@@ -213,11 +220,11 @@
 "preferred_label": "rop blong grep"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.3092,
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "hip sipsip"
+"preferred_label": "Blesem"
 },
 {
 "id": "keyterm:Swear",
@@ -234,13 +241,6 @@
 "preferred_label": "Isrel"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "Blesem"
-},
-{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1823,
@@ -248,18 +248,11 @@
 "preferred_label": "kakae"
 },
 {
-"id": "keyterm:LandFlowingOfMilkAndHoney",
-"type": "keyterm",
+"id": "place:Paran",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Kantri we i karem fulap kakae"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Presen"
+"preferred_label": "Paran"
 },
 {
 "id": "place:Kadesh-barnea",
@@ -269,11 +262,39 @@
 "preferred_label": "Kadesbanea"
 },
 {
-"id": "place:Paran",
-"type": "place",
+"id": "keyterm:Offering",
+"type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Paran"
+"preferred_label": "Presen"
+},
+{
+"id": "keyterm:LandFlowingOfMilkAndHoney",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Kantri we i karem fulap kakae"
+},
+{
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "hafkas dongki"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "Oel blong makemaot man"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "haos"
 },
 {
 "id": "realia:Must",
@@ -290,13 +311,6 @@
 "preferred_label": "gras"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "haos"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1746,
@@ -304,67 +318,11 @@
 "preferred_label": "olifoel"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "Oel blong makemaot man"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1746,
 "match_method": "canonical",
 "preferred_label": "Oliftri"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "hafkas dongki"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Mekem i Kam Wan Samting Blong Wan Man"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Babilon"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Moses"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "ronemaot blong tekem graon"
-},
-{
-"id": "person:Cain",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Ken"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "Eron"
 },
 {
 "id": "keyterm:Love",
@@ -381,11 +339,25 @@
 "preferred_label": "Glori"
 },
 {
-"id": "keyterm:Safety",
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Eron"
+},
+{
+"id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Stap sef"
+"preferred_label": "Mekem i Kam Wan Samting Blong Wan Man"
+},
+{
+"id": "person:Cain",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Ken"
 },
 {
 "id": "keyterm:Defilement",
@@ -395,11 +367,11 @@
 "preferred_label": "Fasin blong mekem i kam doti"
 },
 {
-"id": "keyterm:Curse",
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "Krosem"
+"preferred_label": "ronemaot blong tekem graon"
 },
 {
 "id": "place:Lebanon",
@@ -409,11 +381,32 @@
 "preferred_label": "Lebanon"
 },
 {
-"id": "flora:Bean",
-"type": "flora",
-"confidence": 0.115,
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "bin"
+"preferred_label": "Krosem"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Moses"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Babilon"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "Stap sef"
 },
 {
 "id": "flora:Millet",
@@ -423,25 +416,18 @@
 "preferred_label": "milet"
 },
 {
+"id": "flora:Bean",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "bin"
+},
+{
 "id": "flora:Lentil",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "lentil"
-},
-{
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "bale"
-},
-{
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "pija"
 },
 {
 "id": "realia:Basket",
@@ -451,11 +437,25 @@
 "preferred_label": "Basket"
 },
 {
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "pija"
+},
+{
 "id": "fauna:Locust",
 "type": "fauna",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "lokis"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "bale"
 }
 ]
 }

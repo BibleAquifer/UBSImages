@@ -341,6 +341,13 @@
 "preferred_label": "Bethlehem"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "Flock"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.34,
@@ -353,13 +360,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "Force to Serve"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "Flock"
 },
 {
 "id": "person:Benjamin",
@@ -404,6 +404,13 @@
 "preferred_label": "Ramah"
 },
 {
+"id": "realia:HouseholdIdols",
+"type": "realia",
+"confidence": 0.1644,
+"match_method": "canonical",
+"preferred_label": "Household Idols"
+},
+{
 "id": "place:Zelzah",
 "type": "place",
 "confidence": 0.1644,
@@ -418,109 +425,11 @@
 "preferred_label": "Mandrake"
 },
 {
-"id": "realia:HouseholdIdols",
-"type": "realia",
-"confidence": 0.1644,
-"match_method": "canonical",
-"preferred_label": "Household Idols"
-},
-{
 "id": "place:Paddan-aram",
 "type": "place",
 "confidence": 0.1644,
 "match_method": "canonical",
 "preferred_label": "Paddan-aram"
-},
-{
-"id": "keyterm:Encourage",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Encourage"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Peace"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "To Cause to Possess"
-},
-{
-"id": "keyterm:Deceit",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Deceit"
-},
-{
-"id": "person:Esau",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Esau"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Bethel"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ask for"
-},
-{
-"id": "person:Rebekah",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Rebekah"
-},
-{
-"id": "group:GenericElders",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Elders"
-},
-{
-"id": "keyterm:Zealous",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Be Zealous"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Canaan"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Tribe of Benjamin"
-},
-{
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Reuben"
 },
 {
 "id": "realia:Tent",
@@ -530,11 +439,95 @@
 "preferred_label": "Tent"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1,
+"id": "person:Esau",
+"type": "person",
+"confidence": 0.16,
 "match_method": "canonical",
-"preferred_label": "Camel"
+"preferred_label": "Esau"
+},
+{
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Reuben"
+},
+{
+"id": "keyterm:Deceit",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Deceit"
+},
+{
+"id": "group:GenericElders",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Elders"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ask for"
+},
+{
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Canaan"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "To Cause to Possess"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Peace"
+},
+{
+"id": "person:Rebekah",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Rebekah"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Bethel"
+},
+{
+"id": "keyterm:Zealous",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Be Zealous"
+},
+{
+"id": "keyterm:Encourage",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Encourage"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Tribe of Benjamin"
 },
 {
 "id": "flora:Wheat",
@@ -544,11 +537,18 @@
 "preferred_label": "Wheat"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Camel",
 "type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "Sheep"
+"preferred_label": "Camel"
+},
+{
+"id": "realia:ToSaddle",
+"type": "realia",
+"confidence": 0.1,
+"match_method": "canonical",
+"preferred_label": "To Saddle"
 },
 {
 "id": "fauna:Donkey",
@@ -558,11 +558,11 @@
 "preferred_label": "Donkey"
 },
 {
-"id": "realia:ToSaddle",
-"type": "realia",
+"id": "fauna:Lamb",
+"type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "To Saddle"
+"preferred_label": "Sheep"
 }
 ]
 }

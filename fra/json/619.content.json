@@ -172,6 +172,13 @@
 "preferred_label": "Éternel"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.312,
+"match_method": "canonical",
+"preferred_label": "autel du tabernacle"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.312,
@@ -193,53 +200,11 @@
 "preferred_label": "autel de pierre"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.312,
-"match_method": "canonical",
-"preferred_label": "autel du tabernacle"
-},
-{
 "id": "deity:Baal",
 "type": "deity",
 "confidence": 0.236,
 "match_method": "canonical",
 "preferred_label": "Baal"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "argent"
-},
-{
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Aï"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Béthel"
-},
-{
-"id": "person:Enosh",
-"type": "person",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Énosch"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "gros bétail"
 },
 {
 "id": "realia:Tent",
@@ -249,11 +214,53 @@
 "preferred_label": "tente"
 },
 {
-"id": "keyterm:Salvation",
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Aï"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "gros bétail"
+},
+{
+"id": "person:Enosh",
+"type": "person",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Énosch"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Béthel"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "argent"
+},
+{
+"id": "keyterm:Slaughtering",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "salut"
+"preferred_label": "immolation"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "ardeur"
 },
 {
 "id": "person:Seth",
@@ -263,11 +270,39 @@
 "preferred_label": "Seth"
 },
 {
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Isaac"
+},
+{
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "être attiré à servir"
+},
+{
 "id": "person:Naaman.3",
 "type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
 "preferred_label": "Naaman"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Aaron"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Samuel"
 },
 {
 "id": "keyterm:Praise",
@@ -284,67 +319,18 @@
 "preferred_label": "Élie"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Moïse"
-},
-{
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "maladie de peau contagieuse"
+"preferred_label": "salut"
 },
 {
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Aaron"
-},
-{
-"id": "keyterm:Slaughtering",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "immolation"
-},
-{
-"id": "place:Beersheba",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Beer-Schéba"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Israël"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Samuel"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "être attiré à servir"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Isaac"
+"preferred_label": "souillure"
 },
 {
 "id": "person:Abraham",
@@ -354,18 +340,32 @@
 "preferred_label": "Abraham"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
+"id": "place:Beersheba",
+"type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "ardeur"
+"preferred_label": "Beer-Schéba"
 },
 {
-"id": "keyterm:Defilement",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Moïse"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Israël"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "souillure"
+"preferred_label": "maladie de peau contagieuse"
 },
 {
 "id": "flora:Tamarisk",

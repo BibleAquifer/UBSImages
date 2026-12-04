@@ -206,6 +206,13 @@
 "preferred_label": "मन्दिर की वेदी"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.3938,
+"match_method": "canonical",
+"preferred_label": "घर"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.3938,
@@ -218,13 +225,6 @@
 "confidence": 0.3938,
 "match_method": "canonical",
 "preferred_label": "पत्थर की वेदी"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.3938,
-"match_method": "canonical",
-"preferred_label": "घर"
 },
 {
 "id": "realia:BreadOfDisplay",
@@ -262,11 +262,11 @@
 "preferred_label": "मन्दिर"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "पवित्र"
+"preferred_label": "सुलैमान"
 },
 {
 "id": "keyterm:Offering",
@@ -276,11 +276,11 @@
 "preferred_label": "भेंट"
 },
 {
-"id": "person:Solomon",
-"type": "person",
+"id": "keyterm:Holy",
+"type": "keyterm",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "सुलैमान"
+"preferred_label": "पवित्र"
 },
 {
 "id": "realia:Dish",
@@ -297,13 +297,6 @@
 "preferred_label": "एब्यातार"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "वाचा का संदूक"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.1746,
@@ -318,13 +311,6 @@
 "preferred_label": "सुराही"
 },
 {
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "परदा"
-},
-{
 "id": "realia:TentOfMeeting",
 "type": "realia",
 "confidence": 0.1746,
@@ -332,18 +318,18 @@
 "preferred_label": "मिलापवाला तम्बू"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1673,
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1746,
 "match_method": "canonical",
-"preferred_label": "हिजकिय्याह"
+"preferred_label": "वाचा का संदूक"
 },
 {
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1673,
+"id": "realia:Curtain",
+"type": "realia",
+"confidence": 0.1746,
 "match_method": "canonical",
-"preferred_label": "वाचा का सन्दूक"
+"preferred_label": "परदा"
 },
 {
 "id": "place:HolyPlace",
@@ -353,11 +339,18 @@
 "preferred_label": "पवित्रस्थान"
 },
 {
-"id": "realia:TheHolyPlace",
-"type": "realia",
-"confidence": 0.115,
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "पवित्र स्थान"
+"preferred_label": "वाचा का सन्दूक"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "हिजकिय्याह"
 },
 {
 "id": "realia:Tabernacle",
@@ -365,6 +358,27 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "निवास-स्थान"
+},
+{
+"id": "realia:TheHolyPlace",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "पवित्र स्थान"
+},
+{
+"id": "realia:MostHolyPlace",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "परमपवित्र स्थान"
+},
+{
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "बैंगनी वस्त्र"
 },
 {
 "id": "realia:Screen",
@@ -381,25 +395,11 @@
 "preferred_label": "दीपक"
 },
 {
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "बैंगनी वस्त्र"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "दाखमधु"
-},
-{
-"id": "realia:MostHolyPlace",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "परमपवित्र स्थान"
 }
 ]
 }

@@ -101,20 +101,6 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "person:Amaziah",
-"type": "person",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "أَمَصْيَا"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "سِبْطُ يَهوذَا"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.275,
@@ -127,6 +113,20 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "يُوآش"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "سِبْطُ يَهوذَا"
+},
+{
+"id": "person:Amaziah",
+"type": "person",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "أَمَصْيَا"
 },
 {
 "id": "place:Lebanon",
@@ -150,13 +150,6 @@
 "preferred_label": "أَرْز"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "زَبَح"
-},
-{
 "id": "place:Memphis",
 "type": "place",
 "confidence": 0.1875,
@@ -164,18 +157,18 @@
 "preferred_label": "نوف"
 },
 {
-"id": "keyterm:Stupid",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "غبي"
+"preferred_label": "كَامِل"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Saying",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "مَثَل"
 },
 {
 "id": "person:Zalmunna",
@@ -185,11 +178,25 @@
 "preferred_label": "صَلْمُنَّاع"
 },
 {
-"id": "keyterm:Saying",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "مَثَل"
+"preferred_label": "الرَّبّ"
+},
+{
+"id": "place:Succoth",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "سكوت"
+},
+{
+"id": "person:Gideon",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "جِدْعُون"
 },
 {
 "id": "keyterm:Dispossess",
@@ -206,27 +213,6 @@
 "preferred_label": "مِصْر"
 },
 {
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "جِدْعُون"
-},
-{
-"id": "place:Succoth",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "سكوت"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "كَامِل"
-},
-{
 "id": "person:Job",
 "type": "person",
 "confidence": 0.1875,
@@ -234,39 +220,25 @@
 "preferred_label": "أيوب"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1275,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "شعير"
+"preferred_label": "غبي"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "نَعَامَة"
+"preferred_label": "زَبَح"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "ابْن آوَى"
-},
-{
-"id": "realia:Money",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "مال"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "شَوْك"
+"preferred_label": "حُفْرَة"
 },
 {
 "id": "flora:Wheat",
@@ -276,18 +248,11 @@
 "preferred_label": "قَمْح"
 },
 {
-"id": "flora:Lily",
-"type": "flora",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "سَوْسَن"
-},
-{
-"id": "flora:Sandalwood",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "صَنْدَل"
+"preferred_label": "بوم"
 },
 {
 "id": "flora:Weed",
@@ -297,18 +262,53 @@
 "preferred_label": "زَوَان"
 },
 {
-"id": "fauna:Owl",
+"id": "fauna:Ostrich",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "بوم"
+"preferred_label": "نَعَامَة"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "سَوْسَن"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "شَوْك"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "ابْن آوَى"
+},
+{
+"id": "flora:Sandalwood",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "صَنْدَل"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "شعير"
+},
+{
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "حُفْرَة"
+"preferred_label": "مال"
 }
 ]
 }

@@ -138,13 +138,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "vie"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.2529,
@@ -152,11 +145,11 @@
 "preferred_label": "sang"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1929,
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "Temple"
+"preferred_label": "vie"
 },
 {
 "id": "realia:Throne",
@@ -166,60 +159,18 @@
 "preferred_label": "trône"
 },
 {
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "Temple"
+},
+{
 "id": "place:Euphrates",
 "type": "place",
 "confidence": 0.1882,
 "match_method": "canonical",
 "preferred_label": "Euphrate"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "jugement"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "saint"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "offrande"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "prier"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "royaume"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "toujours"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "odeur agréable"
 },
 {
 "id": "keyterm:BowDown",
@@ -229,11 +180,32 @@
 "preferred_label": "se prosterner"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "toujours"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "jugement"
+},
+{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "intègre"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "voix désincarnée"
 },
 {
 "id": "keyterm:Defilement",
@@ -243,11 +215,39 @@
 "preferred_label": "souillure"
 },
 {
-"id": "deity:Voice",
-"type": "deity",
+"id": "keyterm:Kingdom",
+"type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "voix désincarnée"
+"preferred_label": "royaume"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "offrande"
+},
+{
+"id": "keyterm:PleasingOdor",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "odeur agréable"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "saint"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "prier"
 },
 {
 "id": "keyterm:Disciple",
@@ -264,18 +264,18 @@
 "preferred_label": "poêle"
 },
 {
-"id": "realia:Bowl",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "bassin"
-},
-{
 "id": "realia:Towel",
 "type": "realia",
 "confidence": 0.1282,
 "match_method": "canonical",
 "preferred_label": "linge"
+},
+{
+"id": "realia:Bowl",
+"type": "realia",
+"confidence": 0.1282,
+"match_method": "canonical",
+"preferred_label": "bassin"
 },
 {
 "id": "realia:Image",
@@ -285,11 +285,11 @@
 "preferred_label": "image"
 },
 {
-"id": "realia:Incense",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "encens"
+"preferred_label": "huile d'onction"
 },
 {
 "id": "realia:Lyre",
@@ -299,25 +299,25 @@
 "preferred_label": "lyre"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "huile d'olive"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "huile d'onction"
-},
-{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "rouleau"
+},
+{
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "encens"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "huile d'olive"
 }
 ]
 }

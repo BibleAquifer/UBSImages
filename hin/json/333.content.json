@@ -114,6 +114,13 @@
 "preferred_label": "भेड़"
 },
 {
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.3785,
+"match_method": "canonical",
+"preferred_label": "अभिषेक का तेल"
+},
+{
 "id": "realia:Cake",
 "type": "realia",
 "confidence": 0.3785,
@@ -128,11 +135,11 @@
 "preferred_label": "जैतून का तेल"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.3785,
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.3538,
 "match_method": "canonical",
-"preferred_label": "अभिषेक का तेल"
+"preferred_label": "हारून"
 },
 {
 "id": "deity:Lord",
@@ -149,25 +156,11 @@
 "preferred_label": "भेंट"
 },
 {
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "हारून"
-},
-{
 "id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "यूसुफ"
-},
-{
-"id": "realia:TentOfMeeting",
-"type": "realia",
-"confidence": 0.2092,
-"match_method": "canonical",
-"preferred_label": "मिलापवाला तम्बू"
 },
 {
 "id": "fauna:Bull",
@@ -184,18 +177,18 @@
 "preferred_label": "दाखमधु"
 },
 {
+"id": "realia:TentOfMeeting",
+"type": "realia",
+"confidence": 0.2092,
+"match_method": "canonical",
+"preferred_label": "मिलापवाला तम्बू"
+},
+{
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "पशुबलि"
-},
-{
-"id": "group:Nazirite",
-"type": "group",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "नाज़ीर"
 },
 {
 "id": "keyterm:Consecration.2",
@@ -212,18 +205,18 @@
 "preferred_label": "फ़िरौन"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "मूसा"
-},
-{
-"id": "keyterm:Priesthood",
+"id": "keyterm:Smear",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "याजकपद"
+"preferred_label": "अभिषेक करना"
+},
+{
+"id": "group:Nazirite",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "नाज़ीर"
 },
 {
 "id": "person:Gideon",
@@ -233,6 +226,13 @@
 "preferred_label": "गिदोन"
 },
 {
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "मूसा"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -240,11 +240,18 @@
 "preferred_label": "पाप करना"
 },
 {
-"id": "keyterm:Smear",
+"id": "keyterm:Priesthood",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "अभिषेक करना"
+"preferred_label": "याजकपद"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "झुंड"
 },
 {
 "id": "fauna:Goat",
@@ -252,6 +259,13 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "बकरी"
+},
+{
+"id": "fauna:Kid",
+"type": "fauna",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "बकरी का बच्चा"
 },
 {
 "id": "realia:Ephah",
@@ -266,20 +280,6 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "बांज वृक्ष"
-},
-{
-"id": "fauna:Kid",
-"type": "fauna",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "बकरी का बच्चा"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "झुंड"
 }
 ]
 }

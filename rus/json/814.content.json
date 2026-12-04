@@ -136,18 +136,18 @@
 "preferred_label": "Лопатка"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3947,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
 "id": "person:Aaron",
 "type": "person",
 "confidence": 0.3947,
 "match_method": "canonical",
 "preferred_label": "Аарон"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3947,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
 },
 {
 "id": "realia:Fork",
@@ -157,11 +157,11 @@
 "preferred_label": "вилка"
 },
 {
-"id": "realia:CookingPot",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.2611,
 "match_method": "canonical",
-"preferred_label": "Котел"
+"preferred_label": "Жертвенник скинии"
 },
 {
 "id": "realia:TempleAltar",
@@ -169,6 +169,13 @@
 "confidence": 0.2611,
 "match_method": "canonical",
 "preferred_label": "Жертвенник"
+},
+{
+"id": "realia:CookingPot",
+"type": "realia",
+"confidence": 0.2611,
+"match_method": "canonical",
+"preferred_label": "Котел"
 },
 {
 "id": "realia:Altar",
@@ -185,18 +192,11 @@
 "preferred_label": "Каменный жертвенник"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.2611,
-"match_method": "canonical",
-"preferred_label": "Жертвенник скинии"
-},
-{
-"id": "person:Moses",
-"type": "person",
+"id": "keyterm:Pure",
+"type": "keyterm",
 "confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "Моисей"
+"preferred_label": "чистый"
 },
 {
 "id": "place:MostHolyPlace",
@@ -206,18 +206,11 @@
 "preferred_label": "Святое Святых"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
+"id": "person:Moses",
+"type": "person",
 "confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "чистый"
-},
-{
-"id": "realia:WickTrimmer",
-"type": "realia",
-"confidence": 0.2084,
-"match_method": "canonical",
-"preferred_label": "Щипцы для фитилей"
+"preferred_label": "Моисей"
 },
 {
 "id": "realia:Bowl",
@@ -227,11 +220,18 @@
 "preferred_label": "чаша"
 },
 {
-"id": "realia:Money",
+"id": "realia:WickTrimmer",
+"type": "realia",
+"confidence": 0.2084,
+"match_method": "canonical",
+"preferred_label": "Щипцы для фитилей"
+},
+{
+"id": "realia:Lampstand.2",
 "type": "realia",
 "confidence": 0.1874,
 "match_method": "canonical",
-"preferred_label": "Деньги"
+"preferred_label": "Подставка для светильника"
 },
 {
 "id": "realia:Rod",
@@ -255,18 +255,18 @@
 "preferred_label": "Лампада"
 },
 {
-"id": "realia:Lampstand.2",
-"type": "realia",
-"confidence": 0.1874,
-"match_method": "canonical",
-"preferred_label": "Подставка для светильника"
-},
-{
 "id": "realia:TentOfMeeting",
 "type": "realia",
 "confidence": 0.1874,
 "match_method": "canonical",
 "preferred_label": "Скиния собрания"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.1874,
+"match_method": "canonical",
+"preferred_label": "Деньги"
 },
 {
 "id": "person:Abihu",
@@ -283,18 +283,18 @@
 "preferred_label": "Надав"
 },
 {
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Левий"
+},
+{
 "id": "group:Levi",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Колено Левия"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Израиль"
 },
 {
 "id": "person:Korah.3",
@@ -311,11 +311,11 @@
 "preferred_label": "Свидетельство"
 },
 {
-"id": "person:Levi.3",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Левий"
+"preferred_label": "Израиль"
 },
 {
 "id": "realia:PurpleCloth",
@@ -332,18 +332,18 @@
 "preferred_label": "Дюгонь"
 },
 {
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "Елей помазания"
+},
+{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "Кожа"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1137,
-"match_method": "canonical",
-"preferred_label": "Завеса"
 },
 {
 "id": "realia:OliveOil",
@@ -353,11 +353,11 @@
 "preferred_label": "Оливковое масло"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.1137,
 "match_method": "canonical",
-"preferred_label": "Елей помазания"
+"preferred_label": "Завеса"
 }
 ]
 }

@@ -100,13 +100,6 @@
 "preferred_label": "eira"
 },
 {
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.2938,
-"match_method": "canonical",
-"preferred_label": "cereal"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.2938,
@@ -114,11 +107,11 @@
 "preferred_label": "trigo"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.2692,
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.2938,
 "match_method": "canonical",
-"preferred_label": "SENHOR"
+"preferred_label": "cereal"
 },
 {
 "id": "keyterm:CleanOut",
@@ -126,6 +119,13 @@
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "limpar completamente"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.2692,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "realia:Sieve",
@@ -149,25 +149,18 @@
 "preferred_label": "celeiro"
 },
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Pedro"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Israel"
-},
-{
-"id": "deity:Satan",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Satanás"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Um Anjo"
 },
 {
 "id": "keyterm:Mighty.2",
@@ -177,11 +170,11 @@
 "preferred_label": "poderoso"
 },
 {
-"id": "person:Peter",
-"type": "person",
+"id": "deity:Satan",
+"type": "deity",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Pedro"
+"preferred_label": "Satanás"
 },
 {
 "id": "keyterm:Decree",
@@ -189,6 +182,13 @@
 "confidence": 0.1846,
 "match_method": "canonical",
 "preferred_label": "Decreto"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Um Anjo"
 },
 {
 "id": "realia:BitAndBridle",

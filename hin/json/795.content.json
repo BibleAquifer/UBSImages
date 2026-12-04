@@ -147,32 +147,11 @@
 "preferred_label": "दागोन"
 },
 {
-"id": "realia:Window",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "खिड़की"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "सरकण्डा"
-},
-{
-"id": "realia:Reed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "मापने का बाँस"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "नापने का सरकंडा"
 },
 {
 "id": "realia:Doorpost",
@@ -182,25 +161,32 @@
 "preferred_label": "चौखट की बाजू"
 },
 {
+"id": "realia:Window",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "खिड़की"
+},
+{
+"id": "realia:MeasuringReed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "नापने का सरकंडा"
+},
+{
+"id": "realia:Reed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "मापने का बाँस"
+},
+{
 "id": "place:Tirzah",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "तिर्सा"
-},
-{
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "नियुक्त करना"
-},
-{
-"id": "place:Ashdod",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "अश्दोद"
 },
 {
 "id": "keyterm:Deceit",
@@ -210,32 +196,18 @@
 "preferred_label": "छल"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "भेंट"
-},
-{
-"id": "person:Jeroboam",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "यारोबाम"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "वाचा का सन्दूक"
+},
+{
+"id": "place:Ashdod",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "अश्दोद"
 },
 {
 "id": "keyterm:Defilement",
@@ -245,6 +217,34 @@
 "preferred_label": "अशुद्ध करना"
 },
 {
+"id": "person:Jeroboam",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "यारोबाम"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "भेंट"
+},
+{
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "नियुक्त करना"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
 "id": "fauna:Owl.3",
 "type": "fauna",
 "confidence": 0.1333,
@@ -252,60 +252,11 @@
 "preferred_label": "उल्लू"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "वाचा का संदूक"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "बकरी"
-},
-{
-"id": "realia:Capital",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "कंगूरा"
-},
-{
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "हाथ"
-},
-{
-"id": "realia:WritingCase",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "दवात की पेटी"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "मन्दिर की वेदी"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "वेदी"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "पत्थर की वेदी"
+"preferred_label": "झुंड"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -315,11 +266,25 @@
 "preferred_label": "निवास की वेदी"
 },
 {
-"id": "realia:Linen",
+"id": "realia:Capital",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "सनी का कपड़ा"
+"preferred_label": "कंगूरा"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "मन्दिर की वेदी"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "बकरी"
 },
 {
 "id": "fauna:Jackdaw",
@@ -329,6 +294,13 @@
 "preferred_label": "धनेश"
 },
 {
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "हाथ"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.12,
@@ -336,11 +308,39 @@
 "preferred_label": "कौआ"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Altar",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "झुंड"
+"preferred_label": "वेदी"
+},
+{
+"id": "realia:Linen",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "सनी का कपड़ा"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "पत्थर की वेदी"
+},
+{
+"id": "realia:WritingCase",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "दवात की पेटी"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "वाचा का संदूक"
 }
 ]
 }

@@ -75,6 +75,13 @@
 "resource": [],
 "acai": [
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.65,
+"match_method": "canonical",
+"preferred_label": "مذبح خيمة الاجتماع"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.65,
@@ -94,13 +101,6 @@
 "confidence": 0.65,
 "match_method": "canonical",
 "preferred_label": "مذبح حجر"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.65,
-"match_method": "canonical",
-"preferred_label": "مذبح خيمة الاجتماع"
 },
 {
 "id": "deity:Asherah",
@@ -131,6 +131,13 @@
 "preferred_label": "صورة"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "يهوذا"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.29,
@@ -145,11 +152,11 @@
 "preferred_label": "الرب"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "deity:Baal",
+"type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
-"preferred_label": "يهوذا"
+"preferred_label": "بعل"
 },
 {
 "id": "person:Israel",
@@ -157,13 +164,6 @@
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "إسرائيل"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "بعل"
 },
 {
 "id": "realia:HighPlace",
@@ -187,18 +187,11 @@
 "preferred_label": "تمثال منحوت"
 },
 {
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "قدرون"
-},
-{
-"id": "keyterm:Instruction",
+"id": "keyterm:Destroy",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "تعليم"
+"preferred_label": "يدمّر"
 },
 {
 "id": "keyterm:Forgive",
@@ -208,18 +201,25 @@
 "preferred_label": "غفر"
 },
 {
-"id": "keyterm:Destroy",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "يدمّر"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "غيرة"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "تعليم"
+},
+{
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "قدرون"
 },
 {
 "id": "keyterm:Sin",

@@ -295,13 +295,6 @@
 "preferred_label": "خبز الوجوه"
 },
 {
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.2914,
-"match_method": "canonical",
-"preferred_label": "ذراع"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.2914,
@@ -316,11 +309,11 @@
 "preferred_label": "سنط"
 },
 {
-"id": "keyterm:Stain",
-"type": "keyterm",
-"confidence": 0.2257,
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.2914,
 "match_method": "canonical",
-"preferred_label": "ينجس"
+"preferred_label": "ذراع"
 },
 {
 "id": "person:Solomon",
@@ -330,25 +323,18 @@
 "preferred_label": "سليمان"
 },
 {
+"id": "keyterm:Stain",
+"type": "keyterm",
+"confidence": 0.2257,
+"match_method": "canonical",
+"preferred_label": "ينجس"
+},
+{
 "id": "realia:Dish",
 "type": "realia",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "صحن"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1657,
-"match_method": "canonical",
-"preferred_label": "تابوت العهد"
-},
-{
-"id": "realia:Jug",
-"type": "realia",
-"confidence": 0.1657,
-"match_method": "canonical",
-"preferred_label": "جك"
 },
 {
 "id": "realia:Lamp",
@@ -358,11 +344,11 @@
 "preferred_label": "سراج"
 },
 {
-"id": "realia:Curtain",
+"id": "realia:Jug",
 "type": "realia",
 "confidence": 0.1657,
 "match_method": "canonical",
-"preferred_label": "ستار"
+"preferred_label": "جك"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -370,6 +356,41 @@
 "confidence": 0.1657,
 "match_method": "canonical",
 "preferred_label": "خيمة الاجتماع"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1657,
+"match_method": "canonical",
+"preferred_label": "تابوت العهد"
+},
+{
+"id": "realia:Curtain",
+"type": "realia",
+"confidence": 0.1657,
+"match_method": "canonical",
+"preferred_label": "ستار"
+},
+{
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "دبح"
+},
+{
+"id": "keyterm:Dishonor",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "يهين"
+},
+{
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1629,
+"match_method": "canonical",
+"preferred_label": "تابوت العهد"
 },
 {
 "id": "keyterm:Holy",
@@ -386,39 +407,11 @@
 "preferred_label": "حزقيا"
 },
 {
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "دبح"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "تابوت العهد"
-},
-{
-"id": "keyterm:Dishonor",
-"type": "keyterm",
-"confidence": 0.1629,
-"match_method": "canonical",
-"preferred_label": "يهين"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1629,
 "match_method": "canonical",
 "preferred_label": "يغلط"
-},
-{
-"id": "realia:Screen",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "ستارة"
 },
 {
 "id": "realia:Bed",
@@ -428,11 +421,25 @@
 "preferred_label": "سرير"
 },
 {
-"id": "realia:Money",
+"id": "realia:PurpleCloth",
 "type": "realia",
 "confidence": 0.1029,
 "match_method": "canonical",
-"preferred_label": "قروش"
+"preferred_label": "قماش أرجواني"
+},
+{
+"id": "realia:Screen",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "ستارة"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "زيت المسحة"
 },
 {
 "id": "realia:Handbreadth",
@@ -440,6 +447,13 @@
 "confidence": 0.1029,
 "match_method": "canonical",
 "preferred_label": "فتر"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1029,
+"match_method": "canonical",
+"preferred_label": "خمرة"
 },
 {
 "id": "realia:OliveOil",
@@ -456,25 +470,11 @@
 "preferred_label": "حجر منحوت"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1029,
 "match_method": "canonical",
-"preferred_label": "زيت المسحة"
-},
-{
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "قماش أرجواني"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1029,
-"match_method": "canonical",
-"preferred_label": "خمرة"
+"preferred_label": "قروش"
 }
 ]
 }

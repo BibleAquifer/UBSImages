@@ -119,13 +119,6 @@
 "preferred_label": "Олень"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "чистый"
-},
-{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.34,
@@ -133,25 +126,11 @@
 "preferred_label": "Осквернение"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:Pure",
 "type": "keyterm",
-"confidence": 0.26,
+"confidence": 0.34,
 "match_method": "canonical",
-"preferred_label": "Клясться"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
+"preferred_label": "чистый"
 },
 {
 "id": "keyterm:Love",
@@ -161,18 +140,32 @@
 "preferred_label": "Любовь"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Иерусалим"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Клясться"
+},
+{
 "id": "place:BetherMountain",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "Бетер"
-},
-{
-"id": "person:Asahel",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Асаил"
 },
 {
 "id": "person:Abishai",
@@ -182,18 +175,25 @@
 "preferred_label": "Авесса"
 },
 {
-"id": "person:Zeruiah",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Саруия"
-},
-{
 "id": "place:Bath-rabbim",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "Бат-Раббим"
+},
+{
+"id": "person:Asahel",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Асаил"
+},
+{
+"id": "person:Zeruiah",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Саруия"
 },
 {
 "id": "place:Heshbon",
@@ -203,20 +203,6 @@
 "preferred_label": "Есевон"
 },
 {
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Дамаск"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Давид"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.18,
@@ -224,11 +210,11 @@
 "preferred_label": "Благословлять"
 },
 {
-"id": "person:Joab",
-"type": "person",
+"id": "place:Damascus",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Иоав"
+"preferred_label": "Дамаск"
 },
 {
 "id": "place:Lebanon",
@@ -238,25 +224,25 @@
 "preferred_label": "Ливан"
 },
 {
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Иоав"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Давид"
+},
+{
 "id": "fauna:Ibex",
 "type": "fauna",
 "confidence": 0.1333,
 "match_method": "canonical",
 "preferred_label": "Горный козел"
-},
-{
-"id": "fauna:Oryx",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "Орикс"
-},
-{
-"id": "fauna:BubalHartebeest",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "Бубал"
 },
 {
 "id": "fauna:Hartebeest",
@@ -266,6 +252,20 @@
 "preferred_label": "Бубал"
 },
 {
+"id": "fauna:BubalHartebeest",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "Бубал"
+},
+{
+"id": "fauna:Oryx",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "Орикс"
+},
+{
 "id": "fauna:Addax",
 "type": "fauna",
 "confidence": 0.1333,
@@ -273,11 +273,11 @@
 "preferred_label": "Антилопа аддакс"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
+"id": "realia:Tower",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Коза"
+"preferred_label": "Башня"
 },
 {
 "id": "realia:Trap",
@@ -287,11 +287,11 @@
 "preferred_label": "Западня"
 },
 {
-"id": "flora:BalsamTree",
-"type": "flora",
+"id": "fauna:Flock",
+"type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Бальзамное дерево"
+"preferred_label": "Стадо"
 },
 {
 "id": "realia:Window",
@@ -299,6 +299,13 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "Окно"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Коза"
 },
 {
 "id": "fauna:Bird",
@@ -322,18 +329,11 @@
 "preferred_label": "Лилия"
 },
 {
-"id": "realia:Tower",
-"type": "realia",
+"id": "flora:BalsamTree",
+"type": "flora",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Башня"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Стадо"
+"preferred_label": "Бальзамное дерево"
 }
 ]
 }

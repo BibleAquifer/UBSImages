@@ -341,6 +341,13 @@
 "preferred_label": "Bết-lê-hem"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "Bầy"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.34,
@@ -353,13 +360,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "Bắt phục dịch"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "Bầy"
 },
 {
 "id": "person:Benjamin",
@@ -404,6 +404,13 @@
 "preferred_label": "Ra-ma"
 },
 {
+"id": "realia:HouseholdIdols",
+"type": "realia",
+"confidence": 0.1644,
+"match_method": "canonical",
+"preferred_label": "tượng thần gia đình"
+},
+{
 "id": "place:Zelzah",
 "type": "place",
 "confidence": 0.1644,
@@ -418,109 +425,11 @@
 "preferred_label": "Cây mandrake"
 },
 {
-"id": "realia:HouseholdIdols",
-"type": "realia",
-"confidence": 0.1644,
-"match_method": "canonical",
-"preferred_label": "tượng thần gia đình"
-},
-{
 "id": "place:Paddan-aram",
 "type": "place",
 "confidence": 0.1644,
 "match_method": "canonical",
 "preferred_label": "Pha-đan A-ram"
-},
-{
-"id": "keyterm:Encourage",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Khích lệ"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "sự bình an"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ban cho làm sản nghiệp"
-},
-{
-"id": "keyterm:Deceit",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Lừa dối"
-},
-{
-"id": "person:Esau",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ê-sau"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Bê-tên"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Khẩn xin"
-},
-{
-"id": "person:Rebekah",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Rê-bê-ca"
-},
-{
-"id": "group:GenericElders",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Các trưởng lão"
-},
-{
-"id": "keyterm:Zealous",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "ghen tuông"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ca-na-an"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Chi tộc Bên-gia-min"
-},
-{
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Ru-bên"
 },
 {
 "id": "realia:Tent",
@@ -530,11 +439,95 @@
 "preferred_label": "Lều"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1,
+"id": "person:Esau",
+"type": "person",
+"confidence": 0.16,
 "match_method": "canonical",
-"preferred_label": "Lạc đà"
+"preferred_label": "Ê-sau"
+},
+{
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ru-bên"
+},
+{
+"id": "keyterm:Deceit",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Lừa dối"
+},
+{
+"id": "group:GenericElders",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Các trưởng lão"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Khẩn xin"
+},
+{
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ca-na-an"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Ban cho làm sản nghiệp"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "sự bình an"
+},
+{
+"id": "person:Rebekah",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Rê-bê-ca"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Bê-tên"
+},
+{
+"id": "keyterm:Zealous",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "ghen tuông"
+},
+{
+"id": "keyterm:Encourage",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Khích lệ"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Chi tộc Bên-gia-min"
 },
 {
 "id": "flora:Wheat",
@@ -544,11 +537,18 @@
 "preferred_label": "Lúa mì"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Camel",
 "type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "chiên con"
+"preferred_label": "Lạc đà"
+},
+{
+"id": "realia:ToSaddle",
+"type": "realia",
+"confidence": 0.1,
+"match_method": "canonical",
+"preferred_label": "Đóng yên"
 },
 {
 "id": "fauna:Donkey",
@@ -558,11 +558,11 @@
 "preferred_label": "Lừa"
 },
 {
-"id": "realia:ToSaddle",
-"type": "realia",
+"id": "fauna:Lamb",
+"type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "Đóng yên"
+"preferred_label": "chiên con"
 }
 ]
 }

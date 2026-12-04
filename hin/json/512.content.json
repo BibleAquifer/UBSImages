@@ -595,13 +595,6 @@
 "preferred_label": "सेवा करवाना"
 },
 {
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.3745,
-"match_method": "canonical",
-"preferred_label": "बाल"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.3745,
@@ -609,11 +602,11 @@
 "preferred_label": "इस्राएल"
 },
 {
-"id": "deity:Asherah",
+"id": "deity:Baal",
 "type": "deity",
-"confidence": 0.3196,
+"confidence": 0.3745,
 "match_method": "canonical",
-"preferred_label": "अशेरा"
+"preferred_label": "बाल"
 },
 {
 "id": "keyterm:Church",
@@ -623,11 +616,11 @@
 "preferred_label": "कलीसिया"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2647,
+"id": "deity:Asherah",
+"type": "deity",
+"confidence": 0.3196,
 "match_method": "canonical",
-"preferred_label": "यरूशलेम"
+"preferred_label": "अशेरा"
 },
 {
 "id": "person:David",
@@ -637,11 +630,11 @@
 "preferred_label": "दाऊद"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.2596,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2647,
 "match_method": "canonical",
-"preferred_label": "मन्दिर की वेदी"
+"preferred_label": "यरूशलेम"
 },
 {
 "id": "realia:Altar",
@@ -658,6 +651,13 @@
 "preferred_label": "निवास की वेदी"
 },
 {
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.2596,
+"match_method": "canonical",
+"preferred_label": "मन्दिर की वेदी"
+},
+{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.2596,
@@ -672,74 +672,11 @@
 "preferred_label": "आशीष देना"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
-"id": "deity:Molech",
-"type": "deity",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "मोलेक"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "तेज"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "बलवा करना"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "यहूदा"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "सम्मति"
-},
-{
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "शपथ खाना"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "बेदखल करना"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
+"preferred_label": "दण्डवत करना"
 },
 {
 "id": "keyterm:Example",
@@ -749,11 +686,60 @@
 "preferred_label": "प्रतीक"
 },
 {
-"id": "person:Hezekiah",
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "तेज"
+},
+{
+"id": "deity:Molech",
+"type": "deity",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "मोलेक"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "बेदखल करना"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "बलवा करना"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "नाम"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "हिजकिय्याह"
+"preferred_label": "यहूदा"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "सम्मति"
 },
 {
 "id": "keyterm:Offering",
@@ -763,18 +749,32 @@
 "preferred_label": "भेंट"
 },
 {
-"id": "keyterm:BowDown",
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "हिजकिय्याह"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "दण्डवत करना"
+"preferred_label": "योग्यता"
 },
 {
-"id": "realia:SacredPole",
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "शपथ खाना"
+},
+{
+"id": "realia:HighPlace",
 "type": "realia",
 "confidence": 0.2047,
 "match_method": "canonical",
-"preferred_label": "अशेरा का खंभा"
+"preferred_label": "ऊँचा स्थान"
 }
 ]
 }

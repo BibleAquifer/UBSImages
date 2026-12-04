@@ -136,18 +136,18 @@
 "preferred_label": "كوريك"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3947,
-"match_method": "canonical",
-"preferred_label": "الرب"
-},
-{
 "id": "person:Aaron",
 "type": "person",
 "confidence": 0.3947,
 "match_method": "canonical",
 "preferred_label": "هارون"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3947,
+"match_method": "canonical",
+"preferred_label": "الرب"
 },
 {
 "id": "realia:Fork",
@@ -157,11 +157,11 @@
 "preferred_label": "شوكة لحم"
 },
 {
-"id": "realia:CookingPot",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.2611,
 "match_method": "canonical",
-"preferred_label": "حلة طبخ"
+"preferred_label": "مذبح خيمة الاجتماع"
 },
 {
 "id": "realia:TempleAltar",
@@ -169,6 +169,13 @@
 "confidence": 0.2611,
 "match_method": "canonical",
 "preferred_label": "مذبح الهيكل"
+},
+{
+"id": "realia:CookingPot",
+"type": "realia",
+"confidence": 0.2611,
+"match_method": "canonical",
+"preferred_label": "حلة طبخ"
 },
 {
 "id": "realia:Altar",
@@ -185,18 +192,11 @@
 "preferred_label": "مذبح حجر"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.2611,
-"match_method": "canonical",
-"preferred_label": "مذبح خيمة الاجتماع"
-},
-{
-"id": "person:Moses",
-"type": "person",
+"id": "keyterm:Pure",
+"type": "keyterm",
 "confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "موسى"
+"preferred_label": "طاهر"
 },
 {
 "id": "place:MostHolyPlace",
@@ -206,18 +206,11 @@
 "preferred_label": "قدس الأقداس"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
+"id": "person:Moses",
+"type": "person",
 "confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "طاهر"
-},
-{
-"id": "realia:WickTrimmer",
-"type": "realia",
-"confidence": 0.2084,
-"match_method": "canonical",
-"preferred_label": "مقراض فتايل"
+"preferred_label": "موسى"
 },
 {
 "id": "realia:Bowl",
@@ -227,11 +220,18 @@
 "preferred_label": "طشت"
 },
 {
-"id": "realia:Money",
+"id": "realia:WickTrimmer",
+"type": "realia",
+"confidence": 0.2084,
+"match_method": "canonical",
+"preferred_label": "مقراض فتايل"
+},
+{
+"id": "realia:Lampstand.2",
 "type": "realia",
 "confidence": 0.1874,
 "match_method": "canonical",
-"preferred_label": "قروش"
+"preferred_label": "منارة"
 },
 {
 "id": "realia:Rod",
@@ -255,18 +255,18 @@
 "preferred_label": "سراج"
 },
 {
-"id": "realia:Lampstand.2",
-"type": "realia",
-"confidence": 0.1874,
-"match_method": "canonical",
-"preferred_label": "منارة"
-},
-{
 "id": "realia:TentOfMeeting",
 "type": "realia",
 "confidence": 0.1874,
 "match_method": "canonical",
 "preferred_label": "خيمة الاجتماع"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.1874,
+"match_method": "canonical",
+"preferred_label": "قروش"
 },
 {
 "id": "person:Abihu",
@@ -283,18 +283,18 @@
 "preferred_label": "ناداب"
 },
 {
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "لاوي"
+},
+{
 "id": "group:Levi",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "سبط لاوي"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "إسرائيل"
 },
 {
 "id": "person:Korah.3",
@@ -311,11 +311,11 @@
 "preferred_label": "شهادة"
 },
 {
-"id": "person:Levi.3",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "لاوي"
+"preferred_label": "إسرائيل"
 },
 {
 "id": "realia:PurpleCloth",
@@ -332,18 +332,18 @@
 "preferred_label": "أطوم"
 },
 {
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "زيت المسحة"
+},
+{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "جلد"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1137,
-"match_method": "canonical",
-"preferred_label": "ستار"
 },
 {
 "id": "realia:OliveOil",
@@ -353,11 +353,11 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.1137,
 "match_method": "canonical",
-"preferred_label": "زيت المسحة"
+"preferred_label": "ستار"
 }
 ]
 }

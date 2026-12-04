@@ -197,18 +197,18 @@
 "preferred_label": "مُرّ"
 },
 {
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.3775,
-"match_method": "canonical",
-"preferred_label": "شجر البلسان"
-},
-{
 "id": "flora:Frankincense",
 "type": "flora",
 "confidence": 0.3775,
 "match_method": "canonical",
 "preferred_label": "لُبَان"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.3775,
+"match_method": "canonical",
+"preferred_label": "شجر البلسان"
 },
 {
 "id": "keyterm:Anointed",
@@ -281,6 +281,20 @@
 "preferred_label": "يَسوع"
 },
 {
+"id": "realia:Aloes",
+"type": "realia",
+"confidence": 0.1864,
+"match_method": "canonical",
+"preferred_label": "عُود"
+},
+{
+"id": "realia:Pound",
+"type": "realia",
+"confidence": 0.1864,
+"match_method": "canonical",
+"preferred_label": "مَنّ"
+},
+{
 "id": "realia:OilOfNard",
 "type": "realia",
 "confidence": 0.1864,
@@ -295,27 +309,6 @@
 "preferred_label": "عود"
 },
 {
-"id": "realia:Pound",
-"type": "realia",
-"confidence": 0.1864,
-"match_method": "canonical",
-"preferred_label": "مَنّ"
-},
-{
-"id": "realia:Aloes",
-"type": "realia",
-"confidence": 0.1864,
-"match_method": "canonical",
-"preferred_label": "عُود"
-},
-{
-"id": "flora:Calamus",
-"type": "flora",
-"confidence": 0.1793,
-"match_method": "canonical",
-"preferred_label": "قَصَب الذَّرِيرَة"
-},
-{
 "id": "flora:Agarwood",
 "type": "flora",
 "confidence": 0.1793,
@@ -323,18 +316,11 @@
 "preferred_label": "شجر العود"
 },
 {
-"id": "person:Nicodemus",
-"type": "person",
-"confidence": 0.1732,
+"id": "flora:Calamus",
+"type": "flora",
+"confidence": 0.1793,
 "match_method": "canonical",
-"preferred_label": "نِيقودِيموس"
-},
-{
-"id": "person:Simon.4",
-"type": "person",
-"confidence": 0.1732,
-"match_method": "canonical",
-"preferred_label": "سِمْعان"
+"preferred_label": "قَصَب الذَّرِيرَة"
 },
 {
 "id": "keyterm:BowDown",
@@ -351,11 +337,18 @@
 "preferred_label": "بَيْت عَنْيَا"
 },
 {
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1721,
+"id": "person:Simon.4",
+"type": "person",
+"confidence": 0.1732,
 "match_method": "canonical",
-"preferred_label": "دينار"
+"preferred_label": "سِمْعان"
+},
+{
+"id": "person:Nicodemus",
+"type": "person",
+"confidence": 0.1732,
+"match_method": "canonical",
+"preferred_label": "نِيقودِيموس"
 },
 {
 "id": "realia:Incense",
@@ -372,39 +365,18 @@
 "preferred_label": "خَمْر"
 },
 {
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1721,
+"match_method": "canonical",
+"preferred_label": "دينار"
+},
+{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "ٱلسَّبْت"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "الفريسيون"
-},
-{
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "مجموعة تلاميذ"
-},
-{
-"id": "place:Ophir",
-"type": "place",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "أُوفِير"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "تَقْدِمَة"
 },
 {
 "id": "keyterm:Commandment",
@@ -414,11 +386,11 @@
 "preferred_label": "وَصِيَّة"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
+"id": "place:Ophir",
+"type": "place",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "أَحَشْوِيرُوش"
+"preferred_label": "أُوفِير"
 },
 {
 "id": "person:Lazarus.2",
@@ -435,18 +407,32 @@
 "preferred_label": "مَرْيَم"
 },
 {
-"id": "realia:MyrrhedWine",
-"type": "realia",
-"confidence": 0.1132,
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "خمر ممزوجة بمرّ"
+"preferred_label": "تَقْدِمَة"
 },
 {
-"id": "realia:MoneyBox",
-"type": "realia",
-"confidence": 0.1132,
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "صندوق المال"
+"preferred_label": "مجموعة تلاميذ"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "الفريسيون"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "أَحَشْوِيرُوش"
 },
 {
 "id": "flora:SaffronPlant",
@@ -456,6 +442,27 @@
 "preferred_label": "نبات الزعفران"
 },
 {
+"id": "realia:MoneyBox",
+"type": "realia",
+"confidence": 0.1132,
+"match_method": "canonical",
+"preferred_label": "صندوق المال"
+},
+{
+"id": "realia:MyrrhedWine",
+"type": "realia",
+"confidence": 0.1132,
+"match_method": "canonical",
+"preferred_label": "خمر ممزوجة بمرّ"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "حِصان"
+},
+{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.1061,
@@ -463,11 +470,11 @@
 "preferred_label": "سَرِير"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
+"id": "realia:Wagon",
+"type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "حَمَل"
+"preferred_label": "عَجَلَة"
 },
 {
 "id": "flora:Wheat",
@@ -475,20 +482,6 @@
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "قَمْح"
-},
-{
-"id": "flora:Lily",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "سَوْسَن"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "كِيس"
 },
 {
 "id": "flora:Vine",
@@ -505,18 +498,25 @@
 "preferred_label": "دُهْنُ المَسْحَة"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "حِصان"
-},
-{
-"id": "realia:Wagon",
+"id": "realia:Bag",
 "type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "عَجَلَة"
+"preferred_label": "كِيس"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "حَمَل"
+},
+{
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "سَوْسَن"
 }
 ]
 }

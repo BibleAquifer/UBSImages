@@ -871,13 +871,6 @@
 "preferred_label": "Cây sậy đo"
 },
 {
-"id": "realia:Entrance",
-"type": "realia",
-"confidence": 0.3226,
-"match_method": "canonical",
-"preferred_label": "lối vào"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.3226,
@@ -885,11 +878,11 @@
 "preferred_label": "cây sậy"
 },
 {
-"id": "realia:TempleAltar",
+"id": "realia:Entrance",
 "type": "realia",
-"confidence": 0.319,
+"confidence": 0.3226,
 "match_method": "canonical",
-"preferred_label": "Bàn thờ đền thờ"
+"preferred_label": "lối vào"
 },
 {
 "id": "realia:PerimiterCurtain",
@@ -897,6 +890,13 @@
 "confidence": 0.319,
 "match_method": "canonical",
 "preferred_label": "Màn bao quanh"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.319,
+"match_method": "canonical",
+"preferred_label": "Bàn thờ đền thờ"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -969,6 +969,13 @@
 "preferred_label": "Nơi Chí Thánh"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2598,
+"match_method": "canonical",
+"preferred_label": "Y-sơ-ra-ên"
+},
+{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.2598,
@@ -990,25 +997,11 @@
 "preferred_label": "Thanh sạch"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2598,
-"match_method": "canonical",
-"preferred_label": "Y-sơ-ra-ên"
-},
-{
 "id": "realia:Room",
 "type": "realia",
 "confidence": 0.2545,
 "match_method": "canonical",
 "preferred_label": "Phòng"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.253,
-"match_method": "canonical",
-"preferred_label": "Cây bá hương"
 },
 {
 "id": "realia:Spindle",
@@ -1018,18 +1011,18 @@
 "preferred_label": "Con thoi se sợi"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.253,
+"match_method": "canonical",
+"preferred_label": "Cây bá hương"
+},
+{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.253,
 "match_method": "canonical",
 "preferred_label": "Cửa sổ"
-},
-{
-"id": "place:EphraimGate",
-"type": "place",
-"confidence": 0.2094,
-"match_method": "canonical",
-"preferred_label": "Cổng Ép-ra-im"
 },
 {
 "id": "place:CornerGate",
@@ -1039,18 +1032,25 @@
 "preferred_label": "Cổng Góc"
 },
 {
+"id": "place:EphraimGate",
+"type": "place",
+"confidence": 0.2094,
+"match_method": "canonical",
+"preferred_label": "Cổng Ép-ra-im"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.208,
+"match_method": "canonical",
+"preferred_label": "Giô-ách"
+},
+{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.208,
 "match_method": "canonical",
 "preferred_label": "Hòm Giao Ước"
-},
-{
-"id": "person:Joash.3",
-"type": "person",
-"confidence": 0.208,
-"match_method": "canonical",
-"preferred_label": "Giô-ách"
 }
 ]
 }

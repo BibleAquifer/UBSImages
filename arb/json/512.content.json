@@ -595,13 +595,6 @@
 "preferred_label": "إغواء للخدمة"
 },
 {
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.3745,
-"match_method": "canonical",
-"preferred_label": "بَعْل"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.3745,
@@ -609,11 +602,11 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "deity:Asherah",
+"id": "deity:Baal",
 "type": "deity",
-"confidence": 0.3196,
+"confidence": 0.3745,
 "match_method": "canonical",
-"preferred_label": "عَشِيرَة"
+"preferred_label": "بَعْل"
 },
 {
 "id": "keyterm:Church",
@@ -623,11 +616,11 @@
 "preferred_label": "كنيسة"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2647,
+"id": "deity:Asherah",
+"type": "deity",
+"confidence": 0.3196,
 "match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
+"preferred_label": "عَشِيرَة"
 },
 {
 "id": "person:David",
@@ -637,11 +630,11 @@
 "preferred_label": "داود"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.2596,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2647,
 "match_method": "canonical",
-"preferred_label": "مذبح الهيكل"
+"preferred_label": "أُورُشَلِيم"
 },
 {
 "id": "realia:Altar",
@@ -658,6 +651,13 @@
 "preferred_label": "مذبح المسكن"
 },
 {
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.2596,
+"match_method": "canonical",
+"preferred_label": "مذبح الهيكل"
+},
+{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.2596,
@@ -672,74 +672,11 @@
 "preferred_label": "يبارك"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "اسم"
-},
-{
-"id": "deity:Molech",
-"type": "deity",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "مُولَك"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "تَمَرَّدَ"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "مشورة"
-},
-{
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "حلف"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "سِبْطُ يَهوذَا"
+"preferred_label": "سَجَدَ"
 },
 {
 "id": "keyterm:Example",
@@ -749,11 +686,60 @@
 "preferred_label": "رمز"
 },
 {
-"id": "person:Hezekiah",
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
+"id": "deity:Molech",
+"type": "deity",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "مُولَك"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "تَمَرَّدَ"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "اسم"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "حَزَقِيَّا"
+"preferred_label": "يهوذا"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "سِبْطُ يَهوذَا"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "مشورة"
 },
 {
 "id": "keyterm:Offering",
@@ -763,18 +749,32 @@
 "preferred_label": "تَقْدِمَة"
 },
 {
-"id": "keyterm:BowDown",
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "حَزَقِيَّا"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "سَجَدَ"
+"preferred_label": "قُدْرَة"
 },
 {
-"id": "realia:SacredPole",
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "حلف"
+},
+{
+"id": "realia:HighPlace",
 "type": "realia",
 "confidence": 0.2047,
 "match_method": "canonical",
-"preferred_label": "سَارِيَة مُقَدَّسَة"
+"preferred_label": "مُرْتَفَعَة"
 }
 ]
 }

@@ -149,13 +149,6 @@
 "preferred_label": "保羅"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "猶大人"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.3175,
@@ -163,11 +156,11 @@
 "preferred_label": "耶路撒冷"
 },
 {
-"id": "keyterm:Lawful",
-"type": "keyterm",
-"confidence": 0.245,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.3175,
 "match_method": "canonical",
-"preferred_label": "可以的"
+"preferred_label": "猶大人"
 },
 {
 "id": "keyterm:Fear",
@@ -177,6 +170,13 @@
 "preferred_label": "懼怕"
 },
 {
+"id": "keyterm:Lawful",
+"type": "keyterm",
+"confidence": 0.245,
+"match_method": "canonical",
+"preferred_label": "可以的"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.245,
@@ -184,25 +184,11 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "group:Pontus",
-"type": "group",
+"id": "person:Claudius",
+"type": "person",
 "confidence": 0.1825,
 "match_method": "canonical",
-"preferred_label": "本都人"
-},
-{
-"id": "place:Phrygia",
-"type": "place",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "弗呂家"
-},
-{
-"id": "keyterm:CheerUp",
-"type": "keyterm",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "放心"
+"preferred_label": "克勞第"
 },
 {
 "id": "place:Pontus",
@@ -219,11 +205,11 @@
 "preferred_label": "亞居拉"
 },
 {
-"id": "person:Claudius",
-"type": "person",
+"id": "place:Cyrene",
+"type": "place",
 "confidence": 0.1825,
 "match_method": "canonical",
-"preferred_label": "克勞第"
+"preferred_label": "古利奈"
 },
 {
 "id": "keyterm:Beloved",
@@ -233,20 +219,6 @@
 "preferred_label": "所愛的"
 },
 {
-"id": "place:Achaia",
-"type": "place",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "亞該亞"
-},
-{
-"id": "place:Libya",
-"type": "place",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "利比亞"
-},
-{
 "id": "person:Priscilla",
 "type": "person",
 "confidence": 0.1825,
@@ -254,11 +226,25 @@
 "preferred_label": "百基拉"
 },
 {
-"id": "place:Cyrene",
+"id": "keyterm:CheerUp",
+"type": "keyterm",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "放心"
+},
+{
+"id": "group:Pontus",
+"type": "group",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "本都人"
+},
+{
+"id": "place:Achaia",
 "type": "place",
 "confidence": 0.1825,
 "match_method": "canonical",
-"preferred_label": "古利奈"
+"preferred_label": "亞該亞"
 },
 {
 "id": "place:Macedonia",
@@ -268,6 +254,34 @@
 "preferred_label": "馬其頓"
 },
 {
+"id": "place:Libya",
+"type": "place",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "利比亞"
+},
+{
+"id": "place:Phrygia",
+"type": "place",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "弗呂家"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "赦免"
+},
+{
+"id": "keyterm:Rescue",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "拯救"
+},
+{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.1725,
@@ -275,11 +289,53 @@
 "preferred_label": "恩寵（仁慈）"
 },
 {
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "求（懇求）"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "使人和睦"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "心靈"
+},
+{
+"id": "person:MilitaryMember",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "軍人"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "福音"
+},
+{
 "id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "話語"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "place:Italy",
@@ -296,60 +352,11 @@
 "preferred_label": "相信"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "place:Egypt",
+"type": "place",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "名"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "聖潔"
-},
-{
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "赦免"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "福音"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "作見證"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "心靈"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "求（懇求）"
+"preferred_label": "埃及"
 },
 {
 "id": "place:Pamphylia",
@@ -359,25 +366,25 @@
 "preferred_label": "旁非利亞"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "埃及"
-},
-{
-"id": "person:MilitaryMember",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "軍人"
-},
-{
-"id": "keyterm:Peace",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "使人和睦"
+"preferred_label": "聖潔"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "作見證"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "名"
 },
 {
 "id": "keyterm:Declare",
@@ -385,13 +392,6 @@
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "證明"
-},
-{
-"id": "keyterm:Rescue",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "拯救"
 },
 {
 "id": "realia:Prison",

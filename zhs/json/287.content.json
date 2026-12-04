@@ -138,13 +138,6 @@
 "preferred_label": "耶和华"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "生命"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.2529,
@@ -152,11 +145,11 @@
 "preferred_label": "血"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1929,
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "圣殿"
+"preferred_label": "生命"
 },
 {
 "id": "realia:Throne",
@@ -166,60 +159,18 @@
 "preferred_label": "宝座"
 },
 {
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "圣殿"
+},
+{
 "id": "place:Euphrates",
 "type": "place",
 "confidence": 0.1882,
 "match_method": "canonical",
 "preferred_label": "幼发拉底河"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "审判"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "圣洁"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "奉献"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "祷告"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "国度"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "永远"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "馨香之气"
 },
 {
 "id": "keyterm:BowDown",
@@ -229,11 +180,32 @@
 "preferred_label": "俯伏敬拜"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "永远"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "审判"
+},
+{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "纯全"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "无形之声"
 },
 {
 "id": "keyterm:Defilement",
@@ -243,11 +215,39 @@
 "preferred_label": "玷污（行为）"
 },
 {
-"id": "deity:Voice",
-"type": "deity",
+"id": "keyterm:Kingdom",
+"type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "无形之声"
+"preferred_label": "国度"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "奉献"
+},
+{
+"id": "keyterm:PleasingOdor",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "馨香之气"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "圣洁"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "祷告"
 },
 {
 "id": "keyterm:Disciple",
@@ -264,18 +264,18 @@
 "preferred_label": "鏊子"
 },
 {
-"id": "realia:Bowl",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "盆"
-},
-{
 "id": "realia:Towel",
 "type": "realia",
 "confidence": 0.1282,
 "match_method": "canonical",
 "preferred_label": "毛巾"
+},
+{
+"id": "realia:Bowl",
+"type": "realia",
+"confidence": 0.1282,
+"match_method": "canonical",
+"preferred_label": "盆"
 },
 {
 "id": "realia:Image",
@@ -285,11 +285,11 @@
 "preferred_label": "像"
 },
 {
-"id": "realia:Incense",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "香"
+"preferred_label": "膏油"
 },
 {
 "id": "realia:Lyre",
@@ -299,25 +299,25 @@
 "preferred_label": "瑟"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "橄榄油"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "膏油"
-},
-{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "书卷"
+},
+{
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "香"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "橄榄油"
 }
 ]
 }

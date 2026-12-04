@@ -144,6 +144,13 @@
 "preferred_label": "Ùbe"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.325,
+"match_method": "canonical",
+"preferred_label": "Juda"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.325,
@@ -151,11 +158,11 @@
 "preferred_label": "Ebo Juda"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Solomon",
 "type": "person",
-"confidence": 0.325,
+"confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Juda"
+"preferred_label": "Solomọn"
 },
 {
 "id": "person:Benjamin",
@@ -172,13 +179,6 @@
 "preferred_label": "Ebo Benjamin"
 },
 {
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Solomọn"
-},
-{
 "id": "realia:Arrow",
 "type": "realia",
 "confidence": 0.2011,
@@ -191,6 +191,13 @@
 "confidence": 0.1861,
 "match_method": "canonical",
 "preferred_label": "Eliab"
+},
+{
+"id": "person:Obadiah.6",
+"type": "person",
+"confidence": 0.1861,
+"match_method": "canonical",
+"preferred_label": "Ọbadaya"
 },
 {
 "id": "keyterm:SeekfindRefuge",
@@ -207,88 +214,11 @@
 "preferred_label": "Eza"
 },
 {
-"id": "person:Obadiah.6",
-"type": "person",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "Ọbadaya"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "ndị Filistia"
-},
-{
-"id": "place:Dan",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Dan"
-},
-{
-"id": "person:Amaziah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Amazaya"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Kwere"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "ONYENWE ANYỊ"
-},
-{
 "id": "group:Dan",
 "type": "group",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "ebo Dan"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Devid"
-},
-{
-"id": "keyterm:Arrow",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Àkụ"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Izrel"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Filistia"
-},
-{
-"id": "person:Simeon.5",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Simiọn"
 },
 {
 "id": "keyterm:Truth",
@@ -305,18 +235,81 @@
 "preferred_label": "ebo Simiọn"
 },
 {
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Filistia"
+},
+{
+"id": "place:Dan",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Dan"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "ONYENWE ANYỊ"
+},
+{
+"id": "person:Simeon.5",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Simiọn"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Kwere"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "ndị Filistia"
+},
+{
+"id": "person:Amaziah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Amazaya"
+},
+{
+"id": "keyterm:Arrow",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Àkụ"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Devid"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Izrel"
+},
+{
 "id": "realia:PointOfSpear",
 "type": "realia",
 "confidence": 0.1261,
 "match_method": "canonical",
 "preferred_label": "Ọnụ ùbe"
-},
-{
-"id": "realia:Weapons",
-"type": "realia",
-"confidence": 0.1261,
-"match_method": "canonical",
-"preferred_label": "Ngwa agha"
 },
 {
 "id": "realia:WeaversBeam",
@@ -326,11 +319,74 @@
 "preferred_label": "Osisi e ji ekwe akwa"
 },
 {
+"id": "realia:Weapons",
+"type": "realia",
+"confidence": 0.1261,
+"match_method": "canonical",
+"preferred_label": "Ngwa agha"
+},
+{
+"id": "realia:SiegeRamp",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "mkpọmkpọ ájá nnọchibido"
+},
+{
+"id": "realia:Tower",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Ụlọ nche"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Ịnyịnya"
+},
+{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "mma agha"
+},
+{
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Ụgbọala dọkpụ dọkpụ"
+},
+{
+"id": "realia:Harpoon",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "ube azụ"
+},
+{
+"id": "realia:Helmet",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "okpu agha"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "ụgbọ agha"
+},
+{
+"id": "realia:Siege-works",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "ihe nnọchibido agha"
 },
 {
 "id": "realia:Shekel",
@@ -352,62 +408,6 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "Ụta"
-},
-{
-"id": "realia:Siege-works",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "ihe nnọchibido agha"
-},
-{
-"id": "realia:SiegeRamp",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "mkpọmkpọ ájá nnọchibido"
-},
-{
-"id": "realia:Tower",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Ụlọ nche"
-},
-{
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "ụgbọ agha"
-},
-{
-"id": "realia:Helmet",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "okpu agha"
-},
-{
-"id": "realia:Wagon",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Ụgbọala dọkpụ dọkpụ"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Ịnyịnya"
-},
-{
-"id": "realia:Harpoon",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "ube azụ"
 }
 ]
 }

@@ -258,6 +258,13 @@
 "preferred_label": "गाय-बैल"
 },
 {
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.2919,
+"match_method": "canonical",
+"preferred_label": "अशुद्ध करना"
+},
+{
 "id": "place:Kidron",
 "type": "place",
 "confidence": 0.2919,
@@ -265,11 +272,11 @@
 "preferred_label": "किद्रोन"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.2919,
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.2886,
 "match_method": "canonical",
-"preferred_label": "अशुद्ध करना"
+"preferred_label": "निवास की वेदी"
 },
 {
 "id": "realia:TempleAltar",
@@ -293,25 +300,11 @@
 "preferred_label": "पत्थर की वेदी"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.2886,
-"match_method": "canonical",
-"preferred_label": "निवास की वेदी"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.2865,
 "match_method": "canonical",
 "preferred_label": "पाप करना"
-},
-{
-"id": "place:Chorazin",
-"type": "place",
-"confidence": 0.2351,
-"match_method": "canonical",
-"preferred_label": "खुराजीन"
 },
 {
 "id": "keyterm:Disaster",
@@ -321,81 +314,11 @@
 "preferred_label": "विपत्ति"
 },
 {
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "प्रतीक"
-},
-{
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "पवित्र करना"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "मूसा"
-},
-{
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "मन फिराना"
-},
-{
-"id": "place:Tyre",
+"id": "place:Chorazin",
 "type": "place",
-"confidence": 0.2243,
+"confidence": 0.2351,
 "match_method": "canonical",
-"preferred_label": "सोर"
-},
-{
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "फ़िरौन"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "शुद्ध"
-},
-{
-"id": "place:Bethsaida",
-"type": "place",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "बैतसैदा"
+"preferred_label": "खुराजीन"
 },
 {
 "id": "place:Sidon",
@@ -405,18 +328,81 @@
 "preferred_label": "सीदोन"
 },
 {
-"id": "place:HorseGate",
-"type": "place",
-"confidence": 0.1676,
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.2243,
 "match_method": "canonical",
-"preferred_label": "घोड़ाफाटक"
+"preferred_label": "प्रतीक"
 },
 {
-"id": "keyterm:Supplication",
-"type": "keyterm",
-"confidence": 0.1676,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2243,
 "match_method": "canonical",
-"preferred_label": "दया की याचना"
+"preferred_label": "यरूशलेम"
+},
+{
+"id": "place:Bethsaida",
+"type": "place",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "बैतसैदा"
+},
+{
+"id": "keyterm:Cleanse.2",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "पवित्र करना"
+},
+{
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "सोर"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "शुद्ध"
+},
+{
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "मन फिराना"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "मूसा"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "फ़िरौन"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
 },
 {
 "id": "person:Mordecai.2",
@@ -426,11 +412,25 @@
 "preferred_label": "मोर्दकै"
 },
 {
+"id": "place:HorseGate",
+"type": "place",
+"confidence": 0.1676,
+"match_method": "canonical",
+"preferred_label": "घोड़ाफाटक"
+},
+{
 "id": "person:Tamar.2",
 "type": "person",
 "confidence": 0.1676,
 "match_method": "canonical",
 "preferred_label": "तामार"
+},
+{
+"id": "keyterm:Supplication",
+"type": "keyterm",
+"confidence": 0.1676,
+"match_method": "canonical",
+"preferred_label": "दया की याचना"
 },
 {
 "id": "realia:Kiln",
@@ -447,81 +447,11 @@
 "preferred_label": "घर"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "शपथ खाना"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "पवित्रता"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "शरीर"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
-},
-{
-"id": "keyterm:Delight",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "प्रसन्नता"
-},
-{
-"id": "keyterm:Saying",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "नीतिवचन"
-},
-{
-"id": "person:Ahaz",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "आहाज"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "भेंट"
-},
-{
-"id": "place:Nineveh",
-"type": "place",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "नीनवे"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "हारून"
+"preferred_label": "अशेरा"
 },
 {
 "id": "person:Judah.4",
@@ -531,32 +461,11 @@
 "preferred_label": "यहूदा"
 },
 {
-"id": "keyterm:Blood",
+"id": "keyterm:Consecration.2",
 "type": "keyterm",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "लहू"
-},
-{
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "यहोवा का वचन"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "अब्राहम"
-},
-{
-"id": "deity:Asherah",
-"type": "deity",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "अशेरा"
+"preferred_label": "पवित्रता"
 },
 {
 "id": "keyterm:Ardour",
@@ -566,6 +475,13 @@
 "preferred_label": "जलन"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
+},
+{
 "id": "keyterm:Dishonor",
 "type": "keyterm",
 "confidence": 0.1622,
@@ -573,11 +489,102 @@
 "preferred_label": "अपमान करना"
 },
 {
+"id": "keyterm:Saying",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "नीतिवचन"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "हारून"
+},
+{
+"id": "keyterm:Delight",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "प्रसन्नता"
+},
+{
+"id": "place:Nineveh",
+"type": "place",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "नीनवे"
+},
+{
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "यहोवा का वचन"
+},
+{
 "id": "person:Manasseh.2",
 "type": "person",
 "confidence": 0.1622,
 "match_method": "canonical",
 "preferred_label": "मनश्शे"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "लहू"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "भेंट"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "अब्राहम"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "शरीर"
+},
+{
+"id": "person:Ahaz",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "आहाज"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "शपथ खाना"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
+"confidence": 0.1076,
+"match_method": "canonical",
+"preferred_label": "अशेरा का खंभा"
 },
 {
 "id": "fauna:Goat",
@@ -594,11 +601,39 @@
 "preferred_label": "नरकट"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Tunic.2",
 "type": "realia",
-"confidence": 0.1076,
+"confidence": 0.1022,
 "match_method": "canonical",
-"preferred_label": "अशेरा का खंभा"
+"preferred_label": "अंगरखा"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "सिंहासन"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "झुंड"
+},
+{
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "वस्त्र"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "अभिषेक का तेल"
 },
 {
 "id": "realia:Wool",
@@ -608,11 +643,11 @@
 "preferred_label": "ऊन"
 },
 {
-"id": "realia:Tunic.2",
+"id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1022,
 "match_method": "canonical",
-"preferred_label": "अंगरखा"
+"preferred_label": "जैतून का तेल"
 },
 {
 "id": "realia:MoltenImage",
@@ -627,41 +662,6 @@
 "confidence": 0.1022,
 "match_method": "canonical",
 "preferred_label": "बांज वृक्ष"
-},
-{
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "सिंहासन"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "जैतून का तेल"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "अभिषेक का तेल"
-},
-{
-"id": "realia:Clothing",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "वस्त्र"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "झुंड"
 }
 ]
 }

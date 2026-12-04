@@ -221,25 +221,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2322,
-"match_method": "canonical",
-"preferred_label": "casa"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.2322,
-"match_method": "canonical",
-"preferred_label": "azeite de oliva"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.2322,
 "match_method": "canonical",
 "preferred_label": "óleo da unção"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2322,
+"match_method": "canonical",
+"preferred_label": "casa"
 },
 {
 "id": "realia:Wine",
@@ -249,6 +242,13 @@
 "preferred_label": "vinho"
 },
 {
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.2322,
+"match_method": "canonical",
+"preferred_label": "azeite de oliva"
+},
+{
 "id": "person:Melzar",
 "type": "person",
 "confidence": 0.1703,
@@ -256,18 +256,53 @@
 "preferred_label": "Melzar"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:RegardAsForbidden",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "jurar"
+"preferred_label": "considerar proibido"
 },
 {
-"id": "keyterm:Believe",
+"id": "place:Sidon",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Sidom"
+},
+{
+"id": "group:Tyre",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "tírios"
+},
+{
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "crer"
+"preferred_label": "amor"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Judá"
+},
+{
+"id": "person:Pharaoh.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Faraó"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
 },
 {
 "id": "person:GenericOfficial",
@@ -284,18 +319,32 @@
 "preferred_label": "Tribo de Judá"
 },
 {
-"id": "person:Pharaoh.4",
-"type": "person",
+"id": "place:Tyre",
+"type": "place",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Faraó"
+"preferred_label": "Tiro"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "santo"
+"preferred_label": "íntegro"
+},
+{
+"id": "place:Joppa",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Jope"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "conselho"
 },
 {
 "id": "keyterm:Intention",
@@ -305,11 +354,32 @@
 "preferred_label": "intenção"
 },
 {
-"id": "place:Joppa",
-"type": "place",
+"id": "keyterm:LoyalPerson",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Jope"
+"preferred_label": "pessoa fiel"
+},
+{
+"id": "keyterm:Forbidden",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "proibido"
+},
+{
+"id": "person:Cyrus",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Ciro"
+},
+{
+"id": "keyterm:Foreskin",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "prepúcio"
 },
 {
 "id": "person:Daniel.3",
@@ -333,39 +403,11 @@
 "preferred_label": "oferta"
 },
 {
-"id": "place:Tyre",
-"type": "place",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Tiro"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Judá"
-},
-{
-"id": "place:Persia",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Pérsia"
-},
-{
-"id": "group:Tyre",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "tírios"
+"preferred_label": "crer"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -375,74 +417,11 @@
 "preferred_label": "ter discernimento"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "person:Cyrus",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Ciro"
-},
-{
-"id": "keyterm:LoyalPerson",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "pessoa fiel"
-},
-{
-"id": "group:Sidon",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "sidônios"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "íntegro"
-},
-{
-"id": "place:Sidon",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Sidom"
-},
-{
-"id": "keyterm:Forbidden",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "proibido"
-},
-{
-"id": "keyterm:Foreskin",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "prepúcio"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "conselho"
-},
-{
-"id": "keyterm:RegardAsForbidden",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "considerar proibido"
+"preferred_label": "santo"
 },
 {
 "id": "place:Lebanon",
@@ -452,130 +431,32 @@
 "preferred_label": "Líbano"
 },
 {
+"id": "group:Sidon",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "sidônios"
+},
+{
+"id": "place:Persia",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Pérsia"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "jurar"
+},
+{
 "id": "fauna:GiantCroccodile",
 "type": "fauna",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "Leviatã"
-},
-{
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "artesão"
-},
-{
-"id": "fauna:Dragon",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "dragão"
-},
-{
-"id": "flora:OliveTree",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "oliveira"
-},
-{
-"id": "realia:Stew",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "ensopado"
-},
-{
-"id": "realia:Must",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Mosto"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "cedro"
-},
-{
-"id": "realia:Shekel",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "siclo"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Dinheiro"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "cereal"
-},
-{
-"id": "realia:Dragnet",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "rede de arrasto"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "erva"
-},
-{
-"id": "realia:Siege-works",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "obras de cerco"
-},
-{
-"id": "realia:CastingNet",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "rede de arremesso"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "hiena"
-},
-{
-"id": "realia:Net",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "rede"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "gado"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "cesto"
 },
 {
 "id": "realia:Pit",
@@ -585,11 +466,32 @@
 "preferred_label": "cova"
 },
 {
-"id": "realia:Fortification",
+"id": "realia:CastingNet",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "fortificação"
+"preferred_label": "rede de arremesso"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "cesto"
+},
+{
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "cereal"
+},
+{
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "cedro"
 },
 {
 "id": "realia:SiegeTower",
@@ -597,6 +499,104 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "torre de cerco"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "gado"
+},
+{
+"id": "realia:Net",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "rede"
+},
+{
+"id": "realia:Must",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Mosto"
+},
+{
+"id": "realia:Siege-works",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "obras de cerco"
+},
+{
+"id": "realia:Shekel",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "siclo"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "erva"
+},
+{
+"id": "fauna:Dragon",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "dragão"
+},
+{
+"id": "realia:Stew",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "ensopado"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "hiena"
+},
+{
+"id": "realia:Dragnet",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "rede de arrasto"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "artesão"
+},
+{
+"id": "realia:Fortification",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "fortificação"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Dinheiro"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "oliveira"
 }
 ]
 }

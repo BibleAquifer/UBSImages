@@ -365,18 +365,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.3543,
-"match_method": "canonical",
-"preferred_label": "bode"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.3543,
 "match_method": "canonical",
 "preferred_label": "rebanho"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.3543,
+"match_method": "canonical",
+"preferred_label": "bode"
 },
 {
 "id": "fauna:Bull",
@@ -393,11 +393,11 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "keyterm:Believe",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.2776,
 "match_method": "canonical",
-"preferred_label": "crer"
+"preferred_label": "amor"
 },
 {
 "id": "keyterm:Offering",
@@ -407,25 +407,18 @@
 "preferred_label": "oferta"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2776,
+"match_method": "canonical",
+"preferred_label": "crer"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.2776,
 "match_method": "canonical",
 "preferred_label": "Israel"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.2776,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "tribo de Levi"
 },
 {
 "id": "keyterm:Fear",
@@ -442,18 +435,25 @@
 "preferred_label": "proclamar"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.2184,
 "match_method": "canonical",
 "preferred_label": "Levi"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "tribo de Levi"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
 },
 {
 "id": "flora:Wheat",
@@ -470,11 +470,11 @@
 "preferred_label": "trazer para dentro"
 },
 {
-"id": "group:Angels",
-"type": "group",
+"id": "keyterm:Parable",
+"type": "keyterm",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "anjos"
+"preferred_label": "parábola"
 },
 {
 "id": "keyterm:Disbelieve",
@@ -484,11 +484,11 @@
 "preferred_label": "não crer"
 },
 {
-"id": "keyterm:Parable",
-"type": "keyterm",
+"id": "group:Angels",
+"type": "group",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "parábola"
+"preferred_label": "anjos"
 },
 {
 "id": "keyterm:Discern",
@@ -505,18 +505,18 @@
 "preferred_label": "lâmpada"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "jurar"
+"preferred_label": "Judá"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "nome"
+"preferred_label": "Jerusalém"
 },
 {
 "id": "group:Judah",
@@ -526,18 +526,11 @@
 "preferred_label": "Tribo de Judá"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "Espírito Santo"
-},
-{
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "Ezequias"
+"preferred_label": "rogar"
 },
 {
 "id": "person:Aaron",
@@ -545,6 +538,13 @@
 "confidence": 0.1592,
 "match_method": "canonical",
 "preferred_label": "Arão"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "Paulo"
 },
 {
 "id": "keyterm:GoodNews",
@@ -561,46 +561,11 @@
 "preferred_label": "livrar"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "coração"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "rogar"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "Judá"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "vida"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "Paulo"
+"preferred_label": "pôr à prova"
 },
 {
 "id": "place:Nazareth",
@@ -610,20 +575,6 @@
 "preferred_label": "Nazaré"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "Reino"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "abençoar"
-},
-{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -631,11 +582,11 @@
 "preferred_label": "ressurreição"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "habilidade"
+"preferred_label": "Espírito Santo"
 },
 {
 "id": "keyterm:Good",
@@ -645,6 +596,13 @@
 "preferred_label": "bom"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "Reino"
+},
+{
 "id": "keyterm:Vow",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -652,11 +610,25 @@
 "preferred_label": "fazer um voto"
 },
 {
-"id": "keyterm:PutToTheTest",
+"id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "pôr à prova"
+"preferred_label": "abençoar"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "vida"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "coração"
 },
 {
 "id": "keyterm:Authority.2",
@@ -666,11 +638,32 @@
 "preferred_label": "autoridade"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1584,
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "cevada"
+"preferred_label": "nome"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "habilidade"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "Ezequias"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "jurar"
 },
 {
 "id": "realia:House",
@@ -687,11 +680,32 @@
 "preferred_label": "sorgo"
 },
 {
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1584,
+"match_method": "canonical",
+"preferred_label": "cevada"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1033,
 "match_method": "canonical",
 "preferred_label": "curral"
+},
+{
+"id": "realia:Hin",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "him"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "lagar"
 },
 {
 "id": "flora:Fig",
@@ -701,11 +715,25 @@
 "preferred_label": "figo"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
+"id": "realia:ThreshingFloor",
+"type": "realia",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "romãzeira"
+"preferred_label": "eira"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "vinho"
+},
+{
+"id": "realia:Cross",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "cruz"
 },
 {
 "id": "realia:Ephah",
@@ -729,39 +757,11 @@
 "preferred_label": "Dinheiro"
 },
 {
-"id": "realia:Winepress",
-"type": "realia",
+"id": "flora:Pomegranate",
+"type": "flora",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "lagar"
-},
-{
-"id": "realia:Hin",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "him"
-},
-{
-"id": "realia:Cross",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "cruz"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "eira"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "vinho"
+"preferred_label": "romãzeira"
 }
 ]
 }

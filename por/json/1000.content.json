@@ -137,11 +137,18 @@
 "preferred_label": "Israel"
 },
 {
-"id": "person:Amaziah",
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Amazias"
+"preferred_label": "Judá"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Joás"
 },
 {
 "id": "group:Judah",
@@ -158,18 +165,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Amaziah",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Judá"
-},
-{
-"id": "person:Joash.4",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Joás"
+"preferred_label": "Amazias"
 },
 {
 "id": "place:Lebanon",
@@ -193,13 +193,6 @@
 "preferred_label": "cedro"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "mar da Galileia"
-},
-{
 "id": "person:Andrew",
 "type": "person",
 "confidence": 0.1861,
@@ -207,25 +200,11 @@
 "preferred_label": "André"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Zeba"
-},
-{
-"id": "place:Memphis",
+"id": "place:GalileeSea",
 "type": "place",
-"confidence": 0.175,
+"confidence": 0.1861,
 "match_method": "canonical",
-"preferred_label": "Mênfis"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "tolo"
+"preferred_label": "mar da Galileia"
 },
 {
 "id": "person:Peter",
@@ -235,11 +214,18 @@
 "preferred_label": "Pedro"
 },
 {
-"id": "person:Zalmunna",
-"type": "person",
+"id": "place:Memphis",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Zalmuna"
+"preferred_label": "Mênfis"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "íntegro"
 },
 {
 "id": "keyterm:Saying",
@@ -249,18 +235,25 @@
 "preferred_label": "provérbio"
 },
 {
-"id": "keyterm:Dispossess",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "desapossar"
+"preferred_label": "pôr à prova"
 },
 {
-"id": "place:Egypt",
+"id": "person:Zalmunna",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Zalmuna"
+},
+{
+"id": "place:Succoth",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Egito"
+"preferred_label": "Sucote"
 },
 {
 "id": "keyterm:Bless",
@@ -277,32 +270,18 @@
 "preferred_label": "Gideão"
 },
 {
-"id": "place:Succoth",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "desapossar"
+},
+{
+"id": "place:Egypt",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Sucote"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "íntegro"
-},
-{
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "pôr à prova"
-},
-{
-"id": "person:Job",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Jó"
+"preferred_label": "Egito"
 },
 {
 "id": "person:Jesus.2",
@@ -312,18 +291,39 @@
 "preferred_label": "Jesus"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.115,
+"id": "person:Job",
+"type": "person",
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "cevada"
+"preferred_label": "Jó"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "tolo"
+},
+{
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Zeba"
+},
+{
+"id": "realia:Pit",
+"type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "avestruz"
+"preferred_label": "cova"
+},
+{
+"id": "realia:CastingNet",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "rede de arremesso"
 },
 {
 "id": "fauna:Fish",
@@ -333,27 +333,6 @@
 "preferred_label": "peixe"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "chacal"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Dinheiro"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "sarça"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.115,
@@ -361,11 +340,25 @@
 "preferred_label": "trigo"
 },
 {
-"id": "realia:CastingNet",
-"type": "realia",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "rede de arremesso"
+"preferred_label": "coruja"
+},
+{
+"id": "flora:Weed",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "joio"
+},
+{
+"id": "fauna:Ostrich",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "avestruz"
 },
 {
 "id": "flora:Lily",
@@ -382,6 +375,20 @@
 "preferred_label": "navio"
 },
 {
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "sarça"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "chacal"
+},
+{
 "id": "flora:Sandalwood",
 "type": "flora",
 "confidence": 0.115,
@@ -389,25 +396,18 @@
 "preferred_label": "sândalo"
 },
 {
-"id": "flora:Weed",
+"id": "flora:Barley",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "joio"
+"preferred_label": "cevada"
 },
 {
-"id": "fauna:Owl",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "coruja"
-},
-{
-"id": "realia:Pit",
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "cova"
+"preferred_label": "Dinheiro"
 }
 ]
 }

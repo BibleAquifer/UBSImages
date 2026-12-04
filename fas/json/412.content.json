@@ -213,6 +213,20 @@
 "preferred_label": "عیسی"
 },
 {
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.2346,
+"match_method": "canonical",
+"preferred_label": "عهد"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2346,
+"match_method": "canonical",
+"preferred_label": "مشورت"
+},
+{
 "id": "person:Barabbas",
 "type": "person",
 "confidence": 0.2346,
@@ -234,25 +248,18 @@
 "preferred_label": "پیلاتُس"
 },
 {
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "مشورت"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "عهد"
-},
-{
 "id": "person:Oreb",
 "type": "person",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "غراب"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "اسب"
 },
 {
 "id": "realia:Rod",
@@ -269,74 +276,11 @@
 "preferred_label": "کنیسه"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "اسب"
-},
-{
-"id": "keyterm:Lawful",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "مشروع بودن"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "غیر یهودیان"
-},
-{
-"id": "place:Rome",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "روم"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "نادان"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "خدمت کردن"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "سلب مالکیت کردن"
-},
-{
 "id": "keyterm:Exempt",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "معاف"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "محبت"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "پولس"
 },
 {
 "id": "keyterm:Fear",
@@ -346,11 +290,32 @@
 "preferred_label": "ترس"
 },
 {
-"id": "place:Egypt",
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "محبت"
+},
+{
+"id": "keyterm:Lawful",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "مشروع بودن"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "پولس"
+},
+{
+"id": "place:Rome",
 "type": "place",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "مصر"
+"preferred_label": "روم"
 },
 {
 "id": "keyterm:Resurrection",
@@ -360,11 +325,32 @@
 "preferred_label": "رستاخیز"
 },
 {
-"id": "keyterm:Refuge",
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "غیر یهودیان"
+},
+{
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "پناهگاه"
+"preferred_label": "سلب مالکیت کردن"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "مصر"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "خدمت کردن"
 },
 {
 "id": "place:Midian",
@@ -372,6 +358,20 @@
 "confidence": 0.1673,
 "match_method": "canonical",
 "preferred_label": "مدیان"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "نادان"
+},
+{
+"id": "keyterm:Refuge",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "پناهگاه"
 },
 {
 "id": "realia:Trap",
@@ -388,11 +388,11 @@
 "preferred_label": "طناب"
 },
 {
-"id": "realia:Chain",
+"id": "realia:Prison",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
-"preferred_label": "زنجیر"
+"preferred_label": "زندان"
 },
 {
 "id": "realia:BitAndBridle",
@@ -402,46 +402,11 @@
 "preferred_label": "دهنه و لگام"
 },
 {
-"id": "realia:Prison",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "زندان"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "بره"
-},
-{
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "معبد"
-},
-{
-"id": "realia:Chariot",
+"id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "ارابه"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "گاو"
-},
-{
-"id": "realia:Strap",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "بند چرمی"
 },
 {
 "id": "realia:Staff",
@@ -451,11 +416,25 @@
 "preferred_label": "عصا"
 },
 {
-"id": "realia:Wagon",
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "گاو"
+},
+{
+"id": "realia:Chariot",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "ارابه"
+},
+{
+"id": "realia:Strap",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "بند چرمی"
 },
 {
 "id": "fauna:Donkey",
@@ -463,6 +442,27 @@
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "الاغ"
+},
+{
+"id": "realia:Chain",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "زنجیر"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "معبد"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "بره"
 }
 ]
 }

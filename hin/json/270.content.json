@@ -297,13 +297,6 @@
 "preferred_label": "एबेदमेलेक"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.285,
-"match_method": "canonical",
-"preferred_label": "घर"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.285,
@@ -318,18 +311,18 @@
 "preferred_label": "दाखलता"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.285,
+"match_method": "canonical",
+"preferred_label": "घर"
+},
+{
 "id": "person:Benaiah",
 "type": "person",
 "confidence": 0.2275,
 "match_method": "canonical",
 "preferred_label": "बनायाह"
-},
-{
-"id": "person:Jehoiada",
-"type": "person",
-"confidence": 0.2275,
-"match_method": "canonical",
-"preferred_label": "यहोयादा"
 },
 {
 "id": "place:Kabzeel",
@@ -339,11 +332,11 @@
 "preferred_label": "कबसेल"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.2238,
+"id": "person:Jehoiada",
+"type": "person",
+"confidence": 0.2275,
 "match_method": "canonical",
-"preferred_label": "रुपया"
+"preferred_label": "यहोयादा"
 },
 {
 "id": "fauna:Lion",
@@ -353,25 +346,18 @@
 "preferred_label": "सिंह"
 },
 {
-"id": "person:Nethaniah",
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.2238,
+"match_method": "canonical",
+"preferred_label": "रुपया"
+},
+{
+"id": "person:Reuben",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "नतन्याह"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "पलिश्ती"
-},
-{
-"id": "group:Ethiopia",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "कूशी"
+"preferred_label": "रूबेन"
 },
 {
 "id": "person:Ishmael.2",
@@ -381,32 +367,11 @@
 "preferred_label": "इश्माएल"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
+"id": "group:Ethiopia",
+"type": "group",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "हिजकिय्याह"
-},
-{
-"id": "place:Ethiopia",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "कूश"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "मोआब"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
+"preferred_label": "कूशी"
 },
 {
 "id": "place:Philistine",
@@ -430,6 +395,41 @@
 "preferred_label": "अश्शूर"
 },
 {
+"id": "person:Nethaniah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "नतन्याह"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "पलिश्ती"
+},
+{
+"id": "place:Ethiopia",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "कूश"
+},
+{
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "मोआब"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "हिजकिय्याह"
+},
+{
 "id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.2225,
@@ -437,25 +437,11 @@
 "preferred_label": "यूसुफ"
 },
 {
-"id": "person:Reuben",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "रूबेन"
-},
-{
-"id": "place:Beth-eked",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "बेत-एकेद"
-},
-{
-"id": "place:BenjaminGate",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "बिन्यामीन का फाटक"
+"preferred_label": "इस्राएल"
 },
 {
 "id": "person:Hammelech",
@@ -465,6 +451,13 @@
 "preferred_label": "हम्मेलेक"
 },
 {
+"id": "person:Malchiah",
+"type": "person",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "मल्किय्याह"
+},
+{
 "id": "place:Secu",
 "type": "place",
 "confidence": 0.1663,
@@ -472,11 +465,18 @@
 "preferred_label": "सेकू"
 },
 {
-"id": "person:Malchiah",
-"type": "person",
+"id": "place:BenjaminGate",
+"type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "मल्किय्याह"
+"preferred_label": "बिन्यामीन का फाटक"
+},
+{
+"id": "place:Beth-eked",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "बेत-एकेद"
 },
 {
 "id": "flora:Fig",
@@ -493,81 +493,11 @@
 "preferred_label": "जैतून का वृक्ष"
 },
 {
-"id": "group:Midian",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "मिद्यानी"
-},
-{
-"id": "person:Gedaliah.2",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "गदल्याह"
-},
-{
-"id": "person:Baasha",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "बाशा"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "बेदखल करना"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "इश्माएल"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "शमूएल"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
-},
-{
-"id": "group:Ishmael",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "इश्माएली"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
 "preferred_label": "भय"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "मिस्र"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "शेफेला"
 },
 {
 "id": "person:Asa",
@@ -577,25 +507,53 @@
 "preferred_label": "आसा"
 },
 {
-"id": "keyterm:LeanOn",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "भरोसा रखना"
+"preferred_label": "वाचा"
 },
 {
-"id": "keyterm:Pure",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "शुद्ध"
+"preferred_label": "प्रेम"
 },
 {
-"id": "place:Naioth",
+"id": "place:Shephelah",
 "type": "place",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "नबायोत"
+"preferred_label": "शेफेला"
+},
+{
+"id": "group:Ishmael",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "इश्माएली"
+},
+{
+"id": "person:Gedaliah.2",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "गदल्याह"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "शमूएल"
+},
+{
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "इश्माएल"
 },
 {
 "id": "keyterm:Defilement",
@@ -605,11 +563,18 @@
 "preferred_label": "अशुद्ध करना"
 },
 {
-"id": "place:Midian",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "मिद्यान"
+"preferred_label": "बेदखल करना"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "शुद्ध"
 },
 {
 "id": "place:Ramah",
@@ -619,11 +584,81 @@
 "preferred_label": "रामाह"
 },
 {
-"id": "keyterm:Covenant",
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "मिस्र"
+},
+{
+"id": "person:Baasha",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "बाशा"
+},
+{
+"id": "keyterm:LeanOn",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "वाचा"
+"preferred_label": "भरोसा रखना"
+},
+{
+"id": "place:Naioth",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "नबायोत"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "मिद्यान"
+},
+{
+"id": "group:Midian",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "मिद्यानी"
+},
+{
+"id": "realia:Tower",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "गुम्मट"
+},
+{
+"id": "realia:ClayJar",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "मिट्टी का घड़ा"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "गाय-बैल"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "गधा"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "लकड़बग्घा"
 },
 {
 "id": "fauna:Bear",
@@ -640,46 +675,11 @@
 "preferred_label": "सियार"
 },
 {
-"id": "realia:ClayJar",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "मिट्टी का घड़ा"
-},
-{
 "id": "flora:Thistle",
 "type": "flora",
 "confidence": 0.1013,
 "match_method": "canonical",
 "preferred_label": "बिच्छू पेड़"
-},
-{
-"id": "realia:Tower",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "गुम्मट"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "लकड़बग्घा"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "गाय-बैल"
-},
-{
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "गधा"
 }
 ]
 }

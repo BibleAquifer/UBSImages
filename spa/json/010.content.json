@@ -162,6 +162,13 @@
 "preferred_label": "Jehová"
 },
 {
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.44,
+"match_method": "canonical",
+"preferred_label": "hiena"
+},
+{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.44,
@@ -169,11 +176,18 @@
 "preferred_label": "chacal"
 },
 {
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.44,
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "hiena"
+"preferred_label": "Saúl"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Filistea"
 },
 {
 "id": "keyterm:IntactState",
@@ -190,25 +204,11 @@
 "preferred_label": "filisteos"
 },
 {
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Saúl"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "David"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Filistea"
 },
 {
 "id": "fauna:Dove",
@@ -225,32 +225,11 @@
 "preferred_label": "sándalo"
 },
 {
-"id": "keyterm:Salvation",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "salvación"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "insensato"
-},
-{
-"id": "keyterm:UncircumcisedPerson",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "incircunciso"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "Jerusalén"
+"preferred_label": "pacto"
 },
 {
 "id": "keyterm:Foolish",
@@ -260,32 +239,32 @@
 "preferred_label": "necio"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "Jerusalén"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "salvación"
+},
+{
+"id": "keyterm:UncircumcisedPerson",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "incircunciso"
+},
+{
 "id": "person:Hushai",
 "type": "person",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "Husai"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "habilidad"
-},
-{
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "José"
-},
-{
-"id": "keyterm:Safety",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "seguridad"
 },
 {
 "id": "keyterm:Authority.2",
@@ -295,18 +274,32 @@
 "preferred_label": "autoridad"
 },
 {
-"id": "keyterm:Covenant",
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "José"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "pacto"
+"preferred_label": "habilidad"
 },
 {
-"id": "fauna:WildCat",
-"type": "fauna",
-"confidence": 0.121,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "gato montés"
+"preferred_label": "insensato"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "seguridad"
 },
 {
 "id": "fauna:Leopard",
@@ -316,53 +309,11 @@
 "preferred_label": "leopardo"
 },
 {
-"id": "fauna:Dragon",
+"id": "fauna:WildCat",
 "type": "fauna",
-"confidence": 0.1114,
+"confidence": 0.121,
 "match_method": "canonical",
-"preferred_label": "dragón"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "cabra"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "túnica"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "cordero"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "casa"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "barco"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "ganado vacuno"
+"preferred_label": "gato montés"
 },
 {
 "id": "realia:Pit",
@@ -372,11 +323,11 @@
 "preferred_label": "foso"
 },
 {
-"id": "fauna:Snake",
-"type": "fauna",
+"id": "realia:Tunic.2",
+"type": "realia",
 "confidence": 0.1114,
 "match_method": "canonical",
-"preferred_label": "serpiente"
+"preferred_label": "túnica"
 },
 {
 "id": "fauna:Flock",
@@ -384,6 +335,55 @@
 "confidence": 0.1114,
 "match_method": "canonical",
 "preferred_label": "rebaño"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "cabra"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "serpiente"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "ganado vacuno"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "casa"
+},
+{
+"id": "fauna:Dragon",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "dragón"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "cordero"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "barco"
 }
 ]
 }

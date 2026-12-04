@@ -365,18 +365,18 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.3543,
-"match_method": "canonical",
-"preferred_label": "山羊"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.3543,
 "match_method": "canonical",
 "preferred_label": "羊群"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.3543,
+"match_method": "canonical",
+"preferred_label": "山羊"
 },
 {
 "id": "fauna:Bull",
@@ -393,11 +393,11 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "keyterm:Believe",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.2776,
 "match_method": "canonical",
-"preferred_label": "相信"
+"preferred_label": "愛"
 },
 {
 "id": "keyterm:Offering",
@@ -407,25 +407,18 @@
 "preferred_label": "供物"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2776,
+"match_method": "canonical",
+"preferred_label": "相信"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.2776,
 "match_method": "canonical",
 "preferred_label": "以色列"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.2776,
-"match_method": "canonical",
-"preferred_label": "愛"
-},
-{
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "利未支派"
 },
 {
 "id": "keyterm:Fear",
@@ -442,18 +435,25 @@
 "preferred_label": "宣告"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.2184,
 "match_method": "canonical",
 "preferred_label": "利未"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "利未支派"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "作門徒"
 },
 {
 "id": "flora:Wheat",
@@ -470,11 +470,11 @@
 "preferred_label": "帶入（攜帶）"
 },
 {
-"id": "group:Angels",
-"type": "group",
+"id": "keyterm:Parable",
+"type": "keyterm",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "眾天使"
+"preferred_label": "比喻"
 },
 {
 "id": "keyterm:Disbelieve",
@@ -484,11 +484,11 @@
 "preferred_label": "不信"
 },
 {
-"id": "keyterm:Parable",
-"type": "keyterm",
+"id": "group:Angels",
+"type": "group",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "比喻"
+"preferred_label": "眾天使"
 },
 {
 "id": "keyterm:Discern",
@@ -505,18 +505,18 @@
 "preferred_label": "燈盞"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "起誓"
+"preferred_label": "猶大"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "名"
+"preferred_label": "耶路撒冷"
 },
 {
 "id": "group:Judah",
@@ -526,18 +526,11 @@
 "preferred_label": "猶大支派"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "聖靈"
-},
-{
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "希西家"
+"preferred_label": "求（懇求）"
 },
 {
 "id": "person:Aaron",
@@ -545,6 +538,13 @@
 "confidence": 0.1592,
 "match_method": "canonical",
 "preferred_label": "亞倫"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "保羅"
 },
 {
 "id": "keyterm:GoodNews",
@@ -561,46 +561,11 @@
 "preferred_label": "拯救"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "心（比喻）"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "求（懇求）"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "猶大"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "生命"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "保羅"
+"preferred_label": "試探"
 },
 {
 "id": "place:Nazareth",
@@ -610,20 +575,6 @@
 "preferred_label": "拿撒勒"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "賜福（認可）"
-},
-{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -631,11 +582,11 @@
 "preferred_label": "復活（事件）"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "能力（技能）"
+"preferred_label": "聖靈"
 },
 {
 "id": "keyterm:Good",
@@ -645,6 +596,13 @@
 "preferred_label": "好（道德）"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "國度"
+},
+{
 "id": "keyterm:Vow",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -652,11 +610,25 @@
 "preferred_label": "許願"
 },
 {
-"id": "keyterm:PutToTheTest",
+"id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "試探"
+"preferred_label": "賜福（認可）"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "生命"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "心（比喻）"
 },
 {
 "id": "keyterm:Authority.2",
@@ -666,11 +638,32 @@
 "preferred_label": "權柄（控制）"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1584,
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "大麥"
+"preferred_label": "名"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "能力（技能）"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "希西家"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "起誓"
 },
 {
 "id": "realia:House",
@@ -687,11 +680,32 @@
 "preferred_label": "高粱"
 },
 {
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1584,
+"match_method": "canonical",
+"preferred_label": "大麥"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1033,
 "match_method": "canonical",
 "preferred_label": "牲畜圈"
+},
+{
+"id": "realia:Hin",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "欣"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "壓酒池"
 },
 {
 "id": "flora:Fig",
@@ -701,11 +715,25 @@
 "preferred_label": "無花果"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
+"id": "realia:ThreshingFloor",
+"type": "realia",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "石榴"
+"preferred_label": "禾場"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "酒"
+},
+{
+"id": "realia:Cross",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "十字架"
 },
 {
 "id": "realia:Ephah",
@@ -729,39 +757,11 @@
 "preferred_label": "金錢"
 },
 {
-"id": "realia:Winepress",
-"type": "realia",
+"id": "flora:Pomegranate",
+"type": "flora",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "壓酒池"
-},
-{
-"id": "realia:Hin",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "欣"
-},
-{
-"id": "realia:Cross",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "十字架"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "禾場"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "酒"
+"preferred_label": "石榴"
 }
 ]
 }

@@ -172,6 +172,13 @@
 "preferred_label": "SENHOR"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.312,
+"match_method": "canonical",
+"preferred_label": "altar do tabernáculo"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.312,
@@ -193,53 +200,11 @@
 "preferred_label": "altar de pedra"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.312,
-"match_method": "canonical",
-"preferred_label": "altar do tabernáculo"
-},
-{
 "id": "deity:Baal",
 "type": "deity",
 "confidence": 0.236,
 "match_method": "canonical",
 "preferred_label": "Baal"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Dinheiro"
-},
-{
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Ai"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Betel"
-},
-{
-"id": "person:Enosh",
-"type": "person",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "Enos"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "gado"
 },
 {
 "id": "realia:Tent",
@@ -249,11 +214,53 @@
 "preferred_label": "tenda"
 },
 {
-"id": "keyterm:Salvation",
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Ai"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "gado"
+},
+{
+"id": "person:Enosh",
+"type": "person",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Enos"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Betel"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "Dinheiro"
+},
+{
+"id": "keyterm:Slaughtering",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "salvação"
+"preferred_label": "sacrifício de animais"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "zelo"
 },
 {
 "id": "person:Seth",
@@ -263,11 +270,39 @@
 "preferred_label": "Sete"
 },
 {
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Isaque"
+},
+{
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "forçar a servir"
+},
+{
 "id": "person:Naaman.3",
 "type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
 "preferred_label": "Naamã"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Arão"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Samuel"
 },
 {
 "id": "keyterm:Praise",
@@ -284,67 +319,18 @@
 "preferred_label": "Elias"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Moisés"
-},
-{
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "doença infecciosa da pele"
+"preferred_label": "salvação"
 },
 {
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Arão"
-},
-{
-"id": "keyterm:Slaughtering",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "sacrifício de animais"
-},
-{
-"id": "place:Beersheba",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Berseba"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Samuel"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "forçar a servir"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "Isaque"
+"preferred_label": "contaminação"
 },
 {
 "id": "person:Abraham",
@@ -354,18 +340,32 @@
 "preferred_label": "Abraão"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
+"id": "place:Beersheba",
+"type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "zelo"
+"preferred_label": "Berseba"
 },
 {
-"id": "keyterm:Defilement",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Moisés"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "contaminação"
+"preferred_label": "doença infecciosa da pele"
 },
 {
 "id": "flora:Tamarisk",

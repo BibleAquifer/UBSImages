@@ -209,18 +209,18 @@
 "preferred_label": "velo"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.23,
-"match_method": "canonical",
-"preferred_label": "santo"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.23,
 "match_method": "canonical",
 "preferred_label": "Jerusalén"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.23,
+"match_method": "canonical",
+"preferred_label": "santo"
 },
 {
 "id": "place:Lebanon",
@@ -237,11 +237,11 @@
 "preferred_label": "granado"
 },
 {
-"id": "place:Timnah",
+"id": "place:HermonMount",
 "type": "place",
 "confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Timná"
+"preferred_label": "monte Hermón"
 },
 {
 "id": "keyterm:Praise",
@@ -251,11 +251,11 @@
 "preferred_label": "alabanza"
 },
 {
-"id": "place:Enaim",
+"id": "place:Timnah",
 "type": "place",
 "confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Enaim"
+"preferred_label": "Timná"
 },
 {
 "id": "group:GenericChurch",
@@ -272,18 +272,11 @@
 "preferred_label": "Monte Amaná"
 },
 {
-"id": "place:HermonMount",
+"id": "place:Enaim",
 "type": "place",
 "confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "monte Hermón"
-},
-{
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.17,
-"match_method": "canonical",
-"preferred_label": "balsamero"
+"preferred_label": "Enaim"
 },
 {
 "id": "flora:Vine",
@@ -307,67 +300,11 @@
 "preferred_label": "vino"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.17,
 "match_method": "canonical",
-"preferred_label": "salvación"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "tribu de Judá"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Espíritu Santo"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "mandar"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "cielo"
-},
-{
-"id": "person:GenericPerson",
-"type": "person",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Una persona"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "bondad"
-},
-{
-"id": "keyterm:Priesthood",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "sacerdocio"
-},
-{
-"id": "place:Gilead",
-"type": "place",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Galaad"
+"preferred_label": "balsamero"
 },
 {
 "id": "person:Judah.4",
@@ -377,32 +314,32 @@
 "preferred_label": "Judá"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Gilead",
+"type": "place",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "Galaad"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "vida"
+"preferred_label": "cielo"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
+"id": "group:Judah",
+"type": "group",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Un ángel"
+"preferred_label": "tribu de Judá"
 },
 {
-"id": "person:GenericServant",
+"id": "person:GenericPerson",
 "type": "person",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Un siervo"
+"preferred_label": "Una persona"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -412,6 +349,41 @@
 "preferred_label": "motivo de alegría"
 },
 {
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "bondad"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Espíritu Santo"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "salvación"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "vida"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "mandar"
+},
+{
 "id": "person:Shelah",
 "type": "person",
 "confidence": 0.165,
@@ -419,11 +391,32 @@
 "preferred_label": "Selá"
 },
 {
-"id": "realia:Robe",
-"type": "realia",
-"confidence": 0.1117,
+"id": "person:GenericServant",
+"type": "person",
+"confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "manto"
+"preferred_label": "Un siervo"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Un ángel"
+},
+{
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "sacerdocio"
 },
 {
 "id": "realia:Turban.2",
@@ -433,88 +426,18 @@
 "preferred_label": "turbante"
 },
 {
+"id": "realia:Robe",
+"type": "realia",
+"confidence": 0.1117,
+"match_method": "canonical",
+"preferred_label": "manto"
+},
+{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1117,
 "match_method": "canonical",
 "preferred_label": "plato hondo"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "cabra"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "manto"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "túnica"
-},
-{
-"id": "realia:Thread",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "hilo"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "mirra"
-},
-{
-"id": "fauna:Dove",
-"type": "fauna",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "paloma"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "casa"
-},
-{
-"id": "fauna:Leopard",
-"type": "fauna",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "leopardo"
-},
-{
-"id": "realia:Lamp",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "lámpara"
-},
-{
-"id": "realia:Earring",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "arete"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "aceite de oliva"
 },
 {
 "id": "fauna:Lion",
@@ -524,11 +447,11 @@
 "preferred_label": "león"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Tunic.2",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "aceite de unción"
+"preferred_label": "túnica"
 },
 {
 "id": "fauna:Flock",
@@ -536,6 +459,83 @@
 "confidence": 0.105,
 "match_method": "canonical",
 "preferred_label": "rebaño"
+},
+{
+"id": "realia:Thread",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "hilo"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "cabra"
+},
+{
+"id": "fauna:Dove",
+"type": "fauna",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "paloma"
+},
+{
+"id": "realia:Earring",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "arete"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "manto"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "aceite de unción"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "casa"
+},
+{
+"id": "realia:Lamp",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "lámpara"
+},
+{
+"id": "fauna:Leopard",
+"type": "fauna",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "leopardo"
+},
+{
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "mirra"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "aceite de oliva"
 }
 ]
 }

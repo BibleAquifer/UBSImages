@@ -595,13 +595,6 @@
 "preferred_label": "Tursasa Bauta"
 },
 {
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.3745,
-"match_method": "canonical",
-"preferred_label": "Ba’al"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.3745,
@@ -609,11 +602,11 @@
 "preferred_label": "Isra’ila"
 },
 {
-"id": "deity:Asherah",
+"id": "deity:Baal",
 "type": "deity",
-"confidence": 0.3196,
+"confidence": 0.3745,
 "match_method": "canonical",
-"preferred_label": "Ashera"
+"preferred_label": "Ba’al"
 },
 {
 "id": "keyterm:Church",
@@ -623,11 +616,11 @@
 "preferred_label": "Ikkilisiya"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2647,
+"id": "deity:Asherah",
+"type": "deity",
+"confidence": 0.3196,
 "match_method": "canonical",
-"preferred_label": "Urushalima"
+"preferred_label": "Ashera"
 },
 {
 "id": "person:David",
@@ -637,11 +630,11 @@
 "preferred_label": "Dawuda"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.2596,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2647,
 "match_method": "canonical",
-"preferred_label": "Bagaden haikali"
+"preferred_label": "Urushalima"
 },
 {
 "id": "realia:Altar",
@@ -658,6 +651,13 @@
 "preferred_label": "Bagaden Tabanakul"
 },
 {
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.2596,
+"match_method": "canonical",
+"preferred_label": "Bagaden haikali"
+},
+{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.2596,
@@ -672,74 +672,11 @@
 "preferred_label": "Albarkata"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "Suna"
-},
-{
-"id": "deity:Molech",
-"type": "deity",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Molek"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Ɗaukaka"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Fasaha"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Yin Tawaye"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Yahuda"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Shawara"
-},
-{
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Rantsuwa"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Ƙwace mallaka"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "Ƙabilar Yahuda"
+"preferred_label": "Durƙusa har ƙasa"
 },
 {
 "id": "keyterm:Example",
@@ -749,11 +686,60 @@
 "preferred_label": "Alama"
 },
 {
-"id": "person:Hezekiah",
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Ɗaukaka"
+},
+{
+"id": "deity:Molech",
+"type": "deity",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Molek"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Ƙwace mallaka"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Yin Tawaye"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Suna"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "Hezekiya"
+"preferred_label": "Yahuda"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Ƙabilar Yahuda"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Shawara"
 },
 {
 "id": "keyterm:Offering",
@@ -763,18 +749,32 @@
 "preferred_label": "Hadaya"
 },
 {
-"id": "keyterm:BowDown",
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Hezekiya"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "Durƙusa har ƙasa"
+"preferred_label": "Fasaha"
 },
 {
-"id": "realia:SacredPole",
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "Rantsuwa"
+},
+{
+"id": "realia:HighPlace",
 "type": "realia",
 "confidence": 0.2047,
 "match_method": "canonical",
-"preferred_label": "Ginshiƙin Ashera"
+"preferred_label": "Masujada ta kan tudu"
 }
 ]
 }

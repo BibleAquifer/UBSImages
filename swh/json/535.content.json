@@ -135,13 +135,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4625,
-"match_method": "canonical",
-"preferred_label": "BWANA"
-},
-{
 "id": "person:Samson",
 "type": "person",
 "confidence": 0.4625,
@@ -149,11 +142,18 @@
 "preferred_label": "Samsoni"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4625,
+"match_method": "canonical",
+"preferred_label": "BWANA"
+},
+{
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "Wafilisti"
+"preferred_label": "Ufilisti"
 },
 {
 "id": "keyterm:Strength",
@@ -163,11 +163,11 @@
 "preferred_label": "Nguvu"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "Ufilisti"
+"preferred_label": "Wafilisti"
 },
 {
 "id": "person:Delilah",
@@ -184,11 +184,11 @@
 "preferred_label": "Uzi"
 },
 {
-"id": "realia:Bow",
+"id": "realia:Rope",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "Upinde"
+"preferred_label": "Kamba"
 },
 {
 "id": "realia:House",
@@ -198,32 +198,11 @@
 "preferred_label": "Nyumba"
 },
 {
-"id": "realia:Rope",
+"id": "realia:Bow",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "Kamba"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Wokovu"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Kuzingirwa"
-},
-{
-"id": "place:Lehi",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Lehi"
+"preferred_label": "Upinde"
 },
 {
 "id": "place:Jerusalem",
@@ -233,11 +212,32 @@
 "preferred_label": "Yerusalemu"
 },
 {
-"id": "keyterm:Shield",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Ngao"
+"preferred_label": "Kutoa Unabii"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Wokovu"
+},
+{
+"id": "place:Lehi",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Lehi"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Kuzingirwa"
 },
 {
 "id": "person:Israel",
@@ -247,11 +247,11 @@
 "preferred_label": "Israeli"
 },
 {
-"id": "keyterm:Speak",
+"id": "keyterm:Shield",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Kutoa Unabii"
+"preferred_label": "Ngao"
 },
 {
 "id": "realia:Craftsman",
@@ -261,11 +261,25 @@
 "preferred_label": "fundi stadi"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "Kundi"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "Mbuzi"
+},
+{
+"id": "realia:Hammer",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "nyundo"
 },
 {
 "id": "flora:Flax",
@@ -275,11 +289,11 @@
 "preferred_label": "Kitani"
 },
 {
-"id": "realia:Hammer",
+"id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "nyundo"
+"preferred_label": "Mwanzi wa kupimia"
 },
 {
 "id": "fauna:Lamb",
@@ -294,20 +308,6 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "kigao"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "Mwanzi wa kupimia"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "Kundi"
 }
 ]
 }

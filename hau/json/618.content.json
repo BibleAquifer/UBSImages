@@ -374,6 +374,13 @@
 "preferred_label": "Halitta Mai Rai Na Uku"
 },
 {
+"id": "deity:FourthLivingCreature",
+"type": "deity",
+"confidence": 0.2277,
+"match_method": "canonical",
+"preferred_label": "Halitta Mai Rai ta Huɗu"
+},
+{
 "id": "deity:SecondLivingCreature",
 "type": "deity",
 "confidence": 0.2277,
@@ -386,34 +393,6 @@
 "confidence": 0.2277,
 "match_method": "canonical",
 "preferred_label": "Halitta Mai Rai ta Farko"
-},
-{
-"id": "deity:FourthLivingCreature",
-"type": "deity",
-"confidence": 0.2277,
-"match_method": "canonical",
-"preferred_label": "Halitta Mai Rai ta Huɗu"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "Mai Tsarki"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "Rai"
-},
-{
-"id": "place:Chebar",
-"type": "place",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "Kebar"
 },
 {
 "id": "keyterm:Always",
@@ -430,6 +409,27 @@
 "preferred_label": "Lalle kuwa!"
 },
 {
+"id": "place:Chebar",
+"type": "place",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "Kebar"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "Rai"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "Mai Tsarki"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2187,
@@ -437,11 +437,32 @@
 "preferred_label": "Lilin"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Tsoro"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Ruhu"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "Fansa"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Muryar da Ba a Ga Mai Ita Ba"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -458,25 +479,11 @@
 "preferred_label": "Yin addu’a"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1596,
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.1591,
 "match_method": "canonical",
-"preferred_label": "Ruhu"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Tsoro"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Muryar da Ba a Ga Mai Ita Ba"
+"preferred_label": "Zaki"
 },
 {
 "id": "fauna:Vulture",
@@ -486,25 +493,11 @@
 "preferred_label": "Ungulu"
 },
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "Zaki"
-},
-{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "kwano"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1038,
-"match_method": "canonical",
-"preferred_label": "Dinari"
 },
 {
 "id": "realia:Balance",
@@ -521,46 +514,18 @@
 "preferred_label": "Kwata"
 },
 {
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1038,
+"match_method": "canonical",
+"preferred_label": "Dinari"
+},
+{
 "id": "flora:Barley",
 "type": "flora",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Sha’ir"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Alkama"
-},
-{
-"id": "realia:Incense",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Turare"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Molo"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Shanu"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Man zaitun"
 },
 {
 "id": "fauna:Horse",
@@ -570,6 +535,27 @@
 "preferred_label": "Doki"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Alkama"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Shanu"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Molo"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.0996,
@@ -577,11 +563,25 @@
 "preferred_label": "Littafi mai naɗewa"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Turare"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "ruwan inabi"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Man zaitun"
 }
 ]
 }

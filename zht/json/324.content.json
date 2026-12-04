@@ -160,18 +160,18 @@
 "preferred_label": "供物"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "大衛"
-},
-{
 "id": "person:Ornan",
 "type": "person",
 "confidence": 0.2562,
 "match_method": "canonical",
 "preferred_label": "阿珥楠"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "大衛"
 },
 {
 "id": "realia:WinnowingFork",
@@ -188,13 +188,6 @@
 "preferred_label": "禾場"
 },
 {
-"id": "realia:Barn",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "倉房"
-},
-{
 "id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.1963,
@@ -202,32 +195,11 @@
 "preferred_label": "車輛"
 },
 {
-"id": "place:BrookOfEgypt",
-"type": "place",
-"confidence": 0.1906,
+"id": "realia:Barn",
+"type": "realia",
+"confidence": 0.1963,
 "match_method": "canonical",
-"preferred_label": "埃及小河"
-},
-{
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "俄弗拉（瑪拿西）"
-},
-{
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "基甸"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "分受"
+"preferred_label": "倉房"
 },
 {
 "id": "group:Abiezer",
@@ -237,11 +209,25 @@
 "preferred_label": "亞比以謝族"
 },
 {
-"id": "person:Joash",
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "分受"
+},
+{
+"id": "place:BrookOfEgypt",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "埃及小河"
+},
+{
+"id": "person:Gideon",
 "type": "person",
 "confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "約阿施"
+"preferred_label": "基甸"
 },
 {
 "id": "person:Abiezer",
@@ -251,11 +237,18 @@
 "preferred_label": "亞比以謝"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1781,
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "經卷（實體）"
+"preferred_label": "約阿施"
+},
+{
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "俄弗拉（瑪拿西）"
 },
 {
 "id": "place:Euphrates",
@@ -272,11 +265,25 @@
 "preferred_label": "本分"
 },
 {
-"id": "person:Moses",
-"type": "person",
+"id": "place:Gilead",
+"type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "摩西"
+"preferred_label": "基列"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "天使"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "反叛（行動）"
 },
 {
 "id": "place:Damascus",
@@ -286,11 +293,32 @@
 "preferred_label": "大馬士革"
 },
 {
-"id": "place:Gilead",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "摩西"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "經卷（實體）"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "盼望"
+},
+{
+"id": "place:Midian",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "基列"
+"preferred_label": "米甸"
 },
 {
 "id": "keyterm:Law",
@@ -307,34 +335,6 @@
 "preferred_label": "以色列"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "盼望"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "反叛（行動）"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "天使"
-},
-{
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "米甸"
-},
-{
 "id": "flora:Cumin",
 "type": "flora",
 "confidence": 0.1306,
@@ -349,20 +349,6 @@
 "preferred_label": "黑種草"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "大麥"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "伊法"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.1181,
@@ -370,11 +356,11 @@
 "preferred_label": "杖"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "篤耨香樹"
+"preferred_label": "杖"
 },
 {
 "id": "realia:Winepress",
@@ -384,11 +370,25 @@
 "preferred_label": "壓酒池"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "杖"
+"preferred_label": "伊法"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "篤耨香樹"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "大麥"
 },
 {
 "id": "flora:OliveTree",

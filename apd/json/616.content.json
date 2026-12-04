@@ -152,25 +152,18 @@
 "preferred_label": "ملاك"
 },
 {
-"id": "deity:ThirdLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "الكائن الحي التالت"
-},
-{
-"id": "deity:SecondLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "الكائن الحي التاني"
-},
-{
 "id": "deity:FirstLivingCreature",
 "type": "deity",
 "confidence": 0.2765,
 "match_method": "canonical",
 "preferred_label": "الكائن الحي الأول"
+},
+{
+"id": "deity:ThirdLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
+"match_method": "canonical",
+"preferred_label": "الكائن الحي التالت"
 },
 {
 "id": "deity:FourthLivingCreature",
@@ -180,18 +173,11 @@
 "preferred_label": "الكائن الحي الرابع"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2529,
+"id": "deity:SecondLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
 "match_method": "canonical",
-"preferred_label": "مقدّس"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "حياة"
+"preferred_label": "الكائن الحي التاني"
 },
 {
 "id": "keyterm:Always",
@@ -208,6 +194,20 @@
 "preferred_label": "حقاً!"
 },
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "حياة"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "مقدّس"
+},
+{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1929,
@@ -215,11 +215,32 @@
 "preferred_label": "صحن غريق"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "مجد"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "روح"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "يفدي"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "صوت بدون جسد"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -236,34 +257,6 @@
 "preferred_label": "صلّى"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "روح"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "مجد"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "صوت بدون جسد"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "دينار"
-},
-{
 "id": "realia:Balance",
 "type": "realia",
 "confidence": 0.1282,
@@ -278,53 +271,11 @@
 "preferred_label": "كوارت"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "شعير"
-},
-{
-"id": "fauna:Vulture",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "نسر"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "قمح"
-},
-{
-"id": "realia:Incense",
+"id": "realia:Denarius",
 "type": "realia",
-"confidence": 0.1165,
+"confidence": 0.1282,
 "match_method": "canonical",
-"preferred_label": "بخور"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "كنارة"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "بقر"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "زيت زيتون"
+"preferred_label": "دينار"
 },
 {
 "id": "fauna:Lion",
@@ -341,6 +292,27 @@
 "preferred_label": "الحصان"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "قمح"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "بقر"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "كنارة"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
@@ -348,11 +320,39 @@
 "preferred_label": "درج"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "بخور"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "خمرة"
+},
+{
+"id": "fauna:Vulture",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "نسر"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "زيت زيتون"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "شعير"
 }
 ]
 }

@@ -218,13 +218,6 @@
 "preferred_label": "Petrus"
 },
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.2982,
-"match_method": "canonical",
-"preferred_label": "Elia"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2982,
@@ -232,11 +225,11 @@
 "preferred_label": "Yerusalem"
 },
 {
-"id": "person:David",
+"id": "person:Elijah",
 "type": "person",
 "confidence": 0.2982,
 "match_method": "canonical",
-"preferred_label": "Daud"
+"preferred_label": "Elia"
 },
 {
 "id": "place:Egypt",
@@ -251,6 +244,13 @@
 "confidence": 0.2982,
 "match_method": "canonical",
 "preferred_label": "Yesus"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2982,
+"match_method": "canonical",
+"preferred_label": "Daud"
 },
 {
 "id": "keyterm:FeastOfWeeks",
@@ -281,95 +281,11 @@
 "preferred_label": "rumah"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "sabat"
-},
-{
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "orang Israel"
-},
-{
-"id": "person:Nun",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Nun"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "terkepung"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "hari raya yang ditetapkan"
-},
-{
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "tulah"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "orang Yahudi"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Suku Yehuda"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "Yosua"
-},
-{
-"id": "person:Uriah",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Uria"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "didikan"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "kebaikan"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "persembahan"
 },
 {
 "id": "person:Judah.4",
@@ -379,11 +295,25 @@
 "preferred_label": "Yehuda"
 },
 {
-"id": "person:Ben-hadad",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Suku Yehuda"
+},
+{
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "sabat"
+},
+{
+"id": "person:Nun",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Benhadad"
+"preferred_label": "Nun"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -393,11 +323,25 @@
 "preferred_label": "tabut perjanjian"
 },
 {
-"id": "person:Jonah.2",
-"type": "person",
+"id": "keyterm:Instruction",
+"type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Yunus"
+"preferred_label": "didikan"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "hari raya yang ditetapkan"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "kebaikan"
 },
 {
 "id": "keyterm:Bless",
@@ -407,11 +351,39 @@
 "preferred_label": "memberkati"
 },
 {
-"id": "keyterm:Refuge",
+"id": "person:Jonah.2",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Yunus"
+},
+{
+"id": "keyterm:Punishment",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "tempat perlindungan"
+"preferred_label": "hukuman"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "persembahan"
+},
+{
+"id": "keyterm:Blow",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "tulah"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "terkepung"
 },
 {
 "id": "person:Joab",
@@ -421,6 +393,34 @@
 "preferred_label": "Yoab"
 },
 {
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Benhadad"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "orang Israel"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "orang Yahudi"
+},
+{
+"id": "person:Uriah",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Uria"
+},
+{
 "id": "keyterm:NewMoonFestival",
 "type": "keyterm",
 "confidence": 0.1661,
@@ -428,11 +428,18 @@
 "preferred_label": "perayaan bulan baru"
 },
 {
-"id": "keyterm:Punishment",
+"id": "keyterm:Refuge",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "hukuman"
+"preferred_label": "tempat perlindungan"
+},
+{
+"id": "flora:Myrtle",
+"type": "flora",
+"confidence": 0.1132,
+"match_method": "canonical",
+"preferred_label": "murad"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -449,53 +456,11 @@
 "preferred_label": "melon"
 },
 {
-"id": "flora:Myrtle",
-"type": "flora",
-"confidence": 0.1132,
-"match_method": "canonical",
-"preferred_label": "murad"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Tabut Perjanjian"
-},
-{
-"id": "fauna:Moth",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "ngengat"
-},
-{
-"id": "flora:DatePalm",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "pohon kurma"
-},
-{
 "id": "realia:Tabernacle",
 "type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "Kemah Suci"
-},
-{
-"id": "flora:PineTree",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "pinus Aleppo"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "tempat pemerasan anggur"
 },
 {
 "id": "flora:Vine",
@@ -505,6 +470,20 @@
 "preferred_label": "pokok anggur"
 },
 {
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "tempat pemerasan anggur"
+},
+{
+"id": "flora:PineTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "pinus Aleppo"
+},
+{
 "id": "realia:ThreshingFloor",
 "type": "realia",
 "confidence": 0.1061,
@@ -512,11 +491,18 @@
 "preferred_label": "tempat pengirikan"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:DatePalm",
 "type": "flora",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "pohon zaitun"
+"preferred_label": "pohon kurma"
+},
+{
+"id": "fauna:Moth",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "ngengat"
 },
 {
 "id": "realia:Fortification",
@@ -524,6 +510,20 @@
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "benteng pertahanan"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Tabut Perjanjian"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "pohon zaitun"
 }
 ]
 }

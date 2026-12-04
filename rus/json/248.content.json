@@ -94,18 +94,18 @@
 "preferred_label": "Давид"
 },
 {
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.39,
-"match_method": "canonical",
-"preferred_label": "ремесленник"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.39,
 "match_method": "canonical",
 "preferred_label": "дом"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.39,
+"match_method": "canonical",
+"preferred_label": "ремесленник"
 },
 {
 "id": "realia:StonePlane",
@@ -115,18 +115,18 @@
 "preferred_label": "Каменотесный скребок"
 },
 {
-"id": "person:Jude",
-"type": "person",
-"confidence": 0.3083,
-"match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
 "id": "person:Simon.3",
 "type": "person",
 "confidence": 0.3083,
 "match_method": "canonical",
 "preferred_label": "Симон"
+},
+{
+"id": "person:Jude",
+"type": "person",
+"confidence": 0.3083,
+"match_method": "canonical",
+"preferred_label": "Иуда"
 },
 {
 "id": "person:Hiram",
@@ -143,11 +143,11 @@
 "preferred_label": "Иаков"
 },
 {
-"id": "place:Ammon",
+"id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "Аммон"
+"preferred_label": "Иерусалим"
 },
 {
 "id": "place:Tyre",
@@ -157,11 +157,11 @@
 "preferred_label": "Тир"
 },
 {
-"id": "place:Jerusalem",
+"id": "place:Ammon",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "Иерусалим"
+"preferred_label": "Аммон"
 },
 {
 "id": "group:Ammon",
@@ -171,18 +171,18 @@
 "preferred_label": "Аммонитяне"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "Ангел"
-},
-{
 "id": "person:Mary",
 "type": "person",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "Мария"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "Ангел"
 },
 {
 "id": "person:Joseph.3",
@@ -199,13 +199,6 @@
 "preferred_label": "Кедр"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "ГОСПОДЬ"
-},
-{
 "id": "person:Joseph.4",
 "type": "person",
 "confidence": 0.1875,
@@ -213,32 +206,18 @@
 "preferred_label": "Иосиф"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "ГОСПОДЬ"
+},
+{
 "id": "realia:Saw",
 "type": "realia",
 "confidence": 0.1608,
 "match_method": "canonical",
 "preferred_label": "Пила"
-},
-{
-"id": "realia:Stylus.2",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "Остроконечное орудие"
-},
-{
-"id": "realia:Compass",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "Циркуль"
-},
-{
-"id": "realia:Skin",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "кожа"
 },
 {
 "id": "realia:BrickMold",
@@ -255,25 +234,25 @@
 "preferred_label": "резец"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "realia:Compass",
+"type": "realia",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "Коза"
+"preferred_label": "Циркуль"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Skin",
 "type": "realia",
-"confidence": 0.1275,
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "основание"
+"preferred_label": "кожа"
 },
 {
-"id": "realia:Axe",
+"id": "realia:Stylus.2",
 "type": "realia",
-"confidence": 0.1275,
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "топор"
+"preferred_label": "Остроконечное орудие"
 },
 {
 "id": "realia:Rod",
@@ -283,11 +262,18 @@
 "preferred_label": "Жезл"
 },
 {
-"id": "realia:HewnStone",
-"type": "realia",
+"id": "fauna:Flock",
+"type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "тесаный камень"
+"preferred_label": "Стадо"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "Коза"
 },
 {
 "id": "realia:Staff",
@@ -304,11 +290,25 @@
 "preferred_label": "Трость измерения"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Axe",
+"type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "Стадо"
+"preferred_label": "топор"
+},
+{
+"id": "realia:HewnStone",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "тесаный камень"
+},
+{
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "основание"
 }
 ]
 }

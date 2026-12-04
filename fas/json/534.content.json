@@ -135,13 +135,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4625,
-"match_method": "canonical",
-"preferred_label": "یهوه"
-},
-{
 "id": "person:Samson",
 "type": "person",
 "confidence": 0.4625,
@@ -149,11 +142,18 @@
 "preferred_label": "سامسون"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4625,
+"match_method": "canonical",
+"preferred_label": "یهوه"
+},
+{
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "فلسطینیان"
+"preferred_label": "فلسطین"
 },
 {
 "id": "keyterm:Strength",
@@ -163,11 +163,11 @@
 "preferred_label": "قدرت"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "فلسطین"
+"preferred_label": "فلسطینیان"
 },
 {
 "id": "person:Delilah",
@@ -184,11 +184,11 @@
 "preferred_label": "نخ"
 },
 {
-"id": "realia:Bow",
+"id": "realia:Rope",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "کمان"
+"preferred_label": "طناب"
 },
 {
 "id": "realia:House",
@@ -198,32 +198,11 @@
 "preferred_label": "خانه"
 },
 {
-"id": "realia:Rope",
+"id": "realia:Bow",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "طناب"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "نجات"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "در محاصره"
-},
-{
-"id": "place:Lehi",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "لحی"
+"preferred_label": "کمان"
 },
 {
 "id": "place:Jerusalem",
@@ -233,11 +212,32 @@
 "preferred_label": "اورشلیم"
 },
 {
-"id": "keyterm:Shield",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "سپر"
+"preferred_label": "نبوّت کردن"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "نجات"
+},
+{
+"id": "place:Lehi",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "لحی"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "در محاصره"
 },
 {
 "id": "person:Israel",
@@ -247,11 +247,11 @@
 "preferred_label": "اسرائیل"
 },
 {
-"id": "keyterm:Speak",
+"id": "keyterm:Shield",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "نبوّت کردن"
+"preferred_label": "سپر"
 },
 {
 "id": "realia:Craftsman",
@@ -261,11 +261,25 @@
 "preferred_label": "صنعتگر"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "گله"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "بز"
+},
+{
+"id": "realia:Hammer",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "چکش"
 },
 {
 "id": "flora:Flax",
@@ -275,11 +289,11 @@
 "preferred_label": "کتان"
 },
 {
-"id": "realia:Hammer",
+"id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "چکش"
+"preferred_label": "نی اندازه‌گیری"
 },
 {
 "id": "fauna:Lamb",
@@ -294,20 +308,6 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "سپر کوچک"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "نی اندازه‌گیری"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "گله"
 }
 ]
 }

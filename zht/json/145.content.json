@@ -199,6 +199,13 @@
 "preferred_label": "牛"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.3092,
+"match_method": "canonical",
+"preferred_label": "羊群"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.3092,
@@ -213,11 +220,11 @@
 "preferred_label": "葡萄樹"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.3092,
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "羊群"
+"preferred_label": "賜福（認可）"
 },
 {
 "id": "keyterm:Swear",
@@ -234,13 +241,6 @@
 "preferred_label": "以色列"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.2346,
-"match_method": "canonical",
-"preferred_label": "賜福（認可）"
-},
-{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1823,
@@ -248,18 +248,11 @@
 "preferred_label": "五穀"
 },
 {
-"id": "keyterm:LandFlowingOfMilkAndHoney",
-"type": "keyterm",
+"id": "place:Paran",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "流奶與蜜之地"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "供物"
+"preferred_label": "巴蘭"
 },
 {
 "id": "place:Kadesh-barnea",
@@ -269,11 +262,39 @@
 "preferred_label": "加低斯·巴尼亞"
 },
 {
-"id": "place:Paran",
-"type": "place",
+"id": "keyterm:Offering",
+"type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "巴蘭"
+"preferred_label": "供物"
+},
+{
+"id": "keyterm:LandFlowingOfMilkAndHoney",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "流奶與蜜之地"
+},
+{
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "騾子"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "膏油"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "房屋"
 },
 {
 "id": "realia:Must",
@@ -290,13 +311,6 @@
 "preferred_label": "草"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1746,
@@ -304,67 +318,11 @@
 "preferred_label": "橄欖油"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "膏油"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1746,
 "match_method": "canonical",
 "preferred_label": "橄欖樹"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "騾子"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "使…為業"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "巴比倫"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "摩西"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "趕逐奪業"
-},
-{
-"id": "person:Cain",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "該隱"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "亞倫"
 },
 {
 "id": "keyterm:Love",
@@ -381,11 +339,25 @@
 "preferred_label": "榮耀（神的同在）"
 },
 {
-"id": "keyterm:Safety",
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "亞倫"
+},
+{
+"id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "安全"
+"preferred_label": "使…為業"
+},
+{
+"id": "person:Cain",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "該隱"
 },
 {
 "id": "keyterm:Defilement",
@@ -395,11 +367,11 @@
 "preferred_label": "玷污（行為）"
 },
 {
-"id": "keyterm:Curse",
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "咒詛"
+"preferred_label": "趕逐奪業"
 },
 {
 "id": "place:Lebanon",
@@ -409,11 +381,32 @@
 "preferred_label": "黎巴嫩"
 },
 {
-"id": "flora:Bean",
-"type": "flora",
-"confidence": 0.115,
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "豆子"
+"preferred_label": "咒詛"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "摩西"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "巴比倫"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "安全"
 },
 {
 "id": "flora:Millet",
@@ -423,25 +416,18 @@
 "preferred_label": "小米"
 },
 {
+"id": "flora:Bean",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "豆子"
+},
+{
 "id": "flora:Lentil",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "紅豆"
-},
-{
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "大麥"
-},
-{
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "像"
 },
 {
 "id": "realia:Basket",
@@ -451,11 +437,25 @@
 "preferred_label": "籃子"
 },
 {
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "像"
+},
+{
 "id": "fauna:Locust",
 "type": "fauna",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "蝗蟲"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "大麥"
 }
 ]
 }

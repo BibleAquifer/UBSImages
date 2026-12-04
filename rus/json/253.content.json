@@ -88,11 +88,11 @@
 "preferred_label": "праща"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "Филистимляне"
+"preferred_label": "Филистимская земля"
 },
 {
 "id": "deity:Lord",
@@ -102,11 +102,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "Филистимская земля"
+"preferred_label": "Филистимляне"
 },
 {
 "id": "person:David",
@@ -114,20 +114,6 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "Давид"
-},
-{
-"id": "person:Uzziah",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Озия"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Глупый"
 },
 {
 "id": "place:Kir",
@@ -144,11 +130,18 @@
 "preferred_label": "слава"
 },
 {
-"id": "realia:Pouch",
-"type": "realia",
-"confidence": 0.1491,
+"id": "person:Uzziah",
+"type": "person",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Сумка"
+"preferred_label": "Озия"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Глупый"
 },
 {
 "id": "realia:Breastplate",
@@ -165,6 +158,27 @@
 "preferred_label": "Ситник"
 },
 {
+"id": "realia:Pouch",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "Сумка"
+},
+{
+"id": "realia:Rod",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Жезл"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Стадо"
+},
+{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.1309,
@@ -172,25 +186,11 @@
 "preferred_label": "Меч"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Коза"
-},
-{
-"id": "realia:CookingPot",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "Котел"
-},
-{
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "лук"
+"preferred_label": "Жертвенник скинии"
 },
 {
 "id": "realia:TempleAltar",
@@ -200,6 +200,41 @@
 "preferred_label": "Жертвенник"
 },
 {
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Коза"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Посох"
+},
+{
+"id": "realia:CookingPot",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Котел"
+},
+{
+"id": "realia:Helmet",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "шлем"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Виноградная лоза"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.1309,
@@ -207,11 +242,25 @@
 "preferred_label": "Жертвенник"
 },
 {
-"id": "realia:Spear",
+"id": "realia:Bag",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "Копье"
+"preferred_label": "сумка"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "лук"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Вино"
 },
 {
 "id": "fauna:Lamb",
@@ -228,39 +277,11 @@
 "preferred_label": "Каменный жертвенник"
 },
 {
-"id": "realia:Rod",
+"id": "realia:Spear",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "Жезл"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Жертвенник скинии"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "сумка"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Виноградная лоза"
-},
-{
-"id": "realia:Staff",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Посох"
+"preferred_label": "Копье"
 },
 {
 "id": "realia:SmallShield",
@@ -268,27 +289,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "малый щит"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Вино"
-},
-{
-"id": "realia:Helmet",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "шлем"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Стадо"
 }
 ]
 }

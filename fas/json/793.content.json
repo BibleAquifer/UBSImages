@@ -147,32 +147,11 @@
 "preferred_label": "داجون"
 },
 {
-"id": "realia:Window",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "پنجره"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "نی"
-},
-{
-"id": "realia:Reed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "نی اندازه‌گیری"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "نی اندازه‌گیری"
 },
 {
 "id": "realia:Doorpost",
@@ -182,25 +161,32 @@
 "preferred_label": "باهو"
 },
 {
+"id": "realia:Window",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "پنجره"
+},
+{
+"id": "realia:MeasuringReed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "نی اندازه‌گیری"
+},
+{
+"id": "realia:Reed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "نی اندازه‌گیری"
+},
+{
 "id": "place:Tirzah",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "ترصه"
-},
-{
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "تعیین کردن"
-},
-{
-"id": "place:Ashdod",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "اشدود"
 },
 {
 "id": "keyterm:Deceit",
@@ -210,32 +196,18 @@
 "preferred_label": "فریب"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "هدیه"
-},
-{
-"id": "person:Jeroboam",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "یربعام"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "اسرائیل"
-},
-{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "صندوق عهد"
+},
+{
+"id": "place:Ashdod",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "اشدود"
 },
 {
 "id": "keyterm:Defilement",
@@ -245,6 +217,34 @@
 "preferred_label": "نجاست"
 },
 {
+"id": "person:Jeroboam",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "یربعام"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "هدیه"
+},
+{
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "تعیین کردن"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "اسرائیل"
+},
+{
 "id": "fauna:Owl.3",
 "type": "fauna",
 "confidence": 0.1333,
@@ -252,60 +252,11 @@
 "preferred_label": "جغد"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "صندوق عهد"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "بز"
-},
-{
-"id": "realia:Capital",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "سرستون"
-},
-{
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "ذراع"
-},
-{
-"id": "realia:WritingCase",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "قلمدان"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "مذبح معبد"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "مذبح"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "مذبح سنگی"
+"preferred_label": "گله"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -315,11 +266,25 @@
 "preferred_label": "مذبح خیمهٔ عبادت"
 },
 {
-"id": "realia:Linen",
+"id": "realia:Capital",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "کتان"
+"preferred_label": "سرستون"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "مذبح معبد"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "بز"
 },
 {
 "id": "fauna:Jackdaw",
@@ -329,6 +294,13 @@
 "preferred_label": "کلاغچه"
 },
 {
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "ذراع"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.12,
@@ -336,11 +308,39 @@
 "preferred_label": "کلاغ"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Altar",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "گله"
+"preferred_label": "مذبح"
+},
+{
+"id": "realia:Linen",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "کتان"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "مذبح سنگی"
+},
+{
+"id": "realia:WritingCase",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "قلمدان"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "صندوق عهد"
 }
 ]
 }

@@ -136,18 +136,18 @@
 "preferred_label": "pelle"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3947,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
 "id": "person:Aaron",
 "type": "person",
 "confidence": 0.3947,
 "match_method": "canonical",
 "preferred_label": "Aaron"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3947,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "realia:Fork",
@@ -157,11 +157,11 @@
 "preferred_label": "fourchette"
 },
 {
-"id": "realia:CookingPot",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.2611,
 "match_method": "canonical",
-"preferred_label": "marmite"
+"preferred_label": "autel du tabernacle"
 },
 {
 "id": "realia:TempleAltar",
@@ -169,6 +169,13 @@
 "confidence": 0.2611,
 "match_method": "canonical",
 "preferred_label": "autel du Temple"
+},
+{
+"id": "realia:CookingPot",
+"type": "realia",
+"confidence": 0.2611,
+"match_method": "canonical",
+"preferred_label": "marmite"
 },
 {
 "id": "realia:Altar",
@@ -185,18 +192,11 @@
 "preferred_label": "autel de pierre"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.2611,
-"match_method": "canonical",
-"preferred_label": "autel du tabernacle"
-},
-{
-"id": "person:Moses",
-"type": "person",
+"id": "keyterm:Pure",
+"type": "keyterm",
 "confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "Moïse"
+"preferred_label": "pur"
 },
 {
 "id": "place:MostHolyPlace",
@@ -206,18 +206,11 @@
 "preferred_label": "lieu très saint"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
+"id": "person:Moses",
+"type": "person",
 "confidence": 0.2474,
 "match_method": "canonical",
-"preferred_label": "pur"
-},
-{
-"id": "realia:WickTrimmer",
-"type": "realia",
-"confidence": 0.2084,
-"match_method": "canonical",
-"preferred_label": "mouchettes"
+"preferred_label": "Moïse"
 },
 {
 "id": "realia:Bowl",
@@ -227,11 +220,18 @@
 "preferred_label": "bassin"
 },
 {
-"id": "realia:Money",
+"id": "realia:WickTrimmer",
+"type": "realia",
+"confidence": 0.2084,
+"match_method": "canonical",
+"preferred_label": "mouchettes"
+},
+{
+"id": "realia:Lampstand.2",
 "type": "realia",
 "confidence": 0.1874,
 "match_method": "canonical",
-"preferred_label": "argent"
+"preferred_label": "chandelier"
 },
 {
 "id": "realia:Rod",
@@ -255,18 +255,18 @@
 "preferred_label": "lampe"
 },
 {
-"id": "realia:Lampstand.2",
-"type": "realia",
-"confidence": 0.1874,
-"match_method": "canonical",
-"preferred_label": "chandelier"
-},
-{
 "id": "realia:TentOfMeeting",
 "type": "realia",
 "confidence": 0.1874,
 "match_method": "canonical",
 "preferred_label": "tente de la rencontre"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.1874,
+"match_method": "canonical",
+"preferred_label": "argent"
 },
 {
 "id": "person:Abihu",
@@ -283,18 +283,18 @@
 "preferred_label": "Nadab"
 },
 {
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Lévi"
+},
+{
 "id": "group:Levi",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "tribu de Lévi"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Israël"
 },
 {
 "id": "person:Korah.3",
@@ -311,11 +311,11 @@
 "preferred_label": "témoignage"
 },
 {
-"id": "person:Levi.3",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.1737,
 "match_method": "canonical",
-"preferred_label": "Lévi"
+"preferred_label": "Israël"
 },
 {
 "id": "realia:PurpleCloth",
@@ -332,18 +332,18 @@
 "preferred_label": "dugong"
 },
 {
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "huile d'onction"
+},
+{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "cuir"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1137,
-"match_method": "canonical",
-"preferred_label": "voile"
 },
 {
 "id": "realia:OliveOil",
@@ -353,11 +353,11 @@
 "preferred_label": "huile d'olive"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.1137,
 "match_method": "canonical",
-"preferred_label": "huile d'onction"
+"preferred_label": "voile"
 }
 ]
 }

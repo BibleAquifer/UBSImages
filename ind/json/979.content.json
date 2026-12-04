@@ -355,13 +355,6 @@
 "preferred_label": "pinus Aleppo"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "minyak zaitun"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.3419,
@@ -369,11 +362,11 @@
 "preferred_label": "Minyak urapan"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.3333,
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.3419,
 "match_method": "canonical",
-"preferred_label": "ara"
+"preferred_label": "minyak zaitun"
 },
 {
 "id": "flora:Grain",
@@ -381,6 +374,13 @@
 "confidence": 0.3333,
 "match_method": "canonical",
 "preferred_label": "biji-bijian"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.3333,
+"match_method": "canonical",
+"preferred_label": "ara"
 },
 {
 "id": "fauna:Mule",
@@ -397,18 +397,18 @@
 "preferred_label": "rumah"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2173,
-"match_method": "canonical",
-"preferred_label": "percaya"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.2173,
 "match_method": "canonical",
 "preferred_label": "memberitakan"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2173,
+"match_method": "canonical",
+"preferred_label": "percaya"
 },
 {
 "id": "person:Jesus.2",
@@ -425,13 +425,6 @@
 "preferred_label": "menjadi murid"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.216,
-"match_method": "canonical",
-"preferred_label": "jelai"
-},
-{
 "id": "realia:Must",
 "type": "realia",
 "confidence": 0.216,
@@ -439,18 +432,11 @@
 "preferred_label": "anggur baru"
 },
 {
-"id": "person:Baal-hanan.2",
-"type": "person",
-"confidence": 0.1625,
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.216,
 "match_method": "canonical",
-"preferred_label": "Baal-Hanan"
-},
-{
-"id": "person:Joash.8",
-"type": "person",
-"confidence": 0.1625,
-"match_method": "canonical",
-"preferred_label": "Yoas"
+"preferred_label": "jelai"
 },
 {
 "id": "keyterm:Parable",
@@ -460,11 +446,25 @@
 "preferred_label": "perumpamaan"
 },
 {
+"id": "person:Joash.8",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "Yoas"
+},
+{
 "id": "group:Gederah",
 "type": "group",
 "confidence": 0.1625,
 "match_method": "canonical",
 "preferred_label": "orang Gederi"
+},
+{
+"id": "person:Baal-hanan.2",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "Baal-Hanan"
 },
 {
 "id": "flora:Myrtle",
@@ -474,27 +474,6 @@
 "preferred_label": "murad"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "orang Filistin"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Roh Kudus"
-},
-{
-"id": "place:Gederah",
-"type": "place",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Gedera"
-},
-{
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
 "confidence": 0.1587,
@@ -502,25 +481,18 @@
 "preferred_label": "mendatangkan kehormatan dan kemuliaan bagi diri sendiri"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "mengusir"
-},
-{
-"id": "person:Hezekiah",
+"id": "person:Noah",
 "type": "person",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Hizkia"
+"preferred_label": "Nuh"
 },
 {
-"id": "keyterm:GoodNews",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Kabar Baik"
+"preferred_label": "takut"
 },
 {
 "id": "place:Jerusalem",
@@ -530,11 +502,39 @@
 "preferred_label": "Yerusalem"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Shephelah",
+"type": "place",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Israel"
+"preferred_label": "Sefela"
+},
+{
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "mengolesi"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Filistin"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Kabar Baik"
+},
+{
+"id": "place:Gederah",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Gedera"
 }
 ]
 }

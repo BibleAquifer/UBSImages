@@ -109,6 +109,13 @@
 "preferred_label": "تَقْدِمَة"
 },
 {
+"id": "person:Ornan",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "أُرْنَان"
+},
+{
 "id": "person:David",
 "type": "person",
 "confidence": 0.2818,
@@ -116,11 +123,11 @@
 "preferred_label": "داود"
 },
 {
-"id": "person:Ornan",
-"type": "person",
-"confidence": 0.2818,
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.2218,
 "match_method": "canonical",
-"preferred_label": "أُرْنَان"
+"preferred_label": "عَجَلَة"
 },
 {
 "id": "flora:Wheat",
@@ -137,11 +144,11 @@
 "preferred_label": "بَقَر"
 },
 {
-"id": "realia:Wagon",
-"type": "realia",
-"confidence": 0.2218,
+"id": "group:Abiezer",
+"type": "group",
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "عَجَلَة"
+"preferred_label": "ٱلْأَبِيعَزَرِيُّونَ"
 },
 {
 "id": "place:BrookOfEgypt",
@@ -151,32 +158,11 @@
 "preferred_label": "وادي مصر"
 },
 {
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "عَفْرَة"
-},
-{
 "id": "person:Gideon",
 "type": "person",
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "جِدْعُون"
-},
-{
-"id": "group:Abiezer",
-"type": "group",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "ٱلْأَبِيعَزَرِيُّونَ"
-},
-{
-"id": "person:Joash",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "يوآش"
 },
 {
 "id": "person:Abiezer",
@@ -186,18 +172,25 @@
 "preferred_label": "أَبِيعَزَر"
 },
 {
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "عَفْرَة"
+},
+{
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "يوآش"
+},
+{
 "id": "place:Euphrates",
 "type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "نهر الفرات"
-},
-{
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "دِمَشْقَ"
 },
 {
 "id": "place:Gilead",
@@ -207,11 +200,11 @@
 "preferred_label": "جِلْعَادُ"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
+"preferred_label": "مَلَاك"
 },
 {
 "id": "keyterm:Rebel",
@@ -221,11 +214,11 @@
 "preferred_label": "تَمَرَّدَ"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
+"id": "place:Damascus",
+"type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "مَلَاك"
+"preferred_label": "دِمَشْقَ"
 },
 {
 "id": "place:Midian",
@@ -233,6 +226,13 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "مِدْيَان"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "flora:Cumin",
@@ -249,20 +249,6 @@
 "preferred_label": "شُونِيز"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "شعير"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "إيفة"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.1309,
@@ -270,11 +256,11 @@
 "preferred_label": "قَضِيب"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "بُطْم"
+"preferred_label": "عَصَا"
 },
 {
 "id": "realia:Winepress",
@@ -284,11 +270,25 @@
 "preferred_label": "مِعْصَرَة"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "عَصَا"
+"preferred_label": "إيفة"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "بُطْم"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "شعير"
 },
 {
 "id": "flora:OliveTree",

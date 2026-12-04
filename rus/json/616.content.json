@@ -374,6 +374,13 @@
 "preferred_label": "Третье животное"
 },
 {
+"id": "deity:FourthLivingCreature",
+"type": "deity",
+"confidence": 0.2277,
+"match_method": "canonical",
+"preferred_label": "Четвертое животное"
+},
+{
 "id": "deity:SecondLivingCreature",
 "type": "deity",
 "confidence": 0.2277,
@@ -386,34 +393,6 @@
 "confidence": 0.2277,
 "match_method": "canonical",
 "preferred_label": "Первое животное"
-},
-{
-"id": "deity:FourthLivingCreature",
-"type": "deity",
-"confidence": 0.2277,
-"match_method": "canonical",
-"preferred_label": "Четвертое животное"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "святой"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "Жизнь"
-},
-{
-"id": "place:Chebar",
-"type": "place",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "Ховар"
 },
 {
 "id": "keyterm:Always",
@@ -430,6 +409,27 @@
 "preferred_label": "Истинно!"
 },
 {
+"id": "place:Chebar",
+"type": "place",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "Ховар"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "Жизнь"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "святой"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2187,
@@ -437,11 +437,32 @@
 "preferred_label": "Лён"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Страх"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Дух"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "Искупать"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Бестелесный голос"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -458,25 +479,11 @@
 "preferred_label": "молиться"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1596,
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.1591,
 "match_method": "canonical",
-"preferred_label": "Дух"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Бестелесный голос"
+"preferred_label": "Лев"
 },
 {
 "id": "fauna:Vulture",
@@ -486,25 +493,11 @@
 "preferred_label": "Гриф"
 },
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "Лев"
-},
-{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "блюдо"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1038,
-"match_method": "canonical",
-"preferred_label": "Динарий"
 },
 {
 "id": "realia:Balance",
@@ -521,46 +514,18 @@
 "preferred_label": "Хиникс"
 },
 {
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1038,
+"match_method": "canonical",
+"preferred_label": "Динарий"
+},
+{
 "id": "flora:Barley",
 "type": "flora",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Ячмень"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Пшеница"
-},
-{
-"id": "realia:Incense",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Благовония"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Лира"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Крупный рогатый скот"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Оливковое масло"
 },
 {
 "id": "fauna:Horse",
@@ -570,6 +535,27 @@
 "preferred_label": "Лошадь"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Пшеница"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Крупный рогатый скот"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Лира"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.0996,
@@ -577,11 +563,25 @@
 "preferred_label": "Свиток"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Благовония"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Вино"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Оливковое масло"
 }
 ]
 }

@@ -152,25 +152,18 @@
 "preferred_label": "Wan Enjel"
 },
 {
-"id": "deity:ThirdLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "Namba tri jerubim"
-},
-{
-"id": "deity:SecondLivingCreature",
-"type": "deity",
-"confidence": 0.2765,
-"match_method": "canonical",
-"preferred_label": "Namba Tu Jerubim"
-},
-{
 "id": "deity:FirstLivingCreature",
 "type": "deity",
 "confidence": 0.2765,
 "match_method": "canonical",
 "preferred_label": "Fas Jerubim"
+},
+{
+"id": "deity:ThirdLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
+"match_method": "canonical",
+"preferred_label": "Namba tri jerubim"
 },
 {
 "id": "deity:FourthLivingCreature",
@@ -180,18 +173,11 @@
 "preferred_label": "Namba Fo Jerubim"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2529,
+"id": "deity:SecondLivingCreature",
+"type": "deity",
+"confidence": 0.2765,
 "match_method": "canonical",
-"preferred_label": "Tabu"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "Laef"
+"preferred_label": "Namba Tu Jerubim"
 },
 {
 "id": "keyterm:Always",
@@ -208,6 +194,20 @@
 "preferred_label": "!Tru tumas!"
 },
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "Laef"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2529,
+"match_method": "canonical",
+"preferred_label": "Tabu"
+},
+{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1929,
@@ -215,11 +215,32 @@
 "preferred_label": "dis"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Glori"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "spirit"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "Pemaot"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Wan vois we i no gat bodi"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -236,34 +257,6 @@
 "preferred_label": "Prea"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "spirit"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Glori"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Wan vois we i no gat bodi"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "denarias"
-},
-{
 "id": "realia:Balance",
 "type": "realia",
 "confidence": 0.1282,
@@ -278,53 +271,11 @@
 "preferred_label": "kwat"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "bale"
-},
-{
-"id": "fauna:Vulture",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "valja"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "wit"
-},
-{
-"id": "realia:Incense",
+"id": "realia:Denarius",
 "type": "realia",
-"confidence": 0.1165,
+"confidence": 0.1282,
 "match_method": "canonical",
-"preferred_label": "insens"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "mandolin"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "buluk"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "olifoel"
+"preferred_label": "denarias"
 },
 {
 "id": "fauna:Lion",
@@ -341,6 +292,27 @@
 "preferred_label": "hos"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "wit"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "buluk"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "mandolin"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
@@ -348,11 +320,39 @@
 "preferred_label": "rol pepa"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "insens"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "waen"
+},
+{
+"id": "fauna:Vulture",
+"type": "fauna",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "valja"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "olifoel"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "bale"
 }
 ]
 }

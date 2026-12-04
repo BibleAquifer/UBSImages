@@ -258,6 +258,13 @@
 "preferred_label": "Крупный рогатый скот"
 },
 {
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.2919,
+"match_method": "canonical",
+"preferred_label": "Осквернение"
+},
+{
 "id": "place:Kidron",
 "type": "place",
 "confidence": 0.2919,
@@ -265,11 +272,11 @@
 "preferred_label": "Кедрон"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.2919,
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.2886,
 "match_method": "canonical",
-"preferred_label": "Осквернение"
+"preferred_label": "Жертвенник скинии"
 },
 {
 "id": "realia:TempleAltar",
@@ -293,25 +300,11 @@
 "preferred_label": "Каменный жертвенник"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.2886,
-"match_method": "canonical",
-"preferred_label": "Жертвенник скинии"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.2865,
 "match_method": "canonical",
 "preferred_label": "Грешить"
-},
-{
-"id": "place:Chorazin",
-"type": "place",
-"confidence": 0.2351,
-"match_method": "canonical",
-"preferred_label": "Хоразин"
 },
 {
 "id": "keyterm:Disaster",
@@ -321,81 +314,11 @@
 "preferred_label": "Бедствие"
 },
 {
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Символ"
-},
-{
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "очищать"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Моисей"
-},
-{
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Покаяться"
-},
-{
-"id": "place:Tyre",
+"id": "place:Chorazin",
 "type": "place",
-"confidence": 0.2243,
+"confidence": 0.2351,
 "match_method": "canonical",
-"preferred_label": "Тир"
-},
-{
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Фараон"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Израиль"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Способность"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "чистый"
-},
-{
-"id": "place:Bethsaida",
-"type": "place",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Вифсаида"
+"preferred_label": "Хоразин"
 },
 {
 "id": "place:Sidon",
@@ -405,18 +328,81 @@
 "preferred_label": "Сидон"
 },
 {
-"id": "place:HorseGate",
-"type": "place",
-"confidence": 0.1676,
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.2243,
 "match_method": "canonical",
-"preferred_label": "Конские ворота"
+"preferred_label": "Символ"
 },
 {
-"id": "keyterm:Supplication",
-"type": "keyterm",
-"confidence": 0.1676,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2243,
 "match_method": "canonical",
-"preferred_label": "Мольба о помиловании"
+"preferred_label": "Иерусалим"
+},
+{
+"id": "place:Bethsaida",
+"type": "place",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Вифсаида"
+},
+{
+"id": "keyterm:Cleanse.2",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "очищать"
+},
+{
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Тир"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "чистый"
+},
+{
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Покаяться"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Моисей"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Фараон"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Израиль"
 },
 {
 "id": "person:Mordecai.2",
@@ -426,11 +412,25 @@
 "preferred_label": "Мардохей"
 },
 {
+"id": "place:HorseGate",
+"type": "place",
+"confidence": 0.1676,
+"match_method": "canonical",
+"preferred_label": "Конские ворота"
+},
+{
 "id": "person:Tamar.2",
 "type": "person",
 "confidence": 0.1676,
 "match_method": "canonical",
 "preferred_label": "Фамарь"
+},
+{
+"id": "keyterm:Supplication",
+"type": "keyterm",
+"confidence": 0.1676,
+"match_method": "canonical",
+"preferred_label": "Мольба о помиловании"
 },
 {
 "id": "realia:Kiln",
@@ -447,81 +447,11 @@
 "preferred_label": "дом"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "Клясться"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "освящение"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Иудеи"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Тело"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "колено Иудино"
-},
-{
-"id": "keyterm:Delight",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Восторг"
-},
-{
-"id": "keyterm:Saying",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Притча"
-},
-{
-"id": "person:Ahaz",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Ахаз"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Приношение"
-},
-{
-"id": "place:Nineveh",
-"type": "place",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Ниневия"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Аарон"
+"preferred_label": "Ашера"
 },
 {
 "id": "person:Judah.4",
@@ -531,32 +461,11 @@
 "preferred_label": "Иуда"
 },
 {
-"id": "keyterm:Blood",
+"id": "keyterm:Consecration.2",
 "type": "keyterm",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "Кровь"
-},
-{
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Слово Господне"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Авраам"
-},
-{
-"id": "deity:Asherah",
-"type": "deity",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Ашера"
+"preferred_label": "освящение"
 },
 {
 "id": "keyterm:Ardour",
@@ -566,6 +475,13 @@
 "preferred_label": "ревность"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "колено Иудино"
+},
+{
 "id": "keyterm:Dishonor",
 "type": "keyterm",
 "confidence": 0.1622,
@@ -573,11 +489,102 @@
 "preferred_label": "Бесчестить"
 },
 {
+"id": "keyterm:Saying",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Притча"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Аарон"
+},
+{
+"id": "keyterm:Delight",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Восторг"
+},
+{
+"id": "place:Nineveh",
+"type": "place",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Ниневия"
+},
+{
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Слово Господне"
+},
+{
 "id": "person:Manasseh.2",
 "type": "person",
 "confidence": 0.1622,
 "match_method": "canonical",
 "preferred_label": "Манассия"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Кровь"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Приношение"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Авраам"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Тело"
+},
+{
+"id": "person:Ahaz",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Ахаз"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Иудеи"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Клясться"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
+"confidence": 0.1076,
+"match_method": "canonical",
+"preferred_label": "Священный столб Ашеры"
 },
 {
 "id": "fauna:Goat",
@@ -594,11 +601,39 @@
 "preferred_label": "Ситник"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Tunic.2",
 "type": "realia",
-"confidence": 0.1076,
+"confidence": 0.1022,
 "match_method": "canonical",
-"preferred_label": "Священный столб Ашеры"
+"preferred_label": "Разноцветная одежда"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "Престол"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "Стадо"
+},
+{
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "Одежда"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "Елей помазания"
 },
 {
 "id": "realia:Wool",
@@ -608,11 +643,11 @@
 "preferred_label": "Шерсть"
 },
 {
-"id": "realia:Tunic.2",
+"id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1022,
 "match_method": "canonical",
-"preferred_label": "Разноцветная одежда"
+"preferred_label": "Оливковое масло"
 },
 {
 "id": "realia:MoltenImage",
@@ -627,41 +662,6 @@
 "confidence": 0.1022,
 "match_method": "canonical",
 "preferred_label": "Теревинф"
-},
-{
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "Престол"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "Оливковое масло"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "Елей помазания"
-},
-{
-"id": "realia:Clothing",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "Одежда"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "Стадо"
 }
 ]
 }

@@ -658,18 +658,18 @@
 "preferred_label": "خيمة الاجتماع"
 },
 {
-"id": "realia:WingedCreature",
-"type": "realia",
-"confidence": 0.3173,
-"match_method": "canonical",
-"preferred_label": "كائن مجنح"
-},
-{
 "id": "realia:Tent",
 "type": "realia",
 "confidence": 0.3173,
 "match_method": "canonical",
 "preferred_label": "خيمة"
+},
+{
+"id": "realia:WingedCreature",
+"type": "realia",
+"confidence": 0.3173,
+"match_method": "canonical",
+"preferred_label": "كائن مجنح"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -693,13 +693,6 @@
 "preferred_label": "شهادة"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "مقدّس"
-},
-{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.2091,
@@ -712,6 +705,13 @@
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "يبارك"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "مقدّس"
 },
 {
 "id": "person:Miriam",
@@ -728,11 +728,11 @@
 "preferred_label": "تابوت العهد"
 },
 {
-"id": "person:Ichabod",
-"type": "person",
+"id": "keyterm:Speak",
+"type": "keyterm",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "إيخابود"
+"preferred_label": "يتنبأ"
 },
 {
 "id": "place:SinaiMount",
@@ -749,11 +749,18 @@
 "preferred_label": "وصية"
 },
 {
-"id": "keyterm:Speak",
-"type": "keyterm",
+"id": "person:Ichabod",
+"type": "person",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "يتنبأ"
+"preferred_label": "إيخابود"
+},
+{
+"id": "place:Paran",
+"type": "place",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "فاران"
 },
 {
 "id": "group:Egypt",
@@ -763,46 +770,18 @@
 "preferred_label": "المصريين"
 },
 {
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "مرض جلدي معدي"
+"preferred_label": "خوف"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:TheWay",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "تقدمة"
-},
-{
-"id": "keyterm:MiraculousSign",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "آية معجزية"
-},
-{
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "دبح"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "قوة"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "أورشليم"
+"preferred_label": "الطريق"
 },
 {
 "id": "keyterm:Love",
@@ -812,11 +791,32 @@
 "preferred_label": "محبة"
 },
 {
-"id": "place:Chebar",
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "دبح"
+},
+{
+"id": "person:Solomon",
+"type": "person",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "سليمان"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "ملاك"
+},
+{
+"id": "place:HolyPlace",
 "type": "place",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "خابور"
+"preferred_label": "القدس"
 }
 ]
 }

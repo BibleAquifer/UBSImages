@@ -101,20 +101,6 @@
 "preferred_label": "以色列"
 },
 {
-"id": "person:Amaziah",
-"type": "person",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "亚玛谢"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "犹大支派"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.275,
@@ -127,6 +113,20 @@
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "约阿施"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "犹大支派"
+},
+{
+"id": "person:Amaziah",
+"type": "person",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "亚玛谢"
 },
 {
 "id": "place:Lebanon",
@@ -150,13 +150,6 @@
 "preferred_label": "香柏树"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "西巴"
-},
-{
 "id": "place:Memphis",
 "type": "place",
 "confidence": 0.1875,
@@ -164,18 +157,18 @@
 "preferred_label": "挪弗"
 },
 {
-"id": "keyterm:Stupid",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "愚蠢"
+"preferred_label": "纯全"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Saying",
+"type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "耶和华"
+"preferred_label": "箴言"
 },
 {
 "id": "person:Zalmunna",
@@ -185,11 +178,25 @@
 "preferred_label": "撒慕拿"
 },
 {
-"id": "keyterm:Saying",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "箴言"
+"preferred_label": "耶和华"
+},
+{
+"id": "place:Succoth",
+"type": "place",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "疏割"
+},
+{
+"id": "person:Gideon",
+"type": "person",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "基甸"
 },
 {
 "id": "keyterm:Dispossess",
@@ -206,27 +213,6 @@
 "preferred_label": "埃及"
 },
 {
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "基甸"
-},
-{
-"id": "place:Succoth",
-"type": "place",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "疏割"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "纯全"
-},
-{
 "id": "person:Job",
 "type": "person",
 "confidence": 0.1875,
@@ -234,39 +220,25 @@
 "preferred_label": "约伯"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1275,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "大麦"
+"preferred_label": "愚蠢"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.1875,
 "match_method": "canonical",
-"preferred_label": "鸵鸟"
+"preferred_label": "西巴"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "豺狼"
-},
-{
-"id": "realia:Money",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "金钱"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "蒺藜"
+"preferred_label": "坑"
 },
 {
 "id": "flora:Wheat",
@@ -276,18 +248,11 @@
 "preferred_label": "小麦"
 },
 {
-"id": "flora:Lily",
-"type": "flora",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "百合花"
-},
-{
-"id": "flora:Sandalwood",
-"type": "flora",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "檀香木"
+"preferred_label": "猫头鹰"
 },
 {
 "id": "flora:Weed",
@@ -297,18 +262,53 @@
 "preferred_label": "毒麦"
 },
 {
-"id": "fauna:Owl",
+"id": "fauna:Ostrich",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "猫头鹰"
+"preferred_label": "鸵鸟"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Lily",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "百合花"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "蒺藜"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "豺狼"
+},
+{
+"id": "flora:Sandalwood",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "檀香木"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "大麦"
+},
+{
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "坑"
+"preferred_label": "金钱"
 }
 ]
 }

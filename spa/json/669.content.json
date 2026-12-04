@@ -119,13 +119,6 @@
 "preferred_label": "ciervo"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "puro"
-},
-{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.34,
@@ -133,25 +126,11 @@
 "preferred_label": "contaminación"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:Pure",
 "type": "keyterm",
-"confidence": 0.26,
+"confidence": 0.34,
 "match_method": "canonical",
-"preferred_label": "jurar"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Jehová"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Jerusalén"
+"preferred_label": "puro"
 },
 {
 "id": "keyterm:Love",
@@ -161,18 +140,32 @@
 "preferred_label": "amor"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Jerusalén"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "Jehová"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "jurar"
+},
+{
 "id": "place:BetherMountain",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "Beter"
-},
-{
-"id": "person:Asahel",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Asael"
 },
 {
 "id": "person:Abishai",
@@ -182,18 +175,25 @@
 "preferred_label": "Abisai"
 },
 {
-"id": "person:Zeruiah",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Sarvia"
-},
-{
 "id": "place:Bath-rabbim",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "Bat-rabim"
+},
+{
+"id": "person:Asahel",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Asael"
+},
+{
+"id": "person:Zeruiah",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "Sarvia"
 },
 {
 "id": "place:Heshbon",
@@ -203,20 +203,6 @@
 "preferred_label": "Hesbón"
 },
 {
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Damasco"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.18,
@@ -224,11 +210,11 @@
 "preferred_label": "bendecir"
 },
 {
-"id": "person:Joab",
-"type": "person",
+"id": "place:Damascus",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "Joab"
+"preferred_label": "Damasco"
 },
 {
 "id": "place:Lebanon",
@@ -238,25 +224,25 @@
 "preferred_label": "Líbano"
 },
 {
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Joab"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
 "id": "fauna:Ibex",
 "type": "fauna",
 "confidence": 0.1333,
 "match_method": "canonical",
 "preferred_label": "cabra montés"
-},
-{
-"id": "fauna:Oryx",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "órice"
-},
-{
-"id": "fauna:BubalHartebeest",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "búbalo común"
 },
 {
 "id": "fauna:Hartebeest",
@@ -266,6 +252,20 @@
 "preferred_label": "alcefo"
 },
 {
+"id": "fauna:BubalHartebeest",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "búbalo común"
+},
+{
+"id": "fauna:Oryx",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "órice"
+},
+{
 "id": "fauna:Addax",
 "type": "fauna",
 "confidence": 0.1333,
@@ -273,11 +273,11 @@
 "preferred_label": "adax"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
+"id": "realia:Tower",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "cabra"
+"preferred_label": "torre"
 },
 {
 "id": "realia:Trap",
@@ -287,11 +287,11 @@
 "preferred_label": "trampa"
 },
 {
-"id": "flora:BalsamTree",
-"type": "flora",
+"id": "fauna:Flock",
+"type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "balsamero"
+"preferred_label": "rebaño"
 },
 {
 "id": "realia:Window",
@@ -299,6 +299,13 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "ventana"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "cabra"
 },
 {
 "id": "fauna:Bird",
@@ -322,18 +329,11 @@
 "preferred_label": "lirio"
 },
 {
-"id": "realia:Tower",
-"type": "realia",
+"id": "flora:BalsamTree",
+"type": "flora",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "torre"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "rebaño"
+"preferred_label": "balsamero"
 }
 ]
 }

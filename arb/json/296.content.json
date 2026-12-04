@@ -175,6 +175,13 @@
 "preferred_label": "طَبِيخ"
 },
 {
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1809,
+"match_method": "canonical",
+"preferred_label": "دُهْنُ المَسْحَة"
+},
+{
 "id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1809,
@@ -182,11 +189,32 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1809,
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "دُهْنُ المَسْحَة"
+"preferred_label": "مَعْمُودِيَّة"
+},
+{
+"id": "place:Shiloh",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "شِيلُوه"
+},
+{
+"id": "keyterm:Lot",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "قرعة"
+},
+{
+"id": "keyterm:Saying",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "مَثَل"
 },
 {
 "id": "keyterm:Woe",
@@ -196,11 +224,60 @@
 "preferred_label": "وَيْل"
 },
 {
-"id": "keyterm:Baptism",
+"id": "keyterm:WordOfTheLord",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "مَعْمُودِيَّة"
+"preferred_label": "كَلِمَةُ ٱلرَّبِّ"
+},
+{
+"id": "place:Gilgal.3",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "الجلجال"
+},
+{
+"id": "person:Elisha",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "أَلِيشَع"
+},
+{
+"id": "person:Gideon",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "جِدْعُون"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "تَقْدِمَة"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
+},
+{
+"id": "keyterm:PleasingOdor",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "رائحة رضا"
+},
+{
+"id": "keyterm:Passover",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "فِصْح"
 },
 {
 "id": "group:Israel",
@@ -217,81 +294,11 @@
 "preferred_label": "غبي"
 },
 {
-"id": "place:Shiloh",
-"type": "place",
-"confidence": 0.1705,
+"id": "flora:Colocynth",
+"type": "flora",
+"confidence": 0.1195,
 "match_method": "canonical",
-"preferred_label": "شِيلُوه"
-},
-{
-"id": "keyterm:Saying",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "مَثَل"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "تَقْدِمَة"
-},
-{
-"id": "person:Elisha",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "أَلِيشَع"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "مِصْر"
-},
-{
-"id": "place:Gilgal.3",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "الجلجال"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "رائحة رضا"
-},
-{
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "كَلِمَةُ ٱلرَّبِّ"
-},
-{
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "جِدْعُون"
-},
-{
-"id": "keyterm:Lot",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "قرعة"
-},
-{
-"id": "keyterm:Passover",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "فِصْح"
+"preferred_label": "حَنْظَل"
 },
 {
 "id": "realia:Griddle",
@@ -301,39 +308,11 @@
 "preferred_label": "صاج"
 },
 {
-"id": "flora:Colocynth",
-"type": "flora",
-"confidence": 0.1195,
-"match_method": "canonical",
-"preferred_label": "حَنْظَل"
-},
-{
 "id": "flora:Ivy",
 "type": "flora",
 "confidence": 0.1195,
 "match_method": "canonical",
 "preferred_label": "لَبْلَاب"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "مَاعِز"
-},
-{
-"id": "realia:Fork",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "مِنْشَال"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "إيفة"
 },
 {
 "id": "realia:UnleavenedBread",
@@ -343,11 +322,74 @@
 "preferred_label": "فَطِير"
 },
 {
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "سَلَّة"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "قطيع"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "مَاعِز"
+},
+{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "سَرِير"
+},
+{
+"id": "fauna:Kid",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "جَدْي"
+},
+{
+"id": "realia:Fork",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "مِنْشَال"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "كَرْمَة"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "بَيْت"
+},
+{
+"id": "realia:Hand-mill",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "رحى يدوية"
+},
+{
+"id": "realia:Ephah",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "إيفة"
 },
 {
 "id": "flora:Brier",
@@ -362,48 +404,6 @@
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "بُطْم"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "بَيْت"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "كَرْمَة"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "سَلَّة"
-},
-{
-"id": "realia:Hand-mill",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "رحى يدوية"
-},
-{
-"id": "fauna:Kid",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "جَدْي"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "قطيع"
 }
 ]
 }

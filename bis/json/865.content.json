@@ -296,11 +296,11 @@
 "preferred_label": "kiubit"
 },
 {
-"id": "realia:ArkOfTheCovenant",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.3498,
 "match_method": "canonical",
-"preferred_label": "Bokis blong Kontrak"
+"preferred_label": "Olta blong Haos Tapolen"
 },
 {
 "id": "realia:TempleAltar",
@@ -310,11 +310,11 @@
 "preferred_label": "Olta"
 },
 {
-"id": "realia:TabernacleAltar",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
 "confidence": 0.3498,
 "match_method": "canonical",
-"preferred_label": "Olta blong Haos Tapolen"
+"preferred_label": "Bokis blong Kontrak"
 },
 {
 "id": "realia:Altar",
@@ -380,13 +380,6 @@
 "preferred_label": "sikao"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.1668,
-"match_method": "canonical",
-"preferred_label": "kaliko we i gat kala"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.1668,
@@ -394,11 +387,11 @@
 "preferred_label": "leta"
 },
 {
-"id": "person:Bezalel",
-"type": "person",
-"confidence": 0.1659,
+"id": "realia:DyedCloth",
+"type": "realia",
+"confidence": 0.1668,
 "match_method": "canonical",
-"preferred_label": "Bejalehel"
+"preferred_label": "kaliko we i gat kala"
 },
 {
 "id": "keyterm:DailyLife",
@@ -408,11 +401,11 @@
 "preferred_label": "Evride laef"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.162,
+"id": "person:Bezalel",
+"type": "person",
+"confidence": 0.1659,
 "match_method": "canonical",
-"preferred_label": "fig"
+"preferred_label": "Bejalehel"
 },
 {
 "id": "realia:Cloak",
@@ -422,13 +415,6 @@
 "preferred_label": "longfala klos blong werem antap"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.162,
-"match_method": "canonical",
-"preferred_label": "smol sipsip"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.162,
@@ -436,18 +422,18 @@
 "preferred_label": "rop blong grep"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.161,
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "ol man Jiu"
+"preferred_label": "fig"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.161,
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "HAE GOD"
+"preferred_label": "smol sipsip"
 },
 {
 "id": "keyterm:Always",
@@ -457,11 +443,11 @@
 "preferred_label": "oltaem"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "Save"
+"preferred_label": "HAE GOD"
 },
 {
 "id": "person:Jesus.2",
@@ -471,11 +457,18 @@
 "preferred_label": "Jisas"
 },
 {
-"id": "flora:Laurustinus",
-"type": "flora",
-"confidence": 0.1059,
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "lorostinus"
+"preferred_label": "Save"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "ol man Jiu"
 },
 {
 "id": "flora:Juniper",
@@ -492,32 +485,18 @@
 "preferred_label": "pepol kaliko"
 },
 {
-"id": "realia:Screen",
-"type": "realia",
-"confidence": 0.101,
+"id": "flora:Laurustinus",
+"type": "flora",
+"confidence": 0.1059,
 "match_method": "canonical",
-"preferred_label": "kaliko blong blokem doa"
+"preferred_label": "lorostinus"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:Myrtle",
 "type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "Oliftri"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "sida"
-},
-{
-"id": "realia:Tablet",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "flat ston blong raet"
+"preferred_label": "metel"
 },
 {
 "id": "flora:Reed",
@@ -527,6 +506,20 @@
 "preferred_label": "waelken"
 },
 {
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "sida"
+},
+{
+"id": "realia:Screen",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "kaliko blong blokem doa"
+},
+{
 "id": "flora:PineTree",
 "type": "flora",
 "confidence": 0.101,
@@ -534,25 +527,11 @@
 "preferred_label": "Alepo paen"
 },
 {
-"id": "realia:HornsOfAltar",
+"id": "realia:Tablet",
 "type": "realia",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "ol hon blong olta"
-},
-{
-"id": "flora:Fir",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "paentri"
-},
-{
-"id": "flora:Myrtle",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "metel"
+"preferred_label": "flat ston blong raet"
 },
 {
 "id": "flora:JuniperTree",
@@ -567,6 +546,27 @@
 "confidence": 0.101,
 "match_method": "canonical",
 "preferred_label": "saepras"
+},
+{
+"id": "realia:HornsOfAltar",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "ol hon blong olta"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "Oliftri"
+},
+{
+"id": "flora:Fir",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "paentri"
 }
 ]
 }

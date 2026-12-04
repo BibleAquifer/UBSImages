@@ -221,25 +221,18 @@
 "preferred_label": "UBANGIJI"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2322,
-"match_method": "canonical",
-"preferred_label": "Gida"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.2322,
-"match_method": "canonical",
-"preferred_label": "Man zaitun"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.2322,
 "match_method": "canonical",
 "preferred_label": "Man shafawa"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2322,
+"match_method": "canonical",
+"preferred_label": "Gida"
 },
 {
 "id": "realia:Wine",
@@ -249,6 +242,13 @@
 "preferred_label": "ruwan inabi"
 },
 {
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.2322,
+"match_method": "canonical",
+"preferred_label": "Man zaitun"
+},
+{
 "id": "person:Melzar",
 "type": "person",
 "confidence": 0.1703,
@@ -256,18 +256,53 @@
 "preferred_label": "mai gadi"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:RegardAsForbidden",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Rantsuwa"
+"preferred_label": "Ɗauka a Haramce"
 },
 {
-"id": "keyterm:Believe",
+"id": "place:Sidon",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Sidon"
+},
+{
+"id": "group:Tyre",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Mutanen Taya"
+},
+{
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Gaskata"
+"preferred_label": "Ƙauna"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Yahuda"
+},
+{
+"id": "person:Pharaoh.4",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Fir’auna"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Urushalima"
 },
 {
 "id": "person:GenericOfficial",
@@ -284,18 +319,32 @@
 "preferred_label": "Ƙabilar Yahuda"
 },
 {
-"id": "person:Pharaoh.4",
-"type": "person",
+"id": "place:Tyre",
+"type": "place",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Fir’auna"
+"preferred_label": "Taya"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Mai Tsarki"
+"preferred_label": "Cikakke"
+},
+{
+"id": "place:Joppa",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Yaffa"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Shawara"
 },
 {
 "id": "keyterm:Intention",
@@ -305,11 +354,32 @@
 "preferred_label": "Niyya"
 },
 {
-"id": "place:Joppa",
-"type": "place",
+"id": "keyterm:LoyalPerson",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Yaffa"
+"preferred_label": "Mai aminci"
+},
+{
+"id": "keyterm:Forbidden",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Haramtacce"
+},
+{
+"id": "person:Cyrus",
+"type": "person",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Sairus"
+},
+{
+"id": "keyterm:Foreskin",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Fatar kaciya"
 },
 {
 "id": "person:Daniel.3",
@@ -333,39 +403,11 @@
 "preferred_label": "Hadaya"
 },
 {
-"id": "place:Tyre",
-"type": "place",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Taya"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Urushalima"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Yahuda"
-},
-{
-"id": "place:Persia",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Farisa"
-},
-{
-"id": "group:Tyre",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Mutanen Taya"
+"preferred_label": "Gaskata"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -375,74 +417,11 @@
 "preferred_label": "Samun ganewa sosai"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Ƙauna"
-},
-{
-"id": "person:Cyrus",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Sairus"
-},
-{
-"id": "keyterm:LoyalPerson",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Mai aminci"
-},
-{
-"id": "group:Sidon",
-"type": "group",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Sidoniyawa"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Cikakke"
-},
-{
-"id": "place:Sidon",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Sidon"
-},
-{
-"id": "keyterm:Forbidden",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Haramtacce"
-},
-{
-"id": "keyterm:Foreskin",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Fatar kaciya"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Shawara"
-},
-{
-"id": "keyterm:RegardAsForbidden",
-"type": "keyterm",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Ɗauka a Haramce"
+"preferred_label": "Mai Tsarki"
 },
 {
 "id": "place:Lebanon",
@@ -452,130 +431,32 @@
 "preferred_label": "Lebanon"
 },
 {
+"id": "group:Sidon",
+"type": "group",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Sidoniyawa"
+},
+{
+"id": "place:Persia",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Farisa"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Rantsuwa"
+},
+{
 "id": "fauna:GiantCroccodile",
 "type": "fauna",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "Dodon ruwa"
-},
-{
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Mai sana’a"
-},
-{
-"id": "fauna:Dragon",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Dodanniya"
-},
-{
-"id": "flora:OliveTree",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Itacen zaitun"
-},
-{
-"id": "realia:Stew",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Fate"
-},
-{
-"id": "realia:Must",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Sabon ruwan inabi"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Al’ul"
-},
-{
-"id": "realia:Shekel",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "shekel"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Kuɗi"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Hatsi"
-},
-{
-"id": "realia:Dragnet",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Babban taru"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Ciyawa"
-},
-{
-"id": "realia:Siege-works",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Ginin ƙawanya"
-},
-{
-"id": "realia:CastingNet",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Ragar kamun kifi"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Kura"
-},
-{
-"id": "realia:Net",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Tarko"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Shanu"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Kwando"
 },
 {
 "id": "realia:Pit",
@@ -585,11 +466,32 @@
 "preferred_label": "Rami"
 },
 {
-"id": "realia:Fortification",
+"id": "realia:CastingNet",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "katangar kāriya"
+"preferred_label": "Ragar kamun kifi"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Kwando"
+},
+{
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Hatsi"
+},
+{
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Al’ul"
 },
 {
 "id": "realia:SiegeTower",
@@ -597,6 +499,104 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "Hasumiyar ƙawanya"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Shanu"
+},
+{
+"id": "realia:Net",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Tarko"
+},
+{
+"id": "realia:Must",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Sabon ruwan inabi"
+},
+{
+"id": "realia:Siege-works",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Ginin ƙawanya"
+},
+{
+"id": "realia:Shekel",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "shekel"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Ciyawa"
+},
+{
+"id": "fauna:Dragon",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Dodanniya"
+},
+{
+"id": "realia:Stew",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Fate"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Kura"
+},
+{
+"id": "realia:Dragnet",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Babban taru"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Mai sana’a"
+},
+{
+"id": "realia:Fortification",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "katangar kāriya"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Kuɗi"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Itacen zaitun"
 }
 ]
 }

@@ -221,11 +221,11 @@
 "preferred_label": "نهر الفرات"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.236,
 "match_method": "canonical",
-"preferred_label": "فرعون"
+"preferred_label": "نهر الأردن"
 },
 {
 "id": "place:Edom",
@@ -235,11 +235,11 @@
 "preferred_label": "أدوم"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "person:Pharaoh.6",
+"type": "person",
 "confidence": 0.236,
 "match_method": "canonical",
-"preferred_label": "نهر الأردن"
+"preferred_label": "فرعون"
 },
 {
 "id": "place:SeirMount",
@@ -247,6 +247,13 @@
 "confidence": 0.176,
 "match_method": "canonical",
 "preferred_label": "جبل سعير"
+},
+{
+"id": "place:GreatSea",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "البحر الأبيض المتوسط"
 },
 {
 "id": "place:Shur",
@@ -263,39 +270,11 @@
 "preferred_label": "بحر مصر"
 },
 {
-"id": "place:GreatSea",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "البحر الأبيض المتوسط"
-},
-{
-"id": "place:Ezion-geber",
+"id": "place:Amalek",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "عصيون جابر"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "الفلسطينيين"
-},
-{
-"id": "place:Ham.2",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "حام"
-},
-{
-"id": "group:Amalek",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "عمالقة"
+"preferred_label": "عماليق"
 },
 {
 "id": "group:Egypt",
@@ -305,39 +284,11 @@
 "preferred_label": "المصريين"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "موسى"
-},
-{
-"id": "group:Canaan",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "الكنعانيين"
-},
-{
-"id": "person:Sihon",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "سيحون"
-},
-{
-"id": "keyterm:Proscribe.2",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "مخصص للدمار"
-},
-{
-"id": "place:HorMount",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "جبل هور"
+"preferred_label": "خوف"
 },
 {
 "id": "place:Elim",
@@ -347,6 +298,13 @@
 "preferred_label": "إيليم"
 },
 {
+"id": "group:Canaan",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "الكنعانيين"
+},
+{
 "id": "person:Og",
 "type": "person",
 "confidence": 0.168,
@@ -354,32 +312,25 @@
 "preferred_label": "عوج"
 },
 {
-"id": "keyterm:HaveInsight",
+"id": "keyterm:Proscribe.2",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "عنده بصيرة"
+"preferred_label": "مخصص للدمار"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "خوف"
+"preferred_label": "سليمان"
 },
 {
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "أموريين"
-},
-{
-"id": "place:Sin",
+"id": "place:HorMount",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "برية سين"
+"preferred_label": "جبل هور"
 },
 {
 "id": "place:Philistine",
@@ -389,18 +340,18 @@
 "preferred_label": "فلسطين"
 },
 {
+"id": "place:Kadesh-barnea",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "قادش برنيع"
+},
+{
 "id": "place:Canaan",
 "type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
 "preferred_label": "كنعان"
-},
-{
-"id": "place:Amalek",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "عماليق"
 },
 {
 "id": "place:Elath",
@@ -410,6 +361,34 @@
 "preferred_label": "إيلة"
 },
 {
+"id": "place:Sin",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "برية سين"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "أموريين"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "عنده بصيرة"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "الفلسطينيين"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.168,
@@ -417,18 +396,46 @@
 "preferred_label": "يتمرّد"
 },
 {
-"id": "place:Kadesh-barnea",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "قادش برنيع"
-},
-{
-"id": "person:Solomon",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "سليمان"
+"preferred_label": "موسى"
+},
+{
+"id": "person:Sihon",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "سيحون"
+},
+{
+"id": "place:Ezion-geber",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "عصيون جابر"
+},
+{
+"id": "group:Amalek",
+"type": "group",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "عمالقة"
+},
+{
+"id": "place:Ham.2",
+"type": "place",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "حام"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.108,
+"match_method": "canonical",
+"preferred_label": "الحصان"
 },
 {
 "id": "realia:Ship",
@@ -443,13 +450,6 @@
 "confidence": 0.108,
 "match_method": "canonical",
 "preferred_label": "جراد"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.108,
-"match_method": "canonical",
-"preferred_label": "الحصان"
 }
 ]
 }

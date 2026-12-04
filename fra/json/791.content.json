@@ -144,6 +144,13 @@
 "preferred_label": "lance"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.325,
+"match_method": "canonical",
+"preferred_label": "Juda"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.325,
@@ -151,11 +158,11 @@
 "preferred_label": "tribu de Juda"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Solomon",
 "type": "person",
-"confidence": 0.325,
+"confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Juda"
+"preferred_label": "Salomon"
 },
 {
 "id": "person:Benjamin",
@@ -172,13 +179,6 @@
 "preferred_label": "tribu de Benjamin"
 },
 {
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Salomon"
-},
-{
 "id": "realia:Arrow",
 "type": "realia",
 "confidence": 0.2011,
@@ -191,6 +191,13 @@
 "confidence": 0.1861,
 "match_method": "canonical",
 "preferred_label": "Éliab"
+},
+{
+"id": "person:Obadiah.6",
+"type": "person",
+"confidence": 0.1861,
+"match_method": "canonical",
+"preferred_label": "Abdias"
 },
 {
 "id": "keyterm:SeekfindRefuge",
@@ -207,88 +214,11 @@
 "preferred_label": "Ézer"
 },
 {
-"id": "person:Obadiah.6",
-"type": "person",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "Abdias"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Philistins"
-},
-{
-"id": "place:Dan",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Dan"
-},
-{
-"id": "person:Amaziah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Amatsia"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
 "id": "group:Dan",
 "type": "group",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "tribu de Dan"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
-"id": "keyterm:Arrow",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "flèche"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Israël"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Philistie"
-},
-{
-"id": "person:Simeon.5",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Siméon"
 },
 {
 "id": "keyterm:Truth",
@@ -305,18 +235,81 @@
 "preferred_label": "tribu de Siméon"
 },
 {
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Philistie"
+},
+{
+"id": "place:Dan",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Dan"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Éternel"
+},
+{
+"id": "person:Simeon.5",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Siméon"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Philistins"
+},
+{
+"id": "person:Amaziah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Amatsia"
+},
+{
+"id": "keyterm:Arrow",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "flèche"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Israël"
+},
+{
 "id": "realia:PointOfSpear",
 "type": "realia",
 "confidence": 0.1261,
 "match_method": "canonical",
 "preferred_label": "fer de lance"
-},
-{
-"id": "realia:Weapons",
-"type": "realia",
-"confidence": 0.1261,
-"match_method": "canonical",
-"preferred_label": "armes"
 },
 {
 "id": "realia:WeaversBeam",
@@ -326,11 +319,74 @@
 "preferred_label": "ensouple de tisserand"
 },
 {
+"id": "realia:Weapons",
+"type": "realia",
+"confidence": 0.1261,
+"match_method": "canonical",
+"preferred_label": "armes"
+},
+{
+"id": "realia:SiegeRamp",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "rampe de siège"
+},
+{
+"id": "realia:Tower",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "tour"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "cheval"
+},
+{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "épée"
+},
+{
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "char"
+},
+{
+"id": "realia:Harpoon",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "harpon"
+},
+{
+"id": "realia:Helmet",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "casque"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "char"
+},
+{
+"id": "realia:Siege-works",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "ouvrages de siège"
 },
 {
 "id": "realia:Shekel",
@@ -352,62 +408,6 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "arc"
-},
-{
-"id": "realia:Siege-works",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "ouvrages de siège"
-},
-{
-"id": "realia:SiegeRamp",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "rampe de siège"
-},
-{
-"id": "realia:Tower",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "tour"
-},
-{
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "char"
-},
-{
-"id": "realia:Helmet",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "casque"
-},
-{
-"id": "realia:Wagon",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "char"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "cheval"
-},
-{
-"id": "realia:Harpoon",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "harpon"
 }
 ]
 }

@@ -158,11 +158,11 @@
 "preferred_label": "Osisi vaịnị"
 },
 {
-"id": "keyterm:CleanOut",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "Ihicha kpamkpam"
+"preferred_label": "Solomọn"
 },
 {
 "id": "place:Jerusalem",
@@ -172,18 +172,18 @@
 "preferred_label": "Jerusalem"
 },
 {
+"id": "keyterm:CleanOut",
+"type": "keyterm",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "Ihicha kpamkpam"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.25,
 "match_method": "canonical",
 "preferred_label": "Gọzie"
-},
-{
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "Solomọn"
 },
 {
 "id": "place:Lebanon",
@@ -228,6 +228,13 @@
 "preferred_label": "Osisi oliv"
 },
 {
+"id": "place:Hamath",
+"type": "place",
+"confidence": 0.1861,
+"match_method": "canonical",
+"preferred_label": "Hamat"
+},
+{
 "id": "place:Ijon",
 "type": "place",
 "confidence": 0.1861,
@@ -249,13 +256,6 @@
 "preferred_label": "Tadmọ"
 },
 {
-"id": "place:Baalath.2",
-"type": "place",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "Baalat"
-},
-{
 "id": "place:Abel-beth-maacah",
 "type": "place",
 "confidence": 0.1861,
@@ -263,18 +263,39 @@
 "preferred_label": "Ebel-Bet-Maaka"
 },
 {
-"id": "place:Hamath",
+"id": "place:Baalath.2",
 "type": "place",
 "confidence": 0.1861,
 "match_method": "canonical",
-"preferred_label": "Hamat"
+"preferred_label": "Baalat"
 },
 {
-"id": "place:Dan",
-"type": "place",
+"id": "group:Dan",
+"type": "group",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Dan"
+"preferred_label": "ebo Dan"
+},
+{
+"id": "person:Asa",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Asa"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Juda"
+},
+{
+"id": "group:Naphtali",
+"type": "group",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Ebo Naftalị"
 },
 {
 "id": "group:Judah",
@@ -291,18 +312,11 @@
 "preferred_label": "Rameses"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "place:Dan",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "Eluigwe"
-},
-{
-"id": "group:Dan",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "ebo Dan"
+"preferred_label": "Dan"
 },
 {
 "id": "person:Jehoshaphat.3",
@@ -312,53 +326,11 @@
 "preferred_label": "Jehoshafat"
 },
 {
-"id": "person:Naphtali",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Naftalị"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Izrel"
-},
-{
-"id": "person:Ben-hadad",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Ben-Hadad"
-},
-{
 "id": "keyterm:Heavenly",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "Nke eluigwe"
-},
-{
-"id": "person:Asa",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Asa"
-},
-{
-"id": "group:Naphtali",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "Ebo Naftalị"
 },
 {
 "id": "person:Pharaoh.5",
@@ -368,18 +340,39 @@
 "preferred_label": "Fero"
 },
 {
+"id": "person:Naphtali",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Naftalị"
+},
+{
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Ben-Hadad"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Izrel"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "Eluigwe"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1261,
 "match_method": "canonical",
 "preferred_label": "Ụlọ anụmanụ"
-},
-{
-"id": "realia:Storeroom",
-"type": "realia",
-"confidence": 0.1261,
-"match_method": "canonical",
-"preferred_label": "ụlọakụ"
 },
 {
 "id": "fauna:Bird",
@@ -389,6 +382,13 @@
 "preferred_label": "Nnụnụ"
 },
 {
+"id": "realia:Storeroom",
+"type": "realia",
+"confidence": 0.1261,
+"match_method": "canonical",
+"preferred_label": "ụlọakụ"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.1261,
@@ -396,81 +396,11 @@
 "preferred_label": "ugolọma"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "balị"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Ewu"
-},
-{
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "fiig"
-},
-{
-"id": "flora:Pomegranate",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "pomegranet"
-},
-{
 "id": "fauna:Rooster",
 "type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "Oke ọkụkọ"
-},
-{
-"id": "flora:Coriander",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "kọrianda"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Ebe ịzọcha mmanya"
-},
-{
-"id": "flora:Weed",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Ahịhịa ọjọọ"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "ehi"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Mmanụ oliv"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "Mmanụ otite"
 },
 {
 "id": "fauna:Mule",
@@ -485,6 +415,76 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "Ìgwè atụrụ"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Ewu"
+},
+{
+"id": "flora:Coriander",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "kọrianda"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "ehi"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Mmanụ otite"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Ebe ịzọcha mmanya"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "fiig"
+},
+{
+"id": "flora:Weed",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Ahịhịa ọjọọ"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "Mmanụ oliv"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "balị"
+},
+{
+"id": "flora:Pomegranate",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "pomegranet"
 }
 ]
 }

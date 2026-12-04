@@ -174,18 +174,18 @@
 "preferred_label": "करूब"
 },
 {
-"id": "flora:DatePalm",
-"type": "flora",
-"confidence": 0.3183,
-"match_method": "canonical",
-"preferred_label": "खजूर का पेड़"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.3183,
 "match_method": "canonical",
 "preferred_label": "घर"
+},
+{
+"id": "flora:DatePalm",
+"type": "flora",
+"confidence": 0.3183,
+"match_method": "canonical",
+"preferred_label": "खजूर का पेड़"
 },
 {
 "id": "deity:Lord",
@@ -195,18 +195,18 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2391,
-"match_method": "canonical",
-"preferred_label": "पवित्र"
-},
-{
 "id": "keyterm:Pure",
 "type": "keyterm",
 "confidence": 0.2391,
 "match_method": "canonical",
 "preferred_label": "शुद्ध"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2391,
+"match_method": "canonical",
+"preferred_label": "पवित्र"
 },
 {
 "id": "realia:Plate",
@@ -216,11 +216,11 @@
 "preferred_label": "टीका"
 },
 {
-"id": "realia:EmbroideredCloth",
+"id": "realia:PurpleCloth",
 "type": "realia",
 "confidence": 0.1791,
 "match_method": "canonical",
-"preferred_label": "कढ़ाईदार कपड़ा"
+"preferred_label": "बैंगनी वस्त्र"
 },
 {
 "id": "realia:Linen",
@@ -230,11 +230,11 @@
 "preferred_label": "सनी का कपड़ा"
 },
 {
-"id": "realia:PurpleCloth",
+"id": "realia:EmbroideredCloth",
 "type": "realia",
 "confidence": 0.1791,
 "match_method": "canonical",
-"preferred_label": "बैंगनी वस्त्र"
+"preferred_label": "कढ़ाईदार कपड़ा"
 },
 {
 "id": "person:Ahisamach",
@@ -251,39 +251,11 @@
 "preferred_label": "ओहोलीआब"
 },
 {
-"id": "person:Hiram.2",
-"type": "person",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "हीराम"
-},
-{
-"id": "place:Dan",
-"type": "place",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "दान"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
-},
-{
 "id": "group:Dan",
 "type": "group",
 "confidence": 0.1696,
 "match_method": "canonical",
 "preferred_label": "दान का गोत्र"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "बल"
 },
 {
 "id": "person:Judah.4",
@@ -293,13 +265,6 @@
 "preferred_label": "यहूदा"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "योग्यता"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.1696,
@@ -307,18 +272,11 @@
 "preferred_label": "जलन"
 },
 {
-"id": "keyterm:Understanding",
-"type": "keyterm",
+"id": "group:Judah",
+"type": "group",
 "confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "समझ"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1696,
-"match_method": "canonical",
-"preferred_label": "पाप करना"
+"preferred_label": "यहूदा का गोत्र"
 },
 {
 "id": "person:Joshua.5",
@@ -328,11 +286,46 @@
 "preferred_label": "यहोशू"
 },
 {
-"id": "realia:Crown",
-"type": "realia",
-"confidence": 0.1183,
+"id": "place:Dan",
+"type": "place",
+"confidence": 0.1696,
 "match_method": "canonical",
-"preferred_label": "राजमुकुट"
+"preferred_label": "दान"
+},
+{
+"id": "person:Hiram.2",
+"type": "person",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "हीराम"
+},
+{
+"id": "keyterm:Strength",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "बल"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "योग्यता"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "पाप करना"
+},
+{
+"id": "keyterm:Understanding",
+"type": "keyterm",
+"confidence": 0.1696,
+"match_method": "canonical",
+"preferred_label": "समझ"
 },
 {
 "id": "flora:BottleGourd",
@@ -342,81 +335,18 @@
 "preferred_label": "लौकी"
 },
 {
+"id": "realia:Crown",
+"type": "realia",
+"confidence": 0.1183,
+"match_method": "canonical",
+"preferred_label": "राजमुकुट"
+},
+{
 "id": "realia:Stylus",
 "type": "realia",
 "confidence": 0.1183,
 "match_method": "canonical",
 "preferred_label": "लोहे की टाँकी"
-},
-{
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "हाथ"
-},
-{
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "देवदार"
-},
-{
-"id": "realia:Tablet",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "तख्ती"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "मन्दिर की वेदी"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "वेदी"
-},
-{
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "दहलीज़"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "पत्थर की वेदी"
-},
-{
-"id": "flora:PineTree",
-"type": "flora",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "अलेप्पो पाइन"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "निवास की वेदी"
-},
-{
-"id": "realia:HornsOfAltar",
-"type": "realia",
-"confidence": 0.1096,
-"match_method": "canonical",
-"preferred_label": "वेदी के सींग"
 },
 {
 "id": "fauna:Lion",
@@ -426,11 +356,81 @@
 "preferred_label": "सिंह"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "निवास की वेदी"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "मन्दिर की वेदी"
+},
+{
+"id": "flora:Cedar",
+"type": "flora",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "देवदार"
+},
+{
 "id": "realia:Beam",
 "type": "realia",
 "confidence": 0.1096,
 "match_method": "canonical",
 "preferred_label": "धरन"
+},
+{
+"id": "realia:Doorstep",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "दहलीज़"
+},
+{
+"id": "flora:PineTree",
+"type": "flora",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "अलेप्पो पाइन"
+},
+{
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "हाथ"
+},
+{
+"id": "realia:Tablet",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "तख्ती"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "वेदी"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "पत्थर की वेदी"
+},
+{
+"id": "realia:HornsOfAltar",
+"type": "realia",
+"confidence": 0.1096,
+"match_method": "canonical",
+"preferred_label": "वेदी के सींग"
 },
 {
 "id": "flora:OliveTree",

@@ -154,18 +154,18 @@
 "preferred_label": "هدیه"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "داوود"
-},
-{
 "id": "person:Ornan",
 "type": "person",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "ارونه"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "داوود"
 },
 {
 "id": "realia:WinnowingFork",
@@ -182,13 +182,6 @@
 "preferred_label": "خرمنگاه"
 },
 {
-"id": "realia:Barn",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "انبار غله"
-},
-{
 "id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.2,
@@ -196,32 +189,11 @@
 "preferred_label": "ارابه"
 },
 {
-"id": "place:BrookOfEgypt",
-"type": "place",
-"confidence": 0.1933,
+"id": "realia:Barn",
+"type": "realia",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "نهر مصر"
-},
-{
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "عفره"
-},
-{
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "جدعون"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "شریک شدن"
+"preferred_label": "انبار غله"
 },
 {
 "id": "group:Abiezer",
@@ -231,11 +203,25 @@
 "preferred_label": "ابیعزری‌ها"
 },
 {
-"id": "person:Joash",
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "شریک شدن"
+},
+{
+"id": "place:BrookOfEgypt",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "نهر مصر"
+},
+{
+"id": "person:Gideon",
 "type": "person",
 "confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "یوآش"
+"preferred_label": "جدعون"
 },
 {
 "id": "person:Abiezer",
@@ -245,11 +231,18 @@
 "preferred_label": "ابیعزر"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.18,
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "کتاب آسمانی"
+"preferred_label": "یوآش"
+},
+{
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "عفره"
 },
 {
 "id": "place:Euphrates",
@@ -266,11 +259,39 @@
 "preferred_label": "موظف"
 },
 {
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "یک فرشته"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "موسی"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "کتاب آسمانی"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "امید"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "مدیان"
 },
 {
 "id": "keyterm:Law",
@@ -287,27 +308,6 @@
 "preferred_label": "اسرائیل"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "امید"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "یک فرشته"
-},
-{
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "مدیان"
-},
-{
 "id": "flora:Cumin",
 "type": "flora",
 "confidence": 0.1333,
@@ -322,20 +322,6 @@
 "preferred_label": "سیاه‌دانه"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "جو"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "ایفه"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.12,
@@ -343,11 +329,11 @@
 "preferred_label": "عصا"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "سقز"
+"preferred_label": "عصا"
 },
 {
 "id": "realia:Winepress",
@@ -357,11 +343,25 @@
 "preferred_label": "چرخشت"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "عصا"
+"preferred_label": "ایفه"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "سقز"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "جو"
 },
 {
 "id": "flora:OliveTree",

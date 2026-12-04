@@ -167,13 +167,6 @@
 "preferred_label": "Deved"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "ol man Filistia"
-},
-{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.2562,
@@ -181,11 +174,25 @@
 "preferred_label": "Filistia"
 },
 {
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "ol man Filistia"
+},
+{
 "id": "realia:Cymbals",
 "type": "realia",
 "confidence": 0.2088,
 "match_method": "canonical",
 "preferred_label": "simbol"
+},
+{
+"id": "place:Gibeath-elohim",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Gibeat-elohim"
 },
 {
 "id": "person:Miriam",
@@ -202,11 +209,11 @@
 "preferred_label": "Lafet blong Niumun"
 },
 {
-"id": "place:Gibeath-elohim",
+"id": "place:Mizpah.2",
 "type": "place",
-"confidence": 0.1906,
+"confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Gibeat-elohim"
+"preferred_label": "Mispa"
 },
 {
 "id": "person:Saul.2",
@@ -216,18 +223,11 @@
 "preferred_label": "Sol"
 },
 {
-"id": "place:Gibeah.2",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Gibea"
-},
-{
-"id": "keyterm:Offering",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Presen"
+"preferred_label": "toktok olsem profet"
 },
 {
 "id": "person:Aaron",
@@ -237,6 +237,13 @@
 "preferred_label": "Eron"
 },
 {
+"id": "place:Gibeah.2",
+"type": "place",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Gibea"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.1781,
@@ -244,25 +251,18 @@
 "preferred_label": "Blesem"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Presen"
+},
+{
 "id": "person:Jephthah",
 "type": "person",
 "confidence": 0.1781,
 "match_method": "canonical",
 "preferred_label": "Jeftaha"
-},
-{
-"id": "place:Mizpah.2",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Mispa"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "toktok olsem profet"
 },
 {
 "id": "realia:Shaker",
@@ -279,25 +279,39 @@
 "preferred_label": "saepras"
 },
 {
-"id": "flora:Pine",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "ston paen"
-},
-{
-"id": "realia:Trumpet",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "trampet"
-},
-{
 "id": "flora:Juniper",
 "type": "flora",
 "confidence": 0.1181,
 "match_method": "canonical",
 "preferred_label": "junipa blong Gris"
+},
+{
+"id": "flora:Fir",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "paentri"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "hae ples blong mekem wosip"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "rop blong grep"
+},
+{
+"id": "flora:Pine",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "ston paen"
 },
 {
 "id": "realia:House",
@@ -314,32 +328,18 @@
 "preferred_label": "junipa blong Fonisia"
 },
 {
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "hae ples blong mekem wosip"
-},
-{
-"id": "flora:Fir",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "paentri"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "rop blong grep"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
 "preferred_label": "waen"
+},
+{
+"id": "realia:Trumpet",
+"type": "realia",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "trampet"
 },
 {
 "id": "realia:RamsHorn",

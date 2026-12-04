@@ -341,6 +341,13 @@
 "preferred_label": "Belén"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.34,
+"match_method": "canonical",
+"preferred_label": "rebaño"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.34,
@@ -353,13 +360,6 @@
 "confidence": 0.34,
 "match_method": "canonical",
 "preferred_label": "obligar a servir"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "rebaño"
 },
 {
 "id": "person:Benjamin",
@@ -404,6 +404,13 @@
 "preferred_label": "Ramá"
 },
 {
+"id": "realia:HouseholdIdols",
+"type": "realia",
+"confidence": 0.1644,
+"match_method": "canonical",
+"preferred_label": "ídolos domésticos"
+},
+{
 "id": "place:Zelzah",
 "type": "place",
 "confidence": 0.1644,
@@ -418,109 +425,11 @@
 "preferred_label": "mandrágora"
 },
 {
-"id": "realia:HouseholdIdols",
-"type": "realia",
-"confidence": 0.1644,
-"match_method": "canonical",
-"preferred_label": "ídolos domésticos"
-},
-{
 "id": "place:Paddan-aram",
 "type": "place",
 "confidence": 0.1644,
 "match_method": "canonical",
 "preferred_label": "Padán-aram"
-},
-{
-"id": "keyterm:Encourage",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "animar"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "paz"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "dejar en herencia"
-},
-{
-"id": "keyterm:Deceit",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "engaño"
-},
-{
-"id": "person:Esau",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Esaú"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Betel"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "rogar"
-},
-{
-"id": "person:Rebekah",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Rebeca"
-},
-{
-"id": "group:GenericElders",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "ancianos"
-},
-{
-"id": "keyterm:Zealous",
-"type": "keyterm",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "tener celos"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Canaán"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "tribu de Benjamín"
-},
-{
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.16,
-"match_method": "canonical",
-"preferred_label": "Rubén"
 },
 {
 "id": "realia:Tent",
@@ -530,11 +439,95 @@
 "preferred_label": "tienda"
 },
 {
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1,
+"id": "person:Esau",
+"type": "person",
+"confidence": 0.16,
 "match_method": "canonical",
-"preferred_label": "camello"
+"preferred_label": "Esaú"
+},
+{
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Rubén"
+},
+{
+"id": "keyterm:Deceit",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "engaño"
+},
+{
+"id": "group:GenericElders",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "ancianos"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "rogar"
+},
+{
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Canaán"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "dejar en herencia"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "paz"
+},
+{
+"id": "person:Rebekah",
+"type": "person",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Rebeca"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "Betel"
+},
+{
+"id": "keyterm:Zealous",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "tener celos"
+},
+{
+"id": "keyterm:Encourage",
+"type": "keyterm",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "animar"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.16,
+"match_method": "canonical",
+"preferred_label": "tribu de Benjamín"
 },
 {
 "id": "flora:Wheat",
@@ -544,11 +537,18 @@
 "preferred_label": "trigo"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Camel",
 "type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "cordero"
+"preferred_label": "camello"
+},
+{
+"id": "realia:ToSaddle",
+"type": "realia",
+"confidence": 0.1,
+"match_method": "canonical",
+"preferred_label": "ensillar"
 },
 {
 "id": "fauna:Donkey",
@@ -558,11 +558,11 @@
 "preferred_label": "asno"
 },
 {
-"id": "realia:ToSaddle",
-"type": "realia",
+"id": "fauna:Lamb",
+"type": "fauna",
 "confidence": 0.1,
 "match_method": "canonical",
-"preferred_label": "ensillar"
+"preferred_label": "cordero"
 }
 ]
 }

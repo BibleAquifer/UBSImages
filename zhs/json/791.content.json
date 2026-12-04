@@ -144,6 +144,13 @@
 "preferred_label": "矛"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.325,
+"match_method": "canonical",
+"preferred_label": "犹大"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.325,
@@ -151,11 +158,11 @@
 "preferred_label": "犹大支派"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Solomon",
 "type": "person",
-"confidence": 0.325,
+"confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "犹大"
+"preferred_label": "所罗门"
 },
 {
 "id": "person:Benjamin",
@@ -172,13 +179,6 @@
 "preferred_label": "便雅悯支派"
 },
 {
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "所罗门"
-},
-{
 "id": "realia:Arrow",
 "type": "realia",
 "confidence": 0.2011,
@@ -191,6 +191,13 @@
 "confidence": 0.1861,
 "match_method": "canonical",
 "preferred_label": "以利押"
+},
+{
+"id": "person:Obadiah.6",
+"type": "person",
+"confidence": 0.1861,
+"match_method": "canonical",
+"preferred_label": "俄巴底亚"
 },
 {
 "id": "keyterm:SeekfindRefuge",
@@ -207,88 +214,11 @@
 "preferred_label": "以薛"
 },
 {
-"id": "person:Obadiah.6",
-"type": "person",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "俄巴底亚"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "非利士人"
-},
-{
-"id": "place:Dan",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "但"
-},
-{
-"id": "person:Amaziah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "亚玛谢"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "相信"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "耶和华"
-},
-{
 "id": "group:Dan",
 "type": "group",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "但支派"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "大卫"
-},
-{
-"id": "keyterm:Arrow",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "箭"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "非利士"
-},
-{
-"id": "person:Simeon.5",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "西缅"
 },
 {
 "id": "keyterm:Truth",
@@ -305,18 +235,81 @@
 "preferred_label": "西缅支派"
 },
 {
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "非利士"
+},
+{
+"id": "place:Dan",
+"type": "place",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "但"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "耶和华"
+},
+{
+"id": "person:Simeon.5",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "西缅"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "相信"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "非利士人"
+},
+{
+"id": "person:Amaziah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "亚玛谢"
+},
+{
+"id": "keyterm:Arrow",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "箭"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "大卫"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
 "id": "realia:PointOfSpear",
 "type": "realia",
 "confidence": 0.1261,
 "match_method": "canonical",
 "preferred_label": "矛头"
-},
-{
-"id": "realia:Weapons",
-"type": "realia",
-"confidence": 0.1261,
-"match_method": "canonical",
-"preferred_label": "兵器"
 },
 {
 "id": "realia:WeaversBeam",
@@ -326,11 +319,74 @@
 "preferred_label": "织布机轴"
 },
 {
+"id": "realia:Weapons",
+"type": "realia",
+"confidence": 0.1261,
+"match_method": "canonical",
+"preferred_label": "兵器"
+},
+{
+"id": "realia:SiegeRamp",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "攻城土垒"
+},
+{
+"id": "realia:Tower",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "瞭望楼"
+},
+{
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "马"
+},
+{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "剑"
+},
+{
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "车辆"
+},
+{
+"id": "realia:Harpoon",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "鱼叉"
+},
+{
+"id": "realia:Helmet",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "头盔"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "战车"
+},
+{
+"id": "realia:Siege-works",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "围城工事"
 },
 {
 "id": "realia:Shekel",
@@ -352,62 +408,6 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "弓"
-},
-{
-"id": "realia:Siege-works",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "围城工事"
-},
-{
-"id": "realia:SiegeRamp",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "攻城土垒"
-},
-{
-"id": "realia:Tower",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "瞭望楼"
-},
-{
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "战车"
-},
-{
-"id": "realia:Helmet",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "头盔"
-},
-{
-"id": "realia:Wagon",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "车辆"
-},
-{
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "马"
-},
-{
-"id": "realia:Harpoon",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "鱼叉"
 }
 ]
 }

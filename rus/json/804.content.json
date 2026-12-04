@@ -218,13 +218,6 @@
 "preferred_label": "Пётр"
 },
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.2982,
-"match_method": "canonical",
-"preferred_label": "Илия"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2982,
@@ -232,11 +225,11 @@
 "preferred_label": "Иерусалим"
 },
 {
-"id": "person:David",
+"id": "person:Elijah",
 "type": "person",
 "confidence": 0.2982,
 "match_method": "canonical",
-"preferred_label": "Давид"
+"preferred_label": "Илия"
 },
 {
 "id": "place:Egypt",
@@ -251,6 +244,13 @@
 "confidence": 0.2982,
 "match_method": "canonical",
 "preferred_label": "Иисус"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2982,
+"match_method": "canonical",
+"preferred_label": "Давид"
 },
 {
 "id": "keyterm:FeastOfWeeks",
@@ -281,95 +281,11 @@
 "preferred_label": "дом"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Суббота"
-},
-{
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Израильтяне"
-},
-{
-"id": "person:Nun",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Навин"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "В осаде"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "установленный праздник"
-},
-{
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Язва"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Иудеи"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "колено Иудино"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "Иисус"
-},
-{
-"id": "person:Uriah",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Урия"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Наставление"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Милость"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "Приношение"
 },
 {
 "id": "person:Judah.4",
@@ -379,11 +295,25 @@
 "preferred_label": "Иуда"
 },
 {
-"id": "person:Ben-hadad",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "колено Иудино"
+},
+{
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Суббота"
+},
+{
+"id": "person:Nun",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Венадад"
+"preferred_label": "Навин"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -393,11 +323,25 @@
 "preferred_label": "Ковчег завета"
 },
 {
-"id": "person:Jonah.2",
-"type": "person",
+"id": "keyterm:Instruction",
+"type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Иона"
+"preferred_label": "Наставление"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "установленный праздник"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Милость"
 },
 {
 "id": "keyterm:Bless",
@@ -407,11 +351,39 @@
 "preferred_label": "Благословлять"
 },
 {
-"id": "keyterm:Refuge",
+"id": "person:Jonah.2",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Иона"
+},
+{
+"id": "keyterm:Punishment",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Прибежище"
+"preferred_label": "Наказание"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Приношение"
+},
+{
+"id": "keyterm:Blow",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Язва"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "В осаде"
 },
 {
 "id": "person:Joab",
@@ -421,6 +393,34 @@
 "preferred_label": "Иоав"
 },
 {
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Венадад"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Израильтяне"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Иудеи"
+},
+{
+"id": "person:Uriah",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "Урия"
+},
+{
 "id": "keyterm:NewMoonFestival",
 "type": "keyterm",
 "confidence": 0.1661,
@@ -428,11 +428,18 @@
 "preferred_label": "новомесячие"
 },
 {
-"id": "keyterm:Punishment",
+"id": "keyterm:Refuge",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "Наказание"
+"preferred_label": "Прибежище"
+},
+{
+"id": "flora:Myrtle",
+"type": "flora",
+"confidence": 0.1132,
+"match_method": "canonical",
+"preferred_label": "Мирт"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -449,53 +456,11 @@
 "preferred_label": "Дыня"
 },
 {
-"id": "flora:Myrtle",
-"type": "flora",
-"confidence": 0.1132,
-"match_method": "canonical",
-"preferred_label": "Мирт"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Ковчег Завета"
-},
-{
-"id": "fauna:Moth",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Моль"
-},
-{
-"id": "flora:DatePalm",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Финиковая пальма"
-},
-{
 "id": "realia:Tabernacle",
 "type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "Скиния"
-},
-{
-"id": "flora:PineTree",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Алеппская сосна"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "Точило"
 },
 {
 "id": "flora:Vine",
@@ -505,6 +470,20 @@
 "preferred_label": "Виноградная лоза"
 },
 {
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Точило"
+},
+{
+"id": "flora:PineTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Алеппская сосна"
+},
+{
 "id": "realia:ThreshingFloor",
 "type": "realia",
 "confidence": 0.1061,
@@ -512,11 +491,18 @@
 "preferred_label": "Гумно"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:DatePalm",
 "type": "flora",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "Масличное дерево"
+"preferred_label": "Финиковая пальма"
+},
+{
+"id": "fauna:Moth",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Моль"
 },
 {
 "id": "realia:Fortification",
@@ -524,6 +510,20 @@
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "укрепление"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Ковчег Завета"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "Масличное дерево"
 }
 ]
 }

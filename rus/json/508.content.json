@@ -226,11 +226,11 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2265,
 "match_method": "canonical",
-"preferred_label": "святой"
+"preferred_label": "вовеки"
 },
 {
 "id": "place:Ai",
@@ -240,13 +240,6 @@
 "preferred_label": "Гай"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2265,
-"match_method": "canonical",
-"preferred_label": "Израиль"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.2265,
@@ -254,11 +247,11 @@
 "preferred_label": "слава"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.2265,
 "match_method": "canonical",
-"preferred_label": "вовеки"
+"preferred_label": "святой"
 },
 {
 "id": "keyterm:Ability",
@@ -266,6 +259,13 @@
 "confidence": 0.2265,
 "match_method": "canonical",
 "preferred_label": "Способность"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2265,
+"match_method": "canonical",
+"preferred_label": "Израиль"
 },
 {
 "id": "deity:Angel",
@@ -289,109 +289,11 @@
 "preferred_label": "печь для обжига"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Спасение"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Имя"
-},
-{
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Символ"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1632,
 "match_method": "canonical",
 "preferred_label": "Иисус"
-},
-{
-"id": "keyterm:Abyss",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Бездна"
-},
-{
-"id": "place:SinaiMount",
-"type": "place",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "гора Синай"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Небо"
-},
-{
-"id": "person:Benjamin",
-"type": "person",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Вениамин"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "молиться"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Блуд"
-},
-{
-"id": "keyterm:Foolish",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Глупый"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Кровь"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Филистимская земля"
-},
-{
-"id": "keyterm:Lot",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Жребий"
 },
 {
 "id": "keyterm:BowDown",
@@ -401,11 +303,74 @@
 "preferred_label": "Поклоняться"
 },
 {
-"id": "group:Benjamin",
-"type": "group",
+"id": "keyterm:Example",
+"type": "keyterm",
 "confidence": 0.1632,
 "match_method": "canonical",
-"preferred_label": "Колено Вениамина"
+"preferred_label": "Символ"
+},
+{
+"id": "keyterm:Foolish",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Глупый"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Иерусалим"
+},
+{
+"id": "keyterm:Lot",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Жребий"
+},
+{
+"id": "place:SinaiMount",
+"type": "place",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "гора Синай"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Филистимская земля"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Спасение"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Кровь"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Вениамин"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Блуд"
 },
 {
 "id": "keyterm:Authority.2",
@@ -415,11 +380,39 @@
 "preferred_label": "Власть"
 },
 {
-"id": "realia:Incense",
-"type": "realia",
-"confidence": 0.1091,
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1632,
 "match_method": "canonical",
-"preferred_label": "Благовония"
+"preferred_label": "Имя"
+},
+{
+"id": "keyterm:Abyss",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Бездна"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "молиться"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Колено Вениамина"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Небо"
 },
 {
 "id": "fauna:Mosquito",
@@ -429,74 +422,11 @@
 "preferred_label": "Комар"
 },
 {
-"id": "realia:Image",
+"id": "realia:Incense",
 "type": "realia",
-"confidence": 0.1032,
+"confidence": 0.1091,
 "match_method": "canonical",
-"preferred_label": "Изображение"
-},
-{
-"id": "flora:Frankincense",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Ладан"
-},
-{
-"id": "fauna:Scorpion",
-"type": "fauna",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Скорпион"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Трава"
-},
-{
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Порог"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Смирна"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "дом"
-},
-{
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Храм"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Виноградная лоза"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Гумно"
+"preferred_label": "Благовония"
 },
 {
 "id": "fauna:Lion",
@@ -506,11 +436,11 @@
 "preferred_label": "Лев"
 },
 {
-"id": "fauna:Locust",
-"type": "fauna",
+"id": "flora:Frankincense",
+"type": "flora",
 "confidence": 0.1032,
 "match_method": "canonical",
-"preferred_label": "Саранча"
+"preferred_label": "Ладан"
 },
 {
 "id": "fauna:Horse",
@@ -520,11 +450,81 @@
 "preferred_label": "Лошадь"
 },
 {
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Изображение"
+},
+{
+"id": "fauna:Scorpion",
+"type": "fauna",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Скорпион"
+},
+{
+"id": "realia:Doorstep",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Порог"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Виноградная лоза"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "дом"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Трава"
+},
+{
+"id": "realia:ThreshingFloor",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Гумно"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1032,
 "match_method": "canonical",
 "preferred_label": "Вино"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Храм"
+},
+{
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Смирна"
+},
+{
+"id": "fauna:Locust",
+"type": "fauna",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Саранча"
 }
 ]
 }

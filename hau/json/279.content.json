@@ -332,6 +332,13 @@
 "preferred_label": "Kamu"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.357,
+"match_method": "canonical",
+"preferred_label": "Bagaden Tabanakul"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.357,
@@ -351,13 +358,6 @@
 "confidence": 0.357,
 "match_method": "canonical",
 "preferred_label": "Bagaden dutse"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.357,
-"match_method": "canonical",
-"preferred_label": "Bagaden Tabanakul"
 },
 {
 "id": "realia:Tent",
@@ -381,13 +381,6 @@
 "preferred_label": "Musa"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.3379,
-"match_method": "canonical",
-"preferred_label": "Akwatin Alkawari"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.3379,
@@ -395,11 +388,11 @@
 "preferred_label": "Igiya"
 },
 {
-"id": "realia:Covering",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
-"confidence": 0.2826,
+"confidence": 0.3379,
 "match_method": "canonical",
-"preferred_label": "Abin rufe"
+"preferred_label": "Akwatin Alkawari"
 },
 {
 "id": "realia:EmbroideredCloth",
@@ -407,6 +400,13 @@
 "confidence": 0.2826,
 "match_method": "canonical",
 "preferred_label": "Tufafi mai ado"
+},
+{
+"id": "realia:Covering",
+"type": "realia",
+"confidence": 0.2826,
+"match_method": "canonical",
+"preferred_label": "Abin rufe"
 },
 {
 "id": "keyterm:Witness.2",
@@ -423,18 +423,18 @@
 "preferred_label": "Mazari"
 },
 {
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.2783,
+"match_method": "canonical",
+"preferred_label": "Tufafin shunayya"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
 "preferred_label": "Lilin"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.2783,
-"match_method": "canonical",
-"preferred_label": "Labule"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -444,21 +444,21 @@
 "preferred_label": "Tentin Sujada"
 },
 {
-"id": "realia:PurpleCloth",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
-"preferred_label": "Tufafin shunayya"
+"preferred_label": "Labule"
 },
 {
-"id": "realia:Peg",
+"id": "realia:Peg.2",
 "type": "realia",
 "confidence": 0.2187,
 "match_method": "canonical",
 "preferred_label": "Turke"
 },
 {
-"id": "realia:Peg.2",
+"id": "realia:Peg",
 "type": "realia",
 "confidence": 0.2187,
 "match_method": "canonical",
@@ -479,6 +479,27 @@
 "preferred_label": "Merari"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Tursasa Bauta"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Haruna"
+},
+{
+"id": "person:Gershon",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Gershon"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1596,
@@ -491,27 +512,6 @@
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "Mai Tsarki"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Haruna"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Tursasa Bauta"
-},
-{
-"id": "person:Gershon",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Gershon"
 },
 {
 "id": "fauna:Dugong",
@@ -528,18 +528,18 @@
 "preferred_label": "Rami"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "Man zaitun"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "Man shafawa"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1591,
+"match_method": "canonical",
+"preferred_label": "Man zaitun"
 },
 {
 "id": "realia:GoatHairStrips",
@@ -549,18 +549,25 @@
 "preferred_label": "Labulen gashin akuya"
 },
 {
-"id": "realia:CoverLid",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Murfin kafara"
-},
-{
 "id": "realia:LinenStrips",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Zannuwan lilin"
+},
+{
+"id": "realia:Lampstand.2",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Wurin ajiye fitila"
+},
+{
+"id": "realia:CoverLid",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Murfin kafara"
 },
 {
 "id": "fauna:Lamb",
@@ -570,13 +577,6 @@
 "preferred_label": "Ɗan rago"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Tufar rini"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.0996,
@@ -584,11 +584,11 @@
 "preferred_label": "Fata"
 },
 {
-"id": "realia:Lampstand.2",
+"id": "realia:DyedCloth",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
-"preferred_label": "Wurin ajiye fitila"
+"preferred_label": "Tufar rini"
 }
 ]
 }

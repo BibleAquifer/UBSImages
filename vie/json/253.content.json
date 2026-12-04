@@ -88,11 +88,11 @@
 "preferred_label": "Ná ném đá"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "người Phi-li-tin"
+"preferred_label": "Phi-li-tin"
 },
 {
 "id": "deity:Lord",
@@ -102,11 +102,11 @@
 "preferred_label": "CHÚA"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "Phi-li-tin"
+"preferred_label": "người Phi-li-tin"
 },
 {
 "id": "person:David",
@@ -114,20 +114,6 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "Đa-vít"
-},
-{
-"id": "person:Uzziah",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Ô-xia"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Khờ dại"
 },
 {
 "id": "place:Kir",
@@ -144,11 +130,18 @@
 "preferred_label": "Vinh quang"
 },
 {
-"id": "realia:Pouch",
-"type": "realia",
-"confidence": 0.1491,
+"id": "person:Uzziah",
+"type": "person",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "túi nhỏ"
+"preferred_label": "Ô-xia"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Khờ dại"
 },
 {
 "id": "realia:Breastplate",
@@ -165,6 +158,27 @@
 "preferred_label": "cây cói"
 },
 {
+"id": "realia:Pouch",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "túi nhỏ"
+},
+{
+"id": "realia:Rod",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Cây gậy"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Bầy"
+},
+{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.1309,
@@ -172,25 +186,11 @@
 "preferred_label": "gươm"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "dê"
-},
-{
-"id": "realia:CookingPot",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "nồi nấu"
-},
-{
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "cung"
+"preferred_label": "bàn thờ Đền Tạm"
 },
 {
 "id": "realia:TempleAltar",
@@ -200,6 +200,41 @@
 "preferred_label": "Bàn thờ đền thờ"
 },
 {
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "dê"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Gậy"
+},
+{
+"id": "realia:CookingPot",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "nồi nấu"
+},
+{
+"id": "realia:Helmet",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "mũ giáp"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "cây nho"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.1309,
@@ -207,11 +242,25 @@
 "preferred_label": "bàn thờ"
 },
 {
-"id": "realia:Spear",
+"id": "realia:Bag",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "Giáo"
+"preferred_label": "Túi"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "cung"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Rượu nho"
 },
 {
 "id": "fauna:Lamb",
@@ -228,39 +277,11 @@
 "preferred_label": "Bàn thờ đá"
 },
 {
-"id": "realia:Rod",
+"id": "realia:Spear",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "Cây gậy"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "bàn thờ Đền Tạm"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Túi"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "cây nho"
-},
-{
-"id": "realia:Staff",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Gậy"
+"preferred_label": "Giáo"
 },
 {
 "id": "realia:SmallShield",
@@ -268,27 +289,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "Khiên nhỏ"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Rượu nho"
-},
-{
-"id": "realia:Helmet",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "mũ giáp"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Bầy"
 }
 ]
 }

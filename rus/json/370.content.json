@@ -242,18 +242,18 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2963,
-"match_method": "canonical",
-"preferred_label": "дом"
-},
-{
 "id": "realia:Staff",
 "type": "realia",
 "confidence": 0.2963,
 "match_method": "canonical",
 "preferred_label": "Посох"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2963,
+"match_method": "canonical",
+"preferred_label": "дом"
 },
 {
 "id": "realia:MeasuringRod",
@@ -277,18 +277,18 @@
 "preferred_label": "локоть"
 },
 {
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.2281,
+"match_method": "canonical",
+"preferred_label": "Поклоняться"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
 "preferred_label": "Иоанн"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2281,
-"match_method": "canonical",
-"preferred_label": "Израиль"
 },
 {
 "id": "keyterm:LeanOn",
@@ -298,11 +298,11 @@
 "preferred_label": "Упование"
 },
 {
-"id": "keyterm:BowDown",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
-"preferred_label": "Поклоняться"
+"preferred_label": "Израиль"
 },
 {
 "id": "realia:SourWine",
@@ -312,11 +312,11 @@
 "preferred_label": "уксус"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Doorstep",
 "type": "realia",
 "confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "основание"
+"preferred_label": "Порог"
 },
 {
 "id": "flora:Grass",
@@ -326,13 +326,6 @@
 "preferred_label": "Трава"
 },
 {
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1681,
-"match_method": "canonical",
-"preferred_label": "Порог"
-},
-{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1681,
@@ -340,11 +333,11 @@
 "preferred_label": "Храм"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1641,
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "Суд"
+"preferred_label": "основание"
 },
 {
 "id": "place:Euphrates",
@@ -354,25 +347,11 @@
 "preferred_label": "Евфрат"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Иудеи"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Илия"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Нил"
+"preferred_label": "Ашера"
 },
 {
 "id": "keyterm:Truth",
@@ -382,6 +361,20 @@
 "preferred_label": "Истина"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Нил"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Суд"
+},
+{
 "id": "place:Cush.2",
 "type": "place",
 "confidence": 0.1641,
@@ -389,18 +382,11 @@
 "preferred_label": "Куш"
 },
 {
-"id": "deity:Asherah",
-"type": "deity",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Ашера"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Ангел"
+"preferred_label": "Илия"
 },
 {
 "id": "person:Jesus.2",
@@ -410,11 +396,18 @@
 "preferred_label": "Иисус"
 },
 {
-"id": "flora:Cattails",
-"type": "flora",
-"confidence": 0.1103,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Рогоз"
+"preferred_label": "Иудеи"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Ангел"
 },
 {
 "id": "realia:Crown.2",
@@ -424,32 +417,11 @@
 "preferred_label": "венец"
 },
 {
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "Терновник"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "корона"
-},
-{
-"id": "realia:Pen",
-"type": "realia",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "Трость для письма"
-},
-{
-"id": "flora:LotusPlants",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "Лотосовое дерево"
 },
 {
 "id": "realia:Ink",
@@ -466,11 +438,39 @@
 "preferred_label": "Акация"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
+"id": "flora:LotusPlants",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "Лотосовое дерево"
+},
+{
+"id": "flora:Cattails",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "Рогоз"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "Терновник"
+},
+{
+"id": "realia:Pen",
+"type": "realia",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "Трость для письма"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "Шакал"
+"preferred_label": "Священный столб Ашеры"
 },
 {
 "id": "realia:Thread",
@@ -480,11 +480,18 @@
 "preferred_label": "Нить"
 },
 {
-"id": "realia:Room",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "Комната"
+"preferred_label": "Дереза"
+},
+{
+"id": "flora:Papyrus",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "Папирус"
 },
 {
 "id": "realia:Lamp",
@@ -508,18 +515,18 @@
 "preferred_label": "Лён"
 },
 {
-"id": "flora:Papyrus",
-"type": "flora",
+"id": "fauna:Jackal",
+"type": "fauna",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "Папирус"
+"preferred_label": "Шакал"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Room",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "Священный столб Ашеры"
+"preferred_label": "Комната"
 },
 {
 "id": "realia:CityWall",
@@ -527,13 +534,6 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "городская стена"
-},
-{
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "Дереза"
 }
 ]
 }

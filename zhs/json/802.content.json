@@ -158,11 +158,11 @@
 "preferred_label": "葡萄树"
 },
 {
-"id": "keyterm:CleanOut",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "彻底清除"
+"preferred_label": "所罗门"
 },
 {
 "id": "place:Jerusalem",
@@ -172,18 +172,18 @@
 "preferred_label": "耶路撒冷"
 },
 {
+"id": "keyterm:CleanOut",
+"type": "keyterm",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "彻底清除"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.25,
 "match_method": "canonical",
 "preferred_label": "赐福（嘉许）"
-},
-{
-"id": "person:Solomon",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "所罗门"
 },
 {
 "id": "place:Lebanon",
@@ -228,6 +228,13 @@
 "preferred_label": "橄榄树"
 },
 {
+"id": "place:Hamath",
+"type": "place",
+"confidence": 0.1861,
+"match_method": "canonical",
+"preferred_label": "哈马"
+},
+{
 "id": "place:Ijon",
 "type": "place",
 "confidence": 0.1861,
@@ -249,13 +256,6 @@
 "preferred_label": "达莫"
 },
 {
-"id": "place:Baalath.2",
-"type": "place",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "巴拉"
-},
-{
 "id": "place:Abel-beth-maacah",
 "type": "place",
 "confidence": 0.1861,
@@ -263,18 +263,39 @@
 "preferred_label": "亚伯·伯·玛迦"
 },
 {
-"id": "place:Hamath",
+"id": "place:Baalath.2",
 "type": "place",
 "confidence": 0.1861,
 "match_method": "canonical",
-"preferred_label": "哈马"
+"preferred_label": "巴拉"
 },
 {
-"id": "place:Dan",
-"type": "place",
+"id": "group:Dan",
+"type": "group",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "但"
+"preferred_label": "但支派"
+},
+{
+"id": "person:Asa",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "亚撒"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "犹大"
+},
+{
+"id": "group:Naphtali",
+"type": "group",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "拿弗他利支派"
 },
 {
 "id": "group:Judah",
@@ -291,18 +312,11 @@
 "preferred_label": "兰塞"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "place:Dan",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "天"
-},
-{
-"id": "group:Dan",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "但支派"
+"preferred_label": "但"
 },
 {
 "id": "person:Jehoshaphat.3",
@@ -312,53 +326,11 @@
 "preferred_label": "约沙法"
 },
 {
-"id": "person:Naphtali",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "拿弗他利"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "犹大"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
-"id": "person:Ben-hadad",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "便·哈达"
-},
-{
 "id": "keyterm:Heavenly",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
 "preferred_label": "天上的"
-},
-{
-"id": "person:Asa",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "亚撒"
-},
-{
-"id": "group:Naphtali",
-"type": "group",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "拿弗他利支派"
 },
 {
 "id": "person:Pharaoh.5",
@@ -368,18 +340,39 @@
 "preferred_label": "法老"
 },
 {
+"id": "person:Naphtali",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "拿弗他利"
+},
+{
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "便·哈达"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "天"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1261,
 "match_method": "canonical",
 "preferred_label": "牲畜圈"
-},
-{
-"id": "realia:Storeroom",
-"type": "realia",
-"confidence": 0.1261,
-"match_method": "canonical",
-"preferred_label": "库房"
 },
 {
 "id": "fauna:Bird",
@@ -389,6 +382,13 @@
 "preferred_label": "鸟"
 },
 {
+"id": "realia:Storeroom",
+"type": "realia",
+"confidence": 0.1261,
+"match_method": "canonical",
+"preferred_label": "库房"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.1261,
@@ -396,81 +396,11 @@
 "preferred_label": "乌鸦"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "大麦"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "山羊"
-},
-{
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "无花果"
-},
-{
-"id": "flora:Pomegranate",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "石榴"
-},
-{
 "id": "fauna:Rooster",
 "type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "公鸡"
-},
-{
-"id": "flora:Coriander",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "芫荽"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "榨酒池"
-},
-{
-"id": "flora:Weed",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "毒麦"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "牛"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "橄榄油"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "膏油"
 },
 {
 "id": "fauna:Mule",
@@ -485,6 +415,76 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "羊群"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "山羊"
+},
+{
+"id": "flora:Coriander",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "芫荽"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "牛"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "膏油"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "榨酒池"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "无花果"
+},
+{
+"id": "flora:Weed",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "毒麦"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "橄榄油"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "大麦"
+},
+{
+"id": "flora:Pomegranate",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "石榴"
 }
 ]
 }

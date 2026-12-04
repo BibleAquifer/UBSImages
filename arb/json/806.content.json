@@ -632,13 +632,6 @@
 "preferred_label": "ذِراع"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.3503,
-"match_method": "canonical",
-"preferred_label": "مذبح الهيكل"
-},
-{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.3503,
@@ -651,6 +644,13 @@
 "confidence": 0.3503,
 "match_method": "canonical",
 "preferred_label": "مذبح المسكن"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.3503,
+"match_method": "canonical",
+"preferred_label": "مذبح الهيكل"
 },
 {
 "id": "realia:StoneAltar",
@@ -674,14 +674,14 @@
 "preferred_label": "سَجْف"
 },
 {
-"id": "realia:Peg.2",
+"id": "realia:Peg",
 "type": "realia",
 "confidence": 0.3245,
 "match_method": "canonical",
 "preferred_label": "وَتَد"
 },
 {
-"id": "realia:Peg",
+"id": "realia:Peg.2",
 "type": "realia",
 "confidence": 0.3245,
 "match_method": "canonical",
@@ -716,11 +716,11 @@
 "preferred_label": "مِغْزَل"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.2639,
 "match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
+"preferred_label": "يهوذا"
 },
 {
 "id": "person:Solomon",
@@ -730,6 +730,13 @@
 "preferred_label": "سُلَيْمَان"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.2639,
+"match_method": "canonical",
+"preferred_label": "سِبْطُ يَهوذَا"
+},
+{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2639,
@@ -737,18 +744,11 @@
 "preferred_label": "أُورُشَلِيم"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.2639,
 "match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.2639,
-"match_method": "canonical",
-"preferred_label": "سِبْطُ يَهوذَا"
+"preferred_label": "أَنْ يُخْطِئَ"
 },
 {
 "id": "realia:Entrance",
@@ -763,27 +763,6 @@
 "confidence": 0.2113,
 "match_method": "canonical",
 "preferred_label": "قَدْرونَ"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.2093,
-"match_method": "canonical",
-"preferred_label": "طَاهِر"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2093,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.2093,
-"match_method": "canonical",
-"preferred_label": "إِرْمِيَا"
 },
 {
 "id": "place:HolyPlace",
@@ -805,6 +784,27 @@
 "confidence": 0.2093,
 "match_method": "canonical",
 "preferred_label": "هَارون"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.2093,
+"match_method": "canonical",
+"preferred_label": "طَاهِر"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.2093,
+"match_method": "canonical",
+"preferred_label": "إِرْمِيَا"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2093,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
 }
 ]
 }

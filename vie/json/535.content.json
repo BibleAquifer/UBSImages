@@ -135,13 +135,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4625,
-"match_method": "canonical",
-"preferred_label": "CHÚA"
-},
-{
 "id": "person:Samson",
 "type": "person",
 "confidence": 0.4625,
@@ -149,11 +142,18 @@
 "preferred_label": "Sam-sôn"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4625,
+"match_method": "canonical",
+"preferred_label": "CHÚA"
+},
+{
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "người Phi-li-tin"
+"preferred_label": "Phi-li-tin"
 },
 {
 "id": "keyterm:Strength",
@@ -163,11 +163,11 @@
 "preferred_label": "Sức mạnh"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.39,
 "match_method": "canonical",
-"preferred_label": "Phi-li-tin"
+"preferred_label": "người Phi-li-tin"
 },
 {
 "id": "person:Delilah",
@@ -184,11 +184,11 @@
 "preferred_label": "Sợi chỉ"
 },
 {
-"id": "realia:Bow",
+"id": "realia:Rope",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "cung"
+"preferred_label": "Dây thừng"
 },
 {
 "id": "realia:House",
@@ -198,32 +198,11 @@
 "preferred_label": "nhà"
 },
 {
-"id": "realia:Rope",
+"id": "realia:Bow",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "Dây thừng"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Sự cứu rỗi"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Bị vây hãm"
-},
-{
-"id": "place:Lehi",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Lê-hi"
+"preferred_label": "cung"
 },
 {
 "id": "place:Jerusalem",
@@ -233,11 +212,32 @@
 "preferred_label": "Giê-ru-sa-lem"
 },
 {
-"id": "keyterm:Shield",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Tấm khiên"
+"preferred_label": "Nói tiên tri"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Sự cứu rỗi"
+},
+{
+"id": "place:Lehi",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Lê-hi"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Bị vây hãm"
 },
 {
 "id": "person:Israel",
@@ -247,11 +247,11 @@
 "preferred_label": "Y-sơ-ra-ên"
 },
 {
-"id": "keyterm:Speak",
+"id": "keyterm:Shield",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Nói tiên tri"
+"preferred_label": "Tấm khiên"
 },
 {
 "id": "realia:Craftsman",
@@ -261,11 +261,25 @@
 "preferred_label": "thợ thủ công"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "Bầy"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "dê"
+},
+{
+"id": "realia:Hammer",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "búa"
 },
 {
 "id": "flora:Flax",
@@ -275,11 +289,11 @@
 "preferred_label": "Cây gai"
 },
 {
-"id": "realia:Hammer",
+"id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "búa"
+"preferred_label": "Cây sậy đo"
 },
 {
 "id": "fauna:Lamb",
@@ -294,20 +308,6 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "Khiên nhỏ"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "Cây sậy đo"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "Bầy"
 }
 ]
 }

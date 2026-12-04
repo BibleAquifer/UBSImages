@@ -206,6 +206,13 @@
 "preferred_label": "مذبح معبد"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.3938,
+"match_method": "canonical",
+"preferred_label": "خانه"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.3938,
@@ -218,13 +225,6 @@
 "confidence": 0.3938,
 "match_method": "canonical",
 "preferred_label": "مذبح سنگی"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.3938,
-"match_method": "canonical",
-"preferred_label": "خانه"
 },
 {
 "id": "realia:BreadOfDisplay",
@@ -262,11 +262,11 @@
 "preferred_label": "معبد"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "مقدس"
+"preferred_label": "سلیمان"
 },
 {
 "id": "keyterm:Offering",
@@ -276,11 +276,11 @@
 "preferred_label": "هدیه"
 },
 {
-"id": "person:Solomon",
-"type": "person",
+"id": "keyterm:Holy",
+"type": "keyterm",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "سلیمان"
+"preferred_label": "مقدس"
 },
 {
 "id": "realia:Dish",
@@ -297,13 +297,6 @@
 "preferred_label": "اَبیاتار"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "صندوق عهد"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.1746,
@@ -318,13 +311,6 @@
 "preferred_label": "کوزه"
 },
 {
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "پرده"
-},
-{
 "id": "realia:TentOfMeeting",
 "type": "realia",
 "confidence": 0.1746,
@@ -332,18 +318,18 @@
 "preferred_label": "خیمهٔ ملاقات"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "حِزِقیا"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1673,
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1746,
 "match_method": "canonical",
 "preferred_label": "صندوق عهد"
+},
+{
+"id": "realia:Curtain",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "پرده"
 },
 {
 "id": "place:HolyPlace",
@@ -353,11 +339,18 @@
 "preferred_label": "مکان مقدس"
 },
 {
-"id": "realia:TheHolyPlace",
-"type": "realia",
-"confidence": 0.115,
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "مکان مقدّس"
+"preferred_label": "صندوق عهد"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "حِزِقیا"
 },
 {
 "id": "realia:Tabernacle",
@@ -365,6 +358,27 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "خیمهٔ عبادت"
+},
+{
+"id": "realia:TheHolyPlace",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "مکان مقدّس"
+},
+{
+"id": "realia:MostHolyPlace",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "قدس‌الاقداس"
+},
+{
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "پارچه ارغوانی"
 },
 {
 "id": "realia:Screen",
@@ -381,25 +395,11 @@
 "preferred_label": "چراغ"
 },
 {
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "پارچه ارغوانی"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "شراب"
-},
-{
-"id": "realia:MostHolyPlace",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "قدس‌الاقداس"
 }
 ]
 }

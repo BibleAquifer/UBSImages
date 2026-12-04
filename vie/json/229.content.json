@@ -138,13 +138,6 @@
 "preferred_label": "cây nho"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2694,
-"match_method": "canonical",
-"preferred_label": "dê"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2694,
@@ -152,11 +145,11 @@
 "preferred_label": "Bầy"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Goat",
 "type": "fauna",
-"confidence": 0.1929,
+"confidence": 0.2694,
 "match_method": "canonical",
-"preferred_label": "chiên con"
+"preferred_label": "dê"
 },
 {
 "id": "realia:Temple",
@@ -166,6 +159,41 @@
 "preferred_label": "Đền Thờ"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "chiên con"
+},
+{
+"id": "person:Noah",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Nô-ê"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Giu-đa"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Yêu"
+},
+{
+"id": "place:Shephelah",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Sơ-phê-la"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.1765,
@@ -173,11 +201,32 @@
 "preferred_label": "Bộ tộc Giu-đa"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Bắt phục dịch"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "CHÚA"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Uy quyền"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Khả năng"
 },
 {
 "id": "place:Babylon",
@@ -194,55 +243,6 @@
 "preferred_label": "Trời"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Giu-đa"
-},
-{
-"id": "person:Noah",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Nô-ê"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Yêu"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Bắt phục dịch"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Sơ-phê-la"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Khả năng"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Uy quyền"
-},
-{
 "id": "realia:Crown.2",
 "type": "realia",
 "confidence": 0.1282,
@@ -257,32 +257,11 @@
 "preferred_label": "Hầm ép nho"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "Lúa mạch"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "Ngũ cốc"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "Lúa mì"
-},
-{
-"id": "realia:Crown",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "vương miện"
+"preferred_label": "Hầm"
 },
 {
 "id": "realia:Tower",
@@ -292,11 +271,32 @@
 "preferred_label": "Tháp canh"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Ngũ cốc"
+},
+{
+"id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "Hầm"
+"preferred_label": "vương miện"
+},
+{
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Lúa mì"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Lúa mạch"
 }
 ]
 }

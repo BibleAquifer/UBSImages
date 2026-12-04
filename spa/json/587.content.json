@@ -258,6 +258,13 @@
 "preferred_label": "ganado vacuno"
 },
 {
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.2919,
+"match_method": "canonical",
+"preferred_label": "contaminación"
+},
+{
 "id": "place:Kidron",
 "type": "place",
 "confidence": 0.2919,
@@ -265,11 +272,11 @@
 "preferred_label": "Cedrón"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.2919,
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.2886,
 "match_method": "canonical",
-"preferred_label": "contaminación"
+"preferred_label": "altar del tabernáculo"
 },
 {
 "id": "realia:TempleAltar",
@@ -293,25 +300,11 @@
 "preferred_label": "altar de piedra"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.2886,
-"match_method": "canonical",
-"preferred_label": "altar del tabernáculo"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.2865,
 "match_method": "canonical",
 "preferred_label": "pecar"
-},
-{
-"id": "place:Chorazin",
-"type": "place",
-"confidence": 0.2351,
-"match_method": "canonical",
-"preferred_label": "Corazín"
 },
 {
 "id": "keyterm:Disaster",
@@ -321,81 +314,11 @@
 "preferred_label": "desastre"
 },
 {
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "símbolo"
-},
-{
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "purificar"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Moisés"
-},
-{
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "arrepentirse"
-},
-{
-"id": "place:Tyre",
+"id": "place:Chorazin",
 "type": "place",
-"confidence": 0.2243,
+"confidence": 0.2351,
 "match_method": "canonical",
-"preferred_label": "Tiro"
-},
-{
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Faraón"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Jerusalén"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "habilidad"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "puro"
-},
-{
-"id": "place:Bethsaida",
-"type": "place",
-"confidence": 0.2243,
-"match_method": "canonical",
-"preferred_label": "Betsaida"
+"preferred_label": "Corazín"
 },
 {
 "id": "place:Sidon",
@@ -405,18 +328,81 @@
 "preferred_label": "Sidón"
 },
 {
-"id": "place:HorseGate",
-"type": "place",
-"confidence": 0.1676,
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.2243,
 "match_method": "canonical",
-"preferred_label": "puerta de los Caballos"
+"preferred_label": "símbolo"
 },
 {
-"id": "keyterm:Supplication",
-"type": "keyterm",
-"confidence": 0.1676,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2243,
 "match_method": "canonical",
-"preferred_label": "súplica de misericordia"
+"preferred_label": "Jerusalén"
+},
+{
+"id": "place:Bethsaida",
+"type": "place",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Betsaida"
+},
+{
+"id": "keyterm:Cleanse.2",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "purificar"
+},
+{
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Tiro"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "puro"
+},
+{
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "arrepentirse"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Moisés"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Faraón"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "habilidad"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2243,
+"match_method": "canonical",
+"preferred_label": "Israel"
 },
 {
 "id": "person:Mordecai.2",
@@ -426,11 +412,25 @@
 "preferred_label": "Mardoqueo"
 },
 {
+"id": "place:HorseGate",
+"type": "place",
+"confidence": 0.1676,
+"match_method": "canonical",
+"preferred_label": "puerta de los Caballos"
+},
+{
 "id": "person:Tamar.2",
 "type": "person",
 "confidence": 0.1676,
 "match_method": "canonical",
 "preferred_label": "Tamar"
+},
+{
+"id": "keyterm:Supplication",
+"type": "keyterm",
+"confidence": 0.1676,
+"match_method": "canonical",
+"preferred_label": "súplica de misericordia"
 },
 {
 "id": "realia:Kiln",
@@ -447,81 +447,11 @@
 "preferred_label": "casa"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "jurar"
-},
-{
-"id": "keyterm:Consecration.2",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "consagración"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "judío"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "cuerpo"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "tribu de Judá"
-},
-{
-"id": "keyterm:Delight",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "deleite"
-},
-{
-"id": "keyterm:Saying",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "proverbio"
-},
-{
-"id": "person:Ahaz",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Acaz"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "ofrenda"
-},
-{
-"id": "place:Nineveh",
-"type": "place",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Nínive"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Aarón"
+"preferred_label": "Asera"
 },
 {
 "id": "person:Judah.4",
@@ -531,32 +461,11 @@
 "preferred_label": "Judá"
 },
 {
-"id": "keyterm:Blood",
+"id": "keyterm:Consecration.2",
 "type": "keyterm",
 "confidence": 0.1622,
 "match_method": "canonical",
-"preferred_label": "sangre"
-},
-{
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "palabra del Señor"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Abraham"
-},
-{
-"id": "deity:Asherah",
-"type": "deity",
-"confidence": 0.1622,
-"match_method": "canonical",
-"preferred_label": "Asera"
+"preferred_label": "consagración"
 },
 {
 "id": "keyterm:Ardour",
@@ -566,6 +475,13 @@
 "preferred_label": "celo"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "tribu de Judá"
+},
+{
 "id": "keyterm:Dishonor",
 "type": "keyterm",
 "confidence": 0.1622,
@@ -573,11 +489,102 @@
 "preferred_label": "deshonrar"
 },
 {
+"id": "keyterm:Saying",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "proverbio"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Aarón"
+},
+{
+"id": "keyterm:Delight",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "deleite"
+},
+{
+"id": "place:Nineveh",
+"type": "place",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Nínive"
+},
+{
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "palabra del Señor"
+},
+{
 "id": "person:Manasseh.2",
 "type": "person",
 "confidence": 0.1622,
 "match_method": "canonical",
 "preferred_label": "Manasés"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "sangre"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "ofrenda"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Abraham"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "cuerpo"
+},
+{
+"id": "person:Ahaz",
+"type": "person",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "Acaz"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "judío"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1622,
+"match_method": "canonical",
+"preferred_label": "jurar"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
+"confidence": 0.1076,
+"match_method": "canonical",
+"preferred_label": "poste sagrado"
 },
 {
 "id": "fauna:Goat",
@@ -594,11 +601,39 @@
 "preferred_label": "junco"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Tunic.2",
 "type": "realia",
-"confidence": 0.1076,
+"confidence": 0.1022,
 "match_method": "canonical",
-"preferred_label": "poste sagrado"
+"preferred_label": "túnica"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "trono"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "rebaño"
+},
+{
+"id": "realia:Clothing",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "ropa"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1022,
+"match_method": "canonical",
+"preferred_label": "aceite de unción"
 },
 {
 "id": "realia:Wool",
@@ -608,11 +643,11 @@
 "preferred_label": "lana"
 },
 {
-"id": "realia:Tunic.2",
+"id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.1022,
 "match_method": "canonical",
-"preferred_label": "túnica"
+"preferred_label": "aceite de oliva"
 },
 {
 "id": "realia:MoltenImage",
@@ -627,41 +662,6 @@
 "confidence": 0.1022,
 "match_method": "canonical",
 "preferred_label": "terebinto"
-},
-{
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "trono"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "aceite de oliva"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "aceite de unción"
-},
-{
-"id": "realia:Clothing",
-"type": "realia",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "ropa"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1022,
-"match_method": "canonical",
-"preferred_label": "rebaño"
 }
 ]
 }

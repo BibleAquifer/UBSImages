@@ -421,18 +421,18 @@
 "preferred_label": "شائول"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.3857,
-"match_method": "canonical",
-"preferred_label": "فلسطینیان"
-},
-{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.3857,
 "match_method": "canonical",
 "preferred_label": "فلسطین"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.3857,
+"match_method": "canonical",
+"preferred_label": "فلسطینیان"
 },
 {
 "id": "realia:Sword",
@@ -456,6 +456,13 @@
 "preferred_label": "ابیشای"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "اسرائیل"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.3286,
@@ -468,13 +475,6 @@
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "سبط یهودا"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "اسرائیل"
 },
 {
 "id": "realia:SmallShield",
@@ -491,13 +491,6 @@
 "preferred_label": "چوب نساجی"
 },
 {
-"id": "person:Joab",
-"type": "person",
-"confidence": 0.2714,
-"match_method": "canonical",
-"preferred_label": "یوآب"
-},
-{
 "id": "person:Goliath",
 "type": "person",
 "confidence": 0.2714,
@@ -505,18 +498,11 @@
 "preferred_label": "جُلیات"
 },
 {
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.2686,
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.2714,
 "match_method": "canonical",
-"preferred_label": "کمان"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2686,
-"match_method": "canonical",
-"preferred_label": "خانه"
+"preferred_label": "یوآب"
 },
 {
 "id": "realia:LargeShield",
@@ -526,11 +512,18 @@
 "preferred_label": "سپر بزرگ"
 },
 {
-"id": "person:Elhanan",
-"type": "person",
-"confidence": 0.2206,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2686,
 "match_method": "canonical",
-"preferred_label": "الحانان"
+"preferred_label": "خانه"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.2686,
+"match_method": "canonical",
+"preferred_label": "کمان"
 },
 {
 "id": "person:Jaare-oregim",
@@ -540,53 +533,11 @@
 "preferred_label": "یعری اورجیم"
 },
 {
-"id": "person:Joshua.2",
+"id": "person:Elhanan",
 "type": "person",
-"confidence": 0.2143,
+"confidence": 0.2206,
 "match_method": "canonical",
-"preferred_label": "یوشع"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "ممسوح"
-},
-{
-"id": "group:Egypt",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "مصریان"
-},
-{
-"id": "person:Abner",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "ابنیر"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "اورشلیم"
-},
-{
-"id": "person:Jonathan.3",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "یوناتان"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "سبط بنیامین"
+"preferred_label": "الحانان"
 },
 {
 "id": "place:Ai",
@@ -596,11 +547,60 @@
 "preferred_label": "عای"
 },
 {
-"id": "place:Egypt",
+"id": "person:Jonathan.3",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "یوناتان"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "ممسوح"
+},
+{
+"id": "keyterm:Arrow",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "تیر"
+},
+{
+"id": "place:Gath",
 "type": "place",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "مصر"
+"preferred_label": "جت"
+},
+{
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "یوشع"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "اورشلیم"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "بنیامین"
+},
+{
+"id": "person:Abner",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "ابنیر"
 }
 ]
 }

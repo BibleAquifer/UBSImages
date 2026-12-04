@@ -160,18 +160,18 @@
 "preferred_label": "oferta"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "Davi"
-},
-{
 "id": "person:Ornan",
 "type": "person",
 "confidence": 0.2562,
 "match_method": "canonical",
 "preferred_label": "Ornã"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "Davi"
 },
 {
 "id": "realia:WinnowingFork",
@@ -188,13 +188,6 @@
 "preferred_label": "eira"
 },
 {
-"id": "realia:Barn",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "celeiro"
-},
-{
 "id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.1963,
@@ -202,32 +195,11 @@
 "preferred_label": "carroça"
 },
 {
-"id": "place:BrookOfEgypt",
-"type": "place",
-"confidence": 0.1906,
+"id": "realia:Barn",
+"type": "realia",
+"confidence": 0.1963,
 "match_method": "canonical",
-"preferred_label": "Ribeiro do Egito"
-},
-{
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Ofra"
-},
-{
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Gideão"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "participar"
+"preferred_label": "celeiro"
 },
 {
 "id": "group:Abiezer",
@@ -237,11 +209,25 @@
 "preferred_label": "Abiezritas"
 },
 {
-"id": "person:Joash",
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "participar"
+},
+{
+"id": "place:BrookOfEgypt",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Ribeiro do Egito"
+},
+{
+"id": "person:Gideon",
 "type": "person",
 "confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Joás"
+"preferred_label": "Gideão"
 },
 {
 "id": "person:Abiezer",
@@ -251,11 +237,18 @@
 "preferred_label": "Abiezer"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1781,
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Escrituras"
+"preferred_label": "Joás"
+},
+{
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Ofra"
 },
 {
 "id": "place:Euphrates",
@@ -272,11 +265,25 @@
 "preferred_label": "obrigado"
 },
 {
-"id": "person:Moses",
-"type": "person",
+"id": "place:Gilead",
+"type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Moisés"
+"preferred_label": "Gileade"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Um Anjo"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "rebelar-se"
 },
 {
 "id": "place:Damascus",
@@ -286,11 +293,32 @@
 "preferred_label": "Damasco"
 },
 {
-"id": "place:Gilead",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Moisés"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Escrituras"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "esperança"
+},
+{
+"id": "place:Midian",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Gileade"
+"preferred_label": "Midiã"
 },
 {
 "id": "keyterm:Law",
@@ -307,34 +335,6 @@
 "preferred_label": "Israel"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "esperança"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "rebelar-se"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Um Anjo"
-},
-{
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Midiã"
-},
-{
 "id": "flora:Cumin",
 "type": "flora",
 "confidence": 0.1306,
@@ -349,20 +349,6 @@
 "preferred_label": "cominho-preto"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "cevada"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "efa"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.1181,
@@ -370,11 +356,11 @@
 "preferred_label": "cetro"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "terebinto"
+"preferred_label": "cajado"
 },
 {
 "id": "realia:Winepress",
@@ -384,11 +370,25 @@
 "preferred_label": "lagar"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "cajado"
+"preferred_label": "efa"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "terebinto"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "cevada"
 },
 {
 "id": "flora:OliveTree",

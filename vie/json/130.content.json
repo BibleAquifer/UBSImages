@@ -288,13 +288,6 @@
 "preferred_label": "CHÚA"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
-"confidence": 0.3483,
-"match_method": "canonical",
-"preferred_label": "Cây lựu"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.3483,
@@ -302,11 +295,11 @@
 "preferred_label": "Cây ô-liu"
 },
 {
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.3429,
+"id": "flora:Pomegranate",
+"type": "flora",
+"confidence": 0.3483,
 "match_method": "canonical",
-"preferred_label": "Bộ tộc Giu-đa"
+"preferred_label": "Cây lựu"
 },
 {
 "id": "person:Judah.4",
@@ -314,6 +307,13 @@
 "confidence": 0.3429,
 "match_method": "canonical",
 "preferred_label": "Giu-đa"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.3429,
+"match_method": "canonical",
+"preferred_label": "Bộ tộc Giu-đa"
 },
 {
 "id": "place:Jerusalem",
@@ -344,6 +344,20 @@
 "preferred_label": "Y-sai"
 },
 {
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "A-sy-ri"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2214,
+"match_method": "canonical",
+"preferred_label": "Ai Cập"
+},
+{
 "id": "person:Hezekiah",
 "type": "person",
 "confidence": 0.2214,
@@ -358,20 +372,6 @@
 "preferred_label": "Y-sơ-ra-ên"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "Ai Cập"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.2214,
-"match_method": "canonical",
-"preferred_label": "A-sy-ri"
-},
-{
 "id": "place:EshcolValley",
 "type": "place",
 "confidence": 0.1655,
@@ -379,32 +379,32 @@
 "preferred_label": "Thung lũng Ếch-côn"
 },
 {
+"id": "realia:Pit",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "Hầm"
+},
+{
+"id": "realia:Basket",
+"type": "realia",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "Giỏ"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1614,
+"match_method": "canonical",
+"preferred_label": "Bầy"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1614,
 "match_method": "canonical",
 "preferred_label": "dê"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "gai gốc"
-},
-{
-"id": "realia:FigCake",
-"type": "realia",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "bánh trái vả"
-},
-{
-"id": "flora:Thistle",
-"type": "flora",
-"confidence": 0.1614,
-"match_method": "canonical",
-"preferred_label": "cây kế"
 },
 {
 "id": "flora:Coriander",
@@ -421,11 +421,11 @@
 "preferred_label": "Bò"
 },
 {
-"id": "realia:Basket",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "Giỏ"
+"preferred_label": "cây gai"
 },
 {
 "id": "flora:Acacia",
@@ -435,60 +435,25 @@
 "preferred_label": "Cây keo"
 },
 {
-"id": "realia:Pit",
+"id": "realia:FigCake",
 "type": "realia",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "Hầm"
+"preferred_label": "bánh trái vả"
 },
 {
-"id": "flora:Boxthorn",
+"id": "flora:Brier",
 "type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "cây gai"
+"preferred_label": "gai gốc"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "flora:Thistle",
+"type": "flora",
 "confidence": 0.1614,
 "match_method": "canonical",
-"preferred_label": "Bầy"
-},
-{
-"id": "person:Zedekiah.3",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Sê-đê-kia"
-},
-{
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Ngày Sa-bát"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Ba-by-lôn"
-},
-{
-"id": "person:Jehoiachin",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Giê-hô-gia-kin"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Trời"
+"preferred_label": "cây kế"
 },
 {
 "id": "keyterm:BringHonorAndGloryOnOneself",
@@ -498,18 +463,11 @@
 "preferred_label": "Được tôn vinh và vinh hiển"
 },
 {
-"id": "person:David",
-"type": "person",
+"id": "keyterm:Fear",
+"type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Đa-vít"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Giê-rê-mi"
+"preferred_label": "Sợ hãi / Kính sợ"
 },
 {
 "id": "keyterm:Love",
@@ -519,39 +477,25 @@
 "preferred_label": "Yêu"
 },
 {
-"id": "keyterm:Fear",
+"id": "keyterm:WithdrawOneself",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Sợ hãi / Kính sợ"
+"preferred_label": "Biệt riêng mình"
 },
 {
-"id": "keyterm:DetestedThing",
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Điều đáng ghê tởm"
+"preferred_label": "Ngày Sa-bát"
 },
 {
-"id": "keyterm:LeanOn",
-"type": "keyterm",
+"id": "person:Jehoiachin",
+"type": "person",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Tin cậy"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "Ba-anh"
-},
-{
-"id": "group:Chaldea",
-"type": "group",
-"confidence": 0.1607,
-"match_method": "canonical",
-"preferred_label": "người Canh-đê"
+"preferred_label": "Giê-hô-gia-kin"
 },
 {
 "id": "person:Jehoiakim",
@@ -568,11 +512,39 @@
 "preferred_label": "Nê-bu-cát-nết-sa"
 },
 {
-"id": "keyterm:WithdrawOneself",
+"id": "person:Zedekiah.3",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Sê-đê-kia"
+},
+{
+"id": "keyterm:DetestedThing",
 "type": "keyterm",
 "confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "Biệt riêng mình"
+"preferred_label": "Điều đáng ghê tởm"
+},
+{
+"id": "deity:Baal",
+"type": "deity",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Ba-anh"
+},
+{
+"id": "group:Chaldea",
+"type": "group",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "người Canh-đê"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Giê-rê-mi"
 },
 {
 "id": "place:Chaldea",
@@ -582,11 +554,32 @@
 "preferred_label": "Canh-đê"
 },
 {
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.1007,
+"id": "person:David",
+"type": "person",
+"confidence": 0.1607,
 "match_method": "canonical",
-"preferred_label": "thợ thủ công"
+"preferred_label": "Đa-vít"
+},
+{
+"id": "keyterm:LeanOn",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Tin cậy"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Ba-by-lôn"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1607,
+"match_method": "canonical",
+"preferred_label": "Trời"
 },
 {
 "id": "realia:AnimalPen",
@@ -596,11 +589,11 @@
 "preferred_label": "chuồng súc vật"
 },
 {
-"id": "flora:DatePalm",
-"type": "flora",
+"id": "fauna:Mule",
+"type": "fauna",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "Cây chà là"
+"preferred_label": "La"
 },
 {
 "id": "realia:Image",
@@ -610,25 +603,18 @@
 "preferred_label": "hình tượng"
 },
 {
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "dầu ô-liu"
+},
+{
 "id": "flora:Grain",
 "type": "flora",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "Ngũ cốc"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "Cỏ"
-},
-{
-"id": "realia:Scroll",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "Cuộn sách"
 },
 {
 "id": "flora:Wheat",
@@ -638,11 +624,11 @@
 "preferred_label": "Lúa mì"
 },
 {
-"id": "realia:Wine",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "Rượu nho"
+"preferred_label": "dầu xức"
 },
 {
 "id": "realia:House",
@@ -652,32 +638,25 @@
 "preferred_label": "nhà"
 },
 {
+"id": "realia:Scroll",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "Cuộn sách"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "Cỏ"
+},
+{
 "id": "realia:Winepress",
 "type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "Hầm ép nho"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "dầu ô-liu"
-},
-{
-"id": "fauna:Locust",
-"type": "fauna",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "châu chấu"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1007,
-"match_method": "canonical",
-"preferred_label": "dầu xức"
 },
 {
 "id": "fauna:Donkey",
@@ -687,11 +666,18 @@
 "preferred_label": "Lừa"
 },
 {
-"id": "fauna:Mule",
-"type": "fauna",
+"id": "realia:Wine",
+"type": "realia",
 "confidence": 0.1007,
 "match_method": "canonical",
-"preferred_label": "La"
+"preferred_label": "Rượu nho"
+},
+{
+"id": "flora:DatePalm",
+"type": "flora",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "Cây chà là"
 },
 {
 "id": "realia:Sheepfold",
@@ -699,6 +685,20 @@
 "confidence": 0.1007,
 "match_method": "canonical",
 "preferred_label": "chuồng chiên"
+},
+{
+"id": "fauna:Locust",
+"type": "fauna",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "châu chấu"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.1007,
+"match_method": "canonical",
+"preferred_label": "thợ thủ công"
 }
 ]
 }

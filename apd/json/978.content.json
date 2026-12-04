@@ -365,18 +365,18 @@
 "preferred_label": "الرب"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.3543,
-"match_method": "canonical",
-"preferred_label": "ماعز"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.3543,
 "match_method": "canonical",
 "preferred_label": "قطيع"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.3543,
+"match_method": "canonical",
+"preferred_label": "ماعز"
 },
 {
 "id": "fauna:Bull",
@@ -393,11 +393,11 @@
 "preferred_label": "يسوع"
 },
 {
-"id": "keyterm:Believe",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.2776,
 "match_method": "canonical",
-"preferred_label": "يؤمن"
+"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Offering",
@@ -407,25 +407,18 @@
 "preferred_label": "تقدمة"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2776,
+"match_method": "canonical",
+"preferred_label": "يؤمن"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.2776,
 "match_method": "canonical",
 "preferred_label": "إسرائيل"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.2776,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "سبط لاوي"
 },
 {
 "id": "keyterm:Fear",
@@ -442,18 +435,25 @@
 "preferred_label": "ينادي"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "يكون تلميذ"
-},
-{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.2184,
 "match_method": "canonical",
 "preferred_label": "لاوي"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "سبط لاوي"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "يكون تلميذ"
 },
 {
 "id": "flora:Wheat",
@@ -470,11 +470,11 @@
 "preferred_label": "يدخّل"
 },
 {
-"id": "group:Angels",
-"type": "group",
+"id": "keyterm:Parable",
+"type": "keyterm",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "ملايكة"
+"preferred_label": "مثل"
 },
 {
 "id": "keyterm:Disbelieve",
@@ -484,11 +484,11 @@
 "preferred_label": "ما يصدق"
 },
 {
-"id": "keyterm:Parable",
-"type": "keyterm",
+"id": "group:Angels",
+"type": "group",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "مثل"
+"preferred_label": "ملايكة"
 },
 {
 "id": "keyterm:Discern",
@@ -505,18 +505,18 @@
 "preferred_label": "سراج"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "حلف"
+"preferred_label": "يهوذا"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "اسم"
+"preferred_label": "أورشليم"
 },
 {
 "id": "group:Judah",
@@ -526,18 +526,11 @@
 "preferred_label": "قبيلة يهوذا"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "الروح القدس"
-},
-{
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "حزقيا"
+"preferred_label": "طلب"
 },
 {
 "id": "person:Aaron",
@@ -545,6 +538,13 @@
 "confidence": 0.1592,
 "match_method": "canonical",
 "preferred_label": "هارون"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "بولس"
 },
 {
 "id": "keyterm:GoodNews",
@@ -561,46 +561,11 @@
 "preferred_label": "ينقذ"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "قلب"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "طلب"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "أورشليم"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "حياة"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "بولس"
+"preferred_label": "يجرّب"
 },
 {
 "id": "place:Nazareth",
@@ -610,20 +575,6 @@
 "preferred_label": "الناصرة"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "ملكوت"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -631,11 +582,11 @@
 "preferred_label": "قيامة"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "قدرة"
+"preferred_label": "الروح القدس"
 },
 {
 "id": "keyterm:Good",
@@ -645,6 +596,13 @@
 "preferred_label": "صالح"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "ملكوت"
+},
+{
 "id": "keyterm:Vow",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -652,11 +610,25 @@
 "preferred_label": "نذر"
 },
 {
-"id": "keyterm:PutToTheTest",
+"id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "يجرّب"
+"preferred_label": "يبارك"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "حياة"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "قلب"
 },
 {
 "id": "keyterm:Authority.2",
@@ -666,11 +638,32 @@
 "preferred_label": "سلطة"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1584,
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "شعير"
+"preferred_label": "اسم"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "قدرة"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "حزقيا"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "حلف"
 },
 {
 "id": "realia:House",
@@ -687,11 +680,32 @@
 "preferred_label": "درة"
 },
 {
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1584,
+"match_method": "canonical",
+"preferred_label": "شعير"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1033,
 "match_method": "canonical",
 "preferred_label": "زريبة"
+},
+{
+"id": "realia:Hin",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "هين"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "معصرة عنب"
 },
 {
 "id": "flora:Fig",
@@ -701,11 +715,25 @@
 "preferred_label": "تين"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
+"id": "realia:ThreshingFloor",
+"type": "realia",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "رمان"
+"preferred_label": "ميداس"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "خمرة"
+},
+{
+"id": "realia:Cross",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "صليب"
 },
 {
 "id": "realia:Ephah",
@@ -729,39 +757,11 @@
 "preferred_label": "قروش"
 },
 {
-"id": "realia:Winepress",
-"type": "realia",
+"id": "flora:Pomegranate",
+"type": "flora",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "معصرة عنب"
-},
-{
-"id": "realia:Hin",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "هين"
-},
-{
-"id": "realia:Cross",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "صليب"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "ميداس"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "خمرة"
+"preferred_label": "رمان"
 }
 ]
 }

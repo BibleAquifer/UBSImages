@@ -198,6 +198,13 @@
 "preferred_label": "هَارون"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.3067,
+"match_method": "canonical",
+"preferred_label": "مذبح المسكن"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.3067,
@@ -217,13 +224,6 @@
 "confidence": 0.3067,
 "match_method": "canonical",
 "preferred_label": "مذبح حجري"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.3067,
-"match_method": "canonical",
-"preferred_label": "مذبح المسكن"
 },
 {
 "id": "realia:Fork",
@@ -247,6 +247,20 @@
 "preferred_label": "بَيْت"
 },
 {
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.2333,
+"match_method": "canonical",
+"preferred_label": "طَاهِر"
+},
+{
+"id": "place:MostHolyPlace",
+"type": "place",
+"confidence": 0.2333,
+"match_method": "canonical",
+"preferred_label": "قدس الأقداس"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.2333,
@@ -259,20 +273,6 @@
 "confidence": 0.2333,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
-},
-{
-"id": "place:MostHolyPlace",
-"type": "place",
-"confidence": 0.2333,
-"match_method": "canonical",
-"preferred_label": "قدس الأقداس"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.2333,
-"match_method": "canonical",
-"preferred_label": "طَاهِر"
 },
 {
 "id": "realia:WickTrimmer",
@@ -303,13 +303,6 @@
 "preferred_label": "أَبِيهُو"
 },
 {
-"id": "person:Jaazaniah.2",
-"type": "person",
-"confidence": 0.1741,
-"match_method": "canonical",
-"preferred_label": "يَازَنْيَا"
-},
-{
 "id": "person:Nadab",
 "type": "person",
 "confidence": 0.1741,
@@ -317,11 +310,18 @@
 "preferred_label": "نَادَاب"
 },
 {
-"id": "realia:Money",
+"id": "person:Jaazaniah.2",
+"type": "person",
+"confidence": 0.1741,
+"match_method": "canonical",
+"preferred_label": "يَازَنْيَا"
+},
+{
+"id": "realia:Lampstand.2",
 "type": "realia",
 "confidence": 0.1733,
 "match_method": "canonical",
-"preferred_label": "مال"
+"preferred_label": "مَنَارَة"
 },
 {
 "id": "realia:Rod",
@@ -338,11 +338,11 @@
 "preferred_label": "سِرَاج"
 },
 {
-"id": "realia:Lampstand.2",
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1733,
 "match_method": "canonical",
-"preferred_label": "مَنَارَة"
+"preferred_label": "مال"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -352,18 +352,11 @@
 "preferred_label": "خيمة الاجتماع"
 },
 {
-"id": "person:Uzziah",
+"id": "person:Levi.3",
 "type": "person",
 "confidence": 0.1667,
 "match_method": "canonical",
-"preferred_label": "عُزِّيَّا"
-},
-{
-"id": "keyterm:InfectiousSkinDisease",
-"type": "keyterm",
-"confidence": 0.1667,
-"match_method": "canonical",
-"preferred_label": "مَرَضٌ جِلْدِيٌّ مُعْدٍ"
+"preferred_label": "لَاوِي"
 },
 {
 "id": "group:Levi",
@@ -380,6 +373,13 @@
 "preferred_label": "قُورَح"
 },
 {
+"id": "person:Uzziah",
+"type": "person",
+"confidence": 0.1667,
+"match_method": "canonical",
+"preferred_label": "عُزِّيَّا"
+},
+{
 "id": "keyterm:Witness.2",
 "type": "keyterm",
 "confidence": 0.1667,
@@ -387,11 +387,11 @@
 "preferred_label": "شَهَادَة"
 },
 {
-"id": "person:Levi.3",
-"type": "person",
+"id": "keyterm:InfectiousSkinDisease",
+"type": "keyterm",
 "confidence": 0.1667,
 "match_method": "canonical",
-"preferred_label": "لَاوِي"
+"preferred_label": "مَرَضٌ جِلْدِيٌّ مُعْدٍ"
 },
 {
 "id": "realia:PurpleCloth",
@@ -408,18 +408,18 @@
 "preferred_label": "تُخَس"
 },
 {
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.1067,
+"match_method": "canonical",
+"preferred_label": "دُهْنُ المَسْحَة"
+},
+{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.1067,
 "match_method": "canonical",
 "preferred_label": "جِلْد"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1067,
-"match_method": "canonical",
-"preferred_label": "حِجاب"
 },
 {
 "id": "realia:OliveOil",
@@ -429,11 +429,11 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.1067,
 "match_method": "canonical",
-"preferred_label": "دُهْنُ المَسْحَة"
+"preferred_label": "حِجاب"
 }
 ]
 }

@@ -170,39 +170,11 @@
 "preferred_label": "हेत"
 },
 {
-"id": "group:Hivites",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "हिब्बी"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.3175,
 "match_method": "canonical",
 "preferred_label": "कनानी"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "एमोरी"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "हित्ती"
 },
 {
 "id": "place:Canaan",
@@ -219,18 +191,39 @@
 "preferred_label": "यबूसी"
 },
 {
+"id": "group:Hivites",
+"type": "group",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "हिब्बी"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "एमोरी"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "हित्ती"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3175,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
 "id": "group:Perizzites",
 "type": "group",
 "confidence": 0.255,
 "match_method": "canonical",
 "preferred_label": "परिज्जी"
-},
-{
-"id": "keyterm:BearTheConsequencesOf",
-"type": "keyterm",
-"confidence": 0.245,
-"match_method": "canonical",
-"preferred_label": "परिणाम भुगतना"
 },
 {
 "id": "keyterm:EnticedToServe",
@@ -247,60 +240,11 @@
 "preferred_label": "शपथ खाना"
 },
 {
-"id": "keyterm:Possess",
+"id": "keyterm:BearTheConsequencesOf",
 "type": "keyterm",
-"confidence": 0.1725,
+"confidence": 0.245,
 "match_method": "canonical",
-"preferred_label": "अधिकारी बनाना"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "शिक्षा"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "बेदखल करना"
-},
-{
-"id": "keyterm:Stubborn",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "हठीला"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "आशीष देना"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "काम"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "खरा / सिद्ध"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "शपथ"
+"preferred_label": "परिणाम भुगतना"
 },
 {
 "id": "keyterm:Surely",
@@ -317,6 +261,62 @@
 "preferred_label": "वाचा"
 },
 {
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "शपथ"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "काम"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "खरा / सिद्ध"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "शिक्षा"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "अधिकारी बनाना"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "आशीष देना"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "बेदखल करना"
+},
+{
+"id": "keyterm:Stubborn",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "हठीला"
+},
+{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.1125,
@@ -324,18 +324,18 @@
 "preferred_label": "गेहूँ"
 },
 {
-"id": "flora:Sorghum",
-"type": "flora",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "बाजरा"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "दाखलता"
+},
+{
+"id": "flora:Sorghum",
+"type": "flora",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "बाजरा"
 }
 ]
 }

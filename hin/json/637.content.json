@@ -75,6 +75,13 @@
 "resource": [],
 "acai": [
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.65,
+"match_method": "canonical",
+"preferred_label": "निवास की वेदी"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.65,
@@ -94,13 +101,6 @@
 "confidence": 0.65,
 "match_method": "canonical",
 "preferred_label": "पत्थर की वेदी"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.65,
-"match_method": "canonical",
-"preferred_label": "निवास की वेदी"
 },
 {
 "id": "deity:Asherah",
@@ -131,6 +131,13 @@
 "preferred_label": "प्रतिमा"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "यहूदा"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.29,
@@ -145,11 +152,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "deity:Baal",
+"type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
+"preferred_label": "बाल"
 },
 {
 "id": "person:Israel",
@@ -157,13 +164,6 @@
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "इस्राएल"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "बाल"
 },
 {
 "id": "realia:HighPlace",
@@ -187,18 +187,11 @@
 "preferred_label": "खुदी हुई मूर्ति"
 },
 {
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "किद्रोन"
-},
-{
-"id": "keyterm:Instruction",
+"id": "keyterm:Destroy",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "शिक्षा"
+"preferred_label": "नष्ट करना"
 },
 {
 "id": "keyterm:Forgive",
@@ -208,18 +201,25 @@
 "preferred_label": "क्षमा करना"
 },
 {
-"id": "keyterm:Destroy",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "नष्ट करना"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "जलन"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "शिक्षा"
+},
+{
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "किद्रोन"
 },
 {
 "id": "keyterm:Sin",

@@ -218,13 +218,6 @@
 "preferred_label": "پطرس"
 },
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.2982,
-"match_method": "canonical",
-"preferred_label": "ایلیا"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2982,
@@ -232,11 +225,11 @@
 "preferred_label": "اورشلیم"
 },
 {
-"id": "person:David",
+"id": "person:Elijah",
 "type": "person",
 "confidence": 0.2982,
 "match_method": "canonical",
-"preferred_label": "داوود"
+"preferred_label": "ایلیا"
 },
 {
 "id": "place:Egypt",
@@ -251,6 +244,13 @@
 "confidence": 0.2982,
 "match_method": "canonical",
 "preferred_label": "عیسی"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2982,
+"match_method": "canonical",
+"preferred_label": "داوود"
 },
 {
 "id": "keyterm:FeastOfWeeks",
@@ -281,95 +281,11 @@
 "preferred_label": "خانه"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "شَبّات"
-},
-{
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "بنی‌اسرائیل"
-},
-{
-"id": "person:Nun",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "نون"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "در محاصره"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "عید مقرر"
-},
-{
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "بلا"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "یهودیان"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "سبط یهودا"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "یوشع"
-},
-{
-"id": "person:Uriah",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "اوریا"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "تعلیم"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "احسان"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "هدیه"
 },
 {
 "id": "person:Judah.4",
@@ -379,11 +295,25 @@
 "preferred_label": "یهودا"
 },
 {
-"id": "person:Ben-hadad",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "سبط یهودا"
+},
+{
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "شَبّات"
+},
+{
+"id": "person:Nun",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "بنهدد"
+"preferred_label": "نون"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -393,11 +323,25 @@
 "preferred_label": "صندوق عهد"
 },
 {
-"id": "person:Jonah.2",
-"type": "person",
+"id": "keyterm:Instruction",
+"type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "یونس"
+"preferred_label": "تعلیم"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "عید مقرر"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "احسان"
 },
 {
 "id": "keyterm:Bless",
@@ -407,11 +351,39 @@
 "preferred_label": "برکت دادن"
 },
 {
-"id": "keyterm:Refuge",
+"id": "person:Jonah.2",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "یونس"
+},
+{
+"id": "keyterm:Punishment",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "پناهگاه"
+"preferred_label": "مجازات"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "هدیه"
+},
+{
+"id": "keyterm:Blow",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "بلا"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "در محاصره"
 },
 {
 "id": "person:Joab",
@@ -421,6 +393,34 @@
 "preferred_label": "یوآب"
 },
 {
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "بنهدد"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "بنی‌اسرائیل"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "یهودیان"
+},
+{
+"id": "person:Uriah",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "اوریا"
+},
+{
 "id": "keyterm:NewMoonFestival",
 "type": "keyterm",
 "confidence": 0.1661,
@@ -428,11 +428,18 @@
 "preferred_label": "جشن اول ماه"
 },
 {
-"id": "keyterm:Punishment",
+"id": "keyterm:Refuge",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "مجازات"
+"preferred_label": "پناهگاه"
+},
+{
+"id": "flora:Myrtle",
+"type": "flora",
+"confidence": 0.1132,
+"match_method": "canonical",
+"preferred_label": "آس"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -449,53 +456,11 @@
 "preferred_label": "خربزه"
 },
 {
-"id": "flora:Myrtle",
-"type": "flora",
-"confidence": 0.1132,
-"match_method": "canonical",
-"preferred_label": "آس"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "صندوق عهد"
-},
-{
-"id": "fauna:Moth",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "بید"
-},
-{
-"id": "flora:DatePalm",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "درخت خرما"
-},
-{
 "id": "realia:Tabernacle",
 "type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "خیمهٔ عبادت"
-},
-{
-"id": "flora:PineTree",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "کاج حلب"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "چرخشت"
 },
 {
 "id": "flora:Vine",
@@ -505,6 +470,20 @@
 "preferred_label": "مو"
 },
 {
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "چرخشت"
+},
+{
+"id": "flora:PineTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "کاج حلب"
+},
+{
 "id": "realia:ThreshingFloor",
 "type": "realia",
 "confidence": 0.1061,
@@ -512,11 +491,18 @@
 "preferred_label": "خرمنگاه"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:DatePalm",
 "type": "flora",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "درخت زیتون"
+"preferred_label": "درخت خرما"
+},
+{
+"id": "fauna:Moth",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "بید"
 },
 {
 "id": "realia:Fortification",
@@ -524,6 +510,20 @@
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "استحکامات"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "صندوق عهد"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "درخت زیتون"
 }
 ]
 }

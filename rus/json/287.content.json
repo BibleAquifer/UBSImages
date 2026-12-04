@@ -138,13 +138,6 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "Жизнь"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.2529,
@@ -152,11 +145,11 @@
 "preferred_label": "Кровь"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1929,
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "Храм"
+"preferred_label": "Жизнь"
 },
 {
 "id": "realia:Throne",
@@ -166,60 +159,18 @@
 "preferred_label": "Престол"
 },
 {
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "Храм"
+},
+{
 "id": "place:Euphrates",
 "type": "place",
 "confidence": 0.1882,
 "match_method": "canonical",
 "preferred_label": "Евфрат"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Суд"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "святой"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Приношение"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "молиться"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Царство"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "вовеки"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Приятное благоухание"
 },
 {
 "id": "keyterm:BowDown",
@@ -229,11 +180,32 @@
 "preferred_label": "Поклоняться"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "вовеки"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Суд"
+},
+{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "Непорочный"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Бестелесный голос"
 },
 {
 "id": "keyterm:Defilement",
@@ -243,11 +215,39 @@
 "preferred_label": "Осквернение"
 },
 {
-"id": "deity:Voice",
-"type": "deity",
+"id": "keyterm:Kingdom",
+"type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Бестелесный голос"
+"preferred_label": "Царство"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Приношение"
+},
+{
+"id": "keyterm:PleasingOdor",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Приятное благоухание"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "святой"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "молиться"
 },
 {
 "id": "keyterm:Disciple",
@@ -264,18 +264,18 @@
 "preferred_label": "сковорода"
 },
 {
-"id": "realia:Bowl",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "чаша"
-},
-{
 "id": "realia:Towel",
 "type": "realia",
 "confidence": 0.1282,
 "match_method": "canonical",
 "preferred_label": "Полотенце"
+},
+{
+"id": "realia:Bowl",
+"type": "realia",
+"confidence": 0.1282,
+"match_method": "canonical",
+"preferred_label": "чаша"
 },
 {
 "id": "realia:Image",
@@ -285,11 +285,11 @@
 "preferred_label": "Изображение"
 },
 {
-"id": "realia:Incense",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "Благовония"
+"preferred_label": "Елей помазания"
 },
 {
 "id": "realia:Lyre",
@@ -299,25 +299,25 @@
 "preferred_label": "Лира"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "Оливковое масло"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "Елей помазания"
-},
-{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "Свиток"
+},
+{
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Благовония"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "Оливковое масло"
 }
 ]
 }

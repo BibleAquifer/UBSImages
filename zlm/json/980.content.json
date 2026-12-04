@@ -209,18 +209,18 @@
 "preferred_label": "Surely!"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.23,
-"match_method": "canonical",
-"preferred_label": "Name"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.23,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.23,
+"match_method": "canonical",
+"preferred_label": "Name"
 },
 {
 "id": "keyterm:Judgment",
@@ -237,13 +237,6 @@
 "preferred_label": "Levi"
 },
 {
-"id": "person:Jannai",
-"type": "person",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "Jannai"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.1717,
@@ -256,20 +249,6 @@
 "confidence": 0.1717,
 "match_method": "canonical",
 "preferred_label": "Melchi"
-},
-{
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "Court Case"
-},
-{
-"id": "person:Matthat",
-"type": "person",
-"confidence": 0.1717,
-"match_method": "canonical",
-"preferred_label": "Matthat"
 },
 {
 "id": "person:Joseph.7",
@@ -286,60 +265,25 @@
 "preferred_label": "Cause of Joy"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.165,
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Pharisees"
+"preferred_label": "Court Case"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "person:Jannai",
+"type": "person",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Decided"
+"preferred_label": "Jannai"
 },
 {
-"id": "keyterm:Fast",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "person:Matthat",
+"type": "person",
+"confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "Abstain from Food"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Believe"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Bear Witness"
-},
-{
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Fornication"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Life"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "Resurrection"
+"preferred_label": "Matthat"
 },
 {
 "id": "person:Judas.2",
@@ -349,11 +293,18 @@
 "preferred_label": "Judas"
 },
 {
-"id": "keyterm:Friendship",
+"id": "keyterm:Anointed",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Friendship"
+"preferred_label": "Anointed"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Resurrection"
 },
 {
 "id": "keyterm:Discern",
@@ -363,11 +314,11 @@
 "preferred_label": "Discern"
 },
 {
-"id": "keyterm:Anointed",
+"id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "Anointed"
+"preferred_label": "Life"
 },
 {
 "id": "person:Lazarus.2",
@@ -375,6 +326,55 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "Lazarus"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Believe"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Fornication"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Bear Witness"
+},
+{
+"id": "keyterm:Fast",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Abstain from Food"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Pharisees"
+},
+{
+"id": "keyterm:Friendship",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Friendship"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "Decided"
 },
 {
 "id": "keyterm:Disciple",
@@ -398,25 +398,11 @@
 "preferred_label": "Cubit"
 },
 {
-"id": "realia:Denarius",
+"id": "realia:Grave",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "Denarius"
-},
-{
-"id": "realia:Myrrh",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "Myrrh"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "Myrrh"
+"preferred_label": "Grave"
 },
 {
 "id": "realia:House",
@@ -426,11 +412,11 @@
 "preferred_label": "House"
 },
 {
-"id": "realia:Grave",
+"id": "realia:Myrrh",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "Grave"
+"preferred_label": "Myrrh"
 },
 {
 "id": "realia:Temple",
@@ -438,6 +424,20 @@
 "confidence": 0.105,
 "match_method": "canonical",
 "preferred_label": "Temple"
+},
+{
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "Myrrh"
+},
+{
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "Denarius"
 }
 ]
 }

@@ -160,18 +160,18 @@
 "preferred_label": "offrande"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.2562,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
 "id": "person:Ornan",
 "type": "person",
 "confidence": 0.2562,
 "match_method": "canonical",
 "preferred_label": "Ornan"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2562,
+"match_method": "canonical",
+"preferred_label": "David"
 },
 {
 "id": "realia:WinnowingFork",
@@ -188,13 +188,6 @@
 "preferred_label": "aire de battage"
 },
 {
-"id": "realia:Barn",
-"type": "realia",
-"confidence": 0.1963,
-"match_method": "canonical",
-"preferred_label": "grenier"
-},
-{
 "id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.1963,
@@ -202,32 +195,11 @@
 "preferred_label": "char"
 },
 {
-"id": "place:BrookOfEgypt",
-"type": "place",
-"confidence": 0.1906,
+"id": "realia:Barn",
+"type": "realia",
+"confidence": 0.1963,
 "match_method": "canonical",
-"preferred_label": "torrent d’Égypte"
-},
-{
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Ophra"
-},
-{
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "Gédéon"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1906,
-"match_method": "canonical",
-"preferred_label": "prendre part"
+"preferred_label": "grenier"
 },
 {
 "id": "group:Abiezer",
@@ -237,11 +209,25 @@
 "preferred_label": "Abiézrites"
 },
 {
-"id": "person:Joash",
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "prendre part"
+},
+{
+"id": "place:BrookOfEgypt",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "torrent d’Égypte"
+},
+{
+"id": "person:Gideon",
 "type": "person",
 "confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Joas"
+"preferred_label": "Gédéon"
 },
 {
 "id": "person:Abiezer",
@@ -251,11 +237,18 @@
 "preferred_label": "Abiézer"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.1781,
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.1906,
 "match_method": "canonical",
-"preferred_label": "Écritures"
+"preferred_label": "Joas"
+},
+{
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.1906,
+"match_method": "canonical",
+"preferred_label": "Ophra"
 },
 {
 "id": "place:Euphrates",
@@ -272,11 +265,25 @@
 "preferred_label": "être obligé"
 },
 {
-"id": "person:Moses",
-"type": "person",
+"id": "place:Gilead",
+"type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Moïse"
+"preferred_label": "Galaad"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Un ange"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "se rebeller"
 },
 {
 "id": "place:Damascus",
@@ -286,11 +293,32 @@
 "preferred_label": "Damas"
 },
 {
-"id": "place:Gilead",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Moïse"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "Écritures"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1781,
+"match_method": "canonical",
+"preferred_label": "espérance"
+},
+{
+"id": "place:Midian",
 "type": "place",
 "confidence": 0.1781,
 "match_method": "canonical",
-"preferred_label": "Galaad"
+"preferred_label": "Madian"
 },
 {
 "id": "keyterm:Law",
@@ -307,34 +335,6 @@
 "preferred_label": "Israël"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "espérance"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "se rebeller"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Un ange"
-},
-{
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.1781,
-"match_method": "canonical",
-"preferred_label": "Madian"
-},
-{
 "id": "flora:Cumin",
 "type": "flora",
 "confidence": 0.1306,
@@ -349,20 +349,6 @@
 "preferred_label": "nielle"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "orge"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1181,
-"match_method": "canonical",
-"preferred_label": "épha"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.1181,
@@ -370,11 +356,11 @@
 "preferred_label": "verge"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "térébinthe"
+"preferred_label": "bâton"
 },
 {
 "id": "realia:Winepress",
@@ -384,11 +370,25 @@
 "preferred_label": "pressoir"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.1181,
 "match_method": "canonical",
-"preferred_label": "bâton"
+"preferred_label": "épha"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "térébinthe"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1181,
+"match_method": "canonical",
+"preferred_label": "orge"
 },
 {
 "id": "flora:OliveTree",

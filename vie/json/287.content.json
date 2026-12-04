@@ -138,13 +138,6 @@
 "preferred_label": "CHÚA"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2529,
-"match_method": "canonical",
-"preferred_label": "Sự sống"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.2529,
@@ -152,11 +145,11 @@
 "preferred_label": "Máu"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1929,
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2529,
 "match_method": "canonical",
-"preferred_label": "Đền Thờ"
+"preferred_label": "Sự sống"
 },
 {
 "id": "realia:Throne",
@@ -166,60 +159,18 @@
 "preferred_label": "Ngai"
 },
 {
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "Đền Thờ"
+},
+{
 "id": "place:Euphrates",
 "type": "place",
 "confidence": 0.1882,
 "match_method": "canonical",
 "preferred_label": "Sông Ơ-phơ-rát"
-},
-{
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Sự phán xét"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "thánh"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Lễ vật"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Cầu nguyện"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Nước"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Đời đời"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Mùi thơm đẹp lòng"
 },
 {
 "id": "keyterm:BowDown",
@@ -229,11 +180,32 @@
 "preferred_label": "Sấp mình"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Đời đời"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Sự phán xét"
+},
+{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "Trọn vẹn"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Tiếng nói không hình hài"
 },
 {
 "id": "keyterm:Defilement",
@@ -243,11 +215,39 @@
 "preferred_label": "Làm ô uế"
 },
 {
-"id": "deity:Voice",
-"type": "deity",
+"id": "keyterm:Kingdom",
+"type": "keyterm",
 "confidence": 0.1765,
 "match_method": "canonical",
-"preferred_label": "Tiếng nói không hình hài"
+"preferred_label": "Nước"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Lễ vật"
+},
+{
+"id": "keyterm:PleasingOdor",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Mùi thơm đẹp lòng"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "thánh"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Cầu nguyện"
 },
 {
 "id": "keyterm:Disciple",
@@ -264,18 +264,18 @@
 "preferred_label": "Vỉ nướng"
 },
 {
-"id": "realia:Bowl",
-"type": "realia",
-"confidence": 0.1282,
-"match_method": "canonical",
-"preferred_label": "chậu"
-},
-{
 "id": "realia:Towel",
 "type": "realia",
 "confidence": 0.1282,
 "match_method": "canonical",
 "preferred_label": "Khăn"
+},
+{
+"id": "realia:Bowl",
+"type": "realia",
+"confidence": 0.1282,
+"match_method": "canonical",
+"preferred_label": "chậu"
 },
 {
 "id": "realia:Image",
@@ -285,11 +285,11 @@
 "preferred_label": "hình tượng"
 },
 {
-"id": "realia:Incense",
+"id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "hương"
+"preferred_label": "dầu xức"
 },
 {
 "id": "realia:Lyre",
@@ -299,25 +299,25 @@
 "preferred_label": "Đàn lia"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "dầu ô-liu"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "dầu xức"
-},
-{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
 "preferred_label": "Cuộn sách"
+},
+{
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "hương"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "dầu ô-liu"
 }
 ]
 }

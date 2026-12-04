@@ -296,6 +296,27 @@
 "preferred_label": "背叛"
 },
 {
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.162,
+"match_method": "canonical",
+"preferred_label": "马"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.162,
+"match_method": "canonical",
+"preferred_label": "蛇"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.162,
+"match_method": "canonical",
+"preferred_label": "牛"
+},
+{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.162,
@@ -310,25 +331,53 @@
 "preferred_label": "船"
 },
 {
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.162,
+"id": "keyterm:Midheaven",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "牛"
+"preferred_label": "空中"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.162,
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "马"
+"preferred_label": "灾祸"
 },
 {
-"id": "fauna:Snake",
-"type": "fauna",
-"confidence": 0.162,
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "蛇"
+"preferred_label": "爱"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "扫罗"
+},
+{
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "约"
+},
+{
+"id": "person:Jonathan.3",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "约拿单"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "训诲"
 },
 {
 "id": "keyterm:Woe",
@@ -345,67 +394,11 @@
 "preferred_label": "使承受为业"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "身体（肉体）"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "巴比伦"
-},
-{
-"id": "person:Saul.2",
+"id": "person:Abraham",
 "type": "person",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "扫罗"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "训诲"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "力量"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "摩押"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
-"id": "keyterm:Midheaven",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "空中"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "爱"
+"preferred_label": "亚伯拉罕"
 },
 {
 "id": "place:Edom",
@@ -415,6 +408,13 @@
 "preferred_label": "以东"
 },
 {
+"id": "keyterm:Strength",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "力量"
+},
+{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.161,
@@ -422,11 +422,11 @@
 "preferred_label": "埃及"
 },
 {
-"id": "person:Abraham",
-"type": "person",
+"id": "place:Moab",
+"type": "place",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "亚伯拉罕"
+"preferred_label": "摩押"
 },
 {
 "id": "place:Bozrah.2",
@@ -436,25 +436,11 @@
 "preferred_label": "波斯拉（以东）"
 },
 {
-"id": "person:Jonathan.3",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "约拿单"
-},
-{
-"id": "keyterm:Disaster",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "灾祸"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "一位天使"
+"preferred_label": "身体（肉体）"
 },
 {
 "id": "place:Lebanon",
@@ -464,11 +450,25 @@
 "preferred_label": "黎巴嫩"
 },
 {
-"id": "keyterm:Covenant",
-"type": "keyterm",
+"id": "place:Babylon",
+"type": "place",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "约"
+"preferred_label": "巴比伦"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "一位天使"
 },
 {
 "id": "fauna:BarnOwl",
@@ -499,25 +499,11 @@
 "preferred_label": "鱼鹰"
 },
 {
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "香柏树"
-},
-{
-"id": "realia:Trumpet",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "号"
-},
-{
-"id": "fauna:Wolf",
+"id": "fauna:Falcon",
 "type": "fauna",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "豺狼"
+"preferred_label": "隼"
 },
 {
 "id": "fauna:Bird",
@@ -527,39 +513,11 @@
 "preferred_label": "鸟"
 },
 {
-"id": "fauna:Leopard",
-"type": "fauna",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "豹"
-},
-{
-"id": "realia:WingedCreature",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "有翼活物"
-},
-{
-"id": "flora:Papyrus",
+"id": "flora:Cedar",
 "type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "蒲草"
-},
-{
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "战车"
-},
-{
-"id": "realia:RamsHorn",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "羊角号"
+"preferred_label": "香柏树"
 },
 {
 "id": "flora:Vine",
@@ -569,11 +527,25 @@
 "preferred_label": "葡萄树"
 },
 {
-"id": "fauna:Falcon",
+"id": "fauna:Wolf",
 "type": "fauna",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "隼"
+"preferred_label": "豺狼"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "战车"
+},
+{
+"id": "flora:Papyrus",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "蒲草"
 },
 {
 "id": "fauna:Crow",
@@ -581,6 +553,34 @@
 "confidence": 0.101,
 "match_method": "canonical",
 "preferred_label": "乌鸦"
+},
+{
+"id": "fauna:Leopard",
+"type": "fauna",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "豹"
+},
+{
+"id": "realia:Trumpet",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "号"
+},
+{
+"id": "realia:RamsHorn",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "羊角号"
+},
+{
+"id": "realia:WingedCreature",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "有翼活物"
 }
 ]
 }

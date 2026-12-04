@@ -359,32 +359,11 @@
 "preferred_label": "حِثّ"
 },
 {
-"id": "group:Hivites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "الحويون"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "الكنعانيون"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "الأموريون"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "الحثيون"
 },
 {
 "id": "place:Canaan",
@@ -399,6 +378,27 @@
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "اليَبُوسِيُّون"
+},
+{
+"id": "group:Hivites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "الحويون"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "الأموريون"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "الحثيون"
 },
 {
 "id": "realia:Wine",
@@ -422,13 +422,6 @@
 "preferred_label": "جَدْي"
 },
 {
-"id": "keyterm:BearTheConsequencesOf",
-"type": "keyterm",
-"confidence": 0.2188,
-"match_method": "canonical",
-"preferred_label": "تَحَمَّلَ عَوَاقِبَ"
-},
-{
 "id": "keyterm:EnticedToServe",
 "type": "keyterm",
 "confidence": 0.2188,
@@ -443,11 +436,11 @@
 "preferred_label": "أَنْ يَقْسِمَ"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.2181,
+"id": "keyterm:BearTheConsequencesOf",
+"type": "keyterm",
+"confidence": 0.2188,
 "match_method": "canonical",
-"preferred_label": "حَمَل"
+"preferred_label": "تَحَمَّلَ عَوَاقِبَ"
 },
 {
 "id": "fauna:Flock",
@@ -457,6 +450,13 @@
 "preferred_label": "قطيع"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.2181,
+"match_method": "canonical",
+"preferred_label": "حَمَل"
+},
+{
 "id": "keyterm:FundamentalPrinciples",
 "type": "keyterm",
 "confidence": 0.1635,
@@ -464,46 +464,18 @@
 "preferred_label": "أرْكانٌ أساسِيَّةٌ"
 },
 {
-"id": "place:East",
-"type": "place",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "المشرق"
-},
-{
-"id": "keyterm:Salvation",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "خَلَاص"
+"preferred_label": "حقاً!"
 },
 {
-"id": "keyterm:IntactState",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "سلام"
-},
-{
-"id": "keyterm:ComeOn",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "هَيَّا!"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "أمميون"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
+"preferred_label": "عهد"
 },
 {
 "id": "keyterm:Ought",
@@ -513,18 +485,53 @@
 "preferred_label": "مُلْتَزِم"
 },
 {
-"id": "keyterm:LongFor",
+"id": "keyterm:ComeOn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "اشتاق إلى"
+"preferred_label": "هَيَّا!"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Rational",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "مقدس"
+"preferred_label": "عَقْلِيّ"
+},
+{
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "قَسَم"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "عَمَل"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "إِدْرَاك"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "كَامِل"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "التَّصَرُّفُ بِبِرّ"
 },
 {
 "id": "keyterm:Instruction",
@@ -532,6 +539,69 @@
 "confidence": 0.1594,
 "match_method": "canonical",
 "preferred_label": "تعليم"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "صَموئِيل"
+},
+{
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "يَشْتَرِك"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "سلام"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "يُمَلِّكُ"
+},
+{
+"id": "keyterm:LongFor",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "اشتاق إلى"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "خَلَاص"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "أمميون"
+},
+{
+"id": "keyterm:Unadulterated",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "عَدِيمُ الْغِشِّ"
 },
 {
 "id": "keyterm:Dispossess",
@@ -548,18 +618,11 @@
 "preferred_label": "تَقْدِمَة"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "عنيد"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "التَّصَرُّفُ بِبِرّ"
+"preferred_label": "مقدس"
 },
 {
 "id": "place:Bashan",
@@ -569,76 +632,6 @@
 "preferred_label": "بَاشَان"
 },
 {
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "صَموئِيل"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "إِدْرَاك"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
-"id": "keyterm:Rational",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "عَقْلِيّ"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "يَشْتَرِك"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "عَمَل"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "كَامِل"
-},
-{
-"id": "keyterm:Unadulterated",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "عَدِيمُ الْغِشِّ"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "قَسَم"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "حقاً!"
-},
-{
 "id": "place:Lebanon",
 "type": "place",
 "confidence": 0.1594,
@@ -646,11 +639,18 @@
 "preferred_label": "لُبْنَانَ"
 },
 {
-"id": "keyterm:Covenant",
+"id": "keyterm:Stubborn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "عهد"
+"preferred_label": "عنيد"
+},
+{
+"id": "place:East",
+"type": "place",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "المشرق"
 },
 {
 "id": "flora:Wheat",
@@ -660,13 +660,6 @@
 "preferred_label": "قَمْح"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "بَيْت"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1588,
@@ -674,39 +667,11 @@
 "preferred_label": "بَقَر"
 },
 {
-"id": "realia:Cloak",
+"id": "realia:House",
 "type": "realia",
-"confidence": 0.0994,
+"confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "رِدَاء"
-},
-{
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "شجر البلسان"
-},
-{
-"id": "realia:Cup",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "كَأْس"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "مال"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "مُرّ"
+"preferred_label": "بَيْت"
 },
 {
 "id": "fauna:Dove",
@@ -716,6 +681,20 @@
 "preferred_label": "حمامة"
 },
 {
+"id": "realia:Cup",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "كَأْس"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "رِدَاء"
+},
+{
 "id": "flora:Sorghum",
 "type": "flora",
 "confidence": 0.0994,
@@ -723,11 +702,32 @@
 "preferred_label": "ذُرَة بيضاء"
 },
 {
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "مُرّ"
+},
+{
 "id": "realia:Skin-bottle",
 "type": "realia",
 "confidence": 0.0994,
 "match_method": "canonical",
 "preferred_label": "قربة"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "مال"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "شجر البلسان"
 }
 ]
 }

@@ -349,18 +349,18 @@
 "preferred_label": "کفتار"
 },
 {
-"id": "fauna:Bear",
-"type": "fauna",
-"confidence": 0.3518,
-"match_method": "canonical",
-"preferred_label": "خرس"
-},
-{
 "id": "fauna:Lion",
 "type": "fauna",
 "confidence": 0.3518,
 "match_method": "canonical",
 "preferred_label": "شیر"
+},
+{
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 0.3518,
+"match_method": "canonical",
+"preferred_label": "خرس"
 },
 {
 "id": "fauna:Ostrich",
@@ -384,27 +384,6 @@
 "preferred_label": "طلبیدن"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.2176,
-"match_method": "canonical",
-"preferred_label": "سلامتی"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2176,
-"match_method": "canonical",
-"preferred_label": "مقدس"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2176,
-"match_method": "canonical",
-"preferred_label": "آسمان"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2176,
@@ -419,6 +398,13 @@
 "preferred_label": "دیوها"
 },
 {
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.2176,
+"match_method": "canonical",
+"preferred_label": "سلامتی"
+},
+{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.2176,
@@ -426,11 +412,25 @@
 "preferred_label": "نجاست"
 },
 {
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2176,
+"match_method": "canonical",
+"preferred_label": "مقدس"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.2176,
 "match_method": "canonical",
 "preferred_label": "عیسی"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2176,
+"match_method": "canonical",
+"preferred_label": "آسمان"
 },
 {
 "id": "fauna:Dog",
@@ -447,48 +447,6 @@
 "preferred_label": "حاصور"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "سوگند یاد کردن"
-},
-{
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "تعیین کردن"
-},
-{
-"id": "keyterm:Mischief",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "شرارت"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "به تصاحب درآوردن"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "سبط یهودا"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "بابل"
-},
-{
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
 "confidence": 0.1588,
@@ -496,25 +454,18 @@
 "preferred_label": "برای خود عزت و جلال آوردن"
 },
 {
-"id": "person:GenericPerson",
+"id": "person:Samson",
 "type": "person",
 "confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "یک شخص"
+"preferred_label": "سامسون"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "هدیه"
-},
-{
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "حقیقی"
+"preferred_label": "عهد"
 },
 {
 "id": "person:Judah.4",
@@ -524,11 +475,60 @@
 "preferred_label": "یهودا"
 },
 {
-"id": "person:Israel",
+"id": "keyterm:Mischief",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "شرارت"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "سبط یهودا"
+},
+{
+"id": "person:GenericPerson",
 "type": "person",
 "confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "اسرائیل"
+"preferred_label": "یک شخص"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "به تصاحب درآوردن"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "برکت دادن"
+},
+{
+"id": "keyterm:DetestedThing",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "چیز نفرت‌انگیز"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "پاک"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1588,
+"match_method": "canonical",
+"preferred_label": "هدیه"
 }
 ]
 }

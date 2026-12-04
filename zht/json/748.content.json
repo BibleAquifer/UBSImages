@@ -242,18 +242,18 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2963,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
 "id": "realia:Staff",
 "type": "realia",
 "confidence": 0.2963,
 "match_method": "canonical",
 "preferred_label": "杖"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2963,
+"match_method": "canonical",
+"preferred_label": "房屋"
 },
 {
 "id": "realia:MeasuringRod",
@@ -277,18 +277,18 @@
 "preferred_label": "肘"
 },
 {
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.2281,
+"match_method": "canonical",
+"preferred_label": "俯伏敬拜"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
 "preferred_label": "約翰（施洗約翰）"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2281,
-"match_method": "canonical",
-"preferred_label": "以色列"
 },
 {
 "id": "keyterm:LeanOn",
@@ -298,11 +298,11 @@
 "preferred_label": "倚靠"
 },
 {
-"id": "keyterm:BowDown",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
-"preferred_label": "俯伏敬拜"
+"preferred_label": "以色列"
 },
 {
 "id": "realia:SourWine",
@@ -312,11 +312,11 @@
 "preferred_label": "醋"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Doorstep",
 "type": "realia",
 "confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "根基"
+"preferred_label": "門檻"
 },
 {
 "id": "flora:Grass",
@@ -326,13 +326,6 @@
 "preferred_label": "草"
 },
 {
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1681,
-"match_method": "canonical",
-"preferred_label": "門檻"
-},
-{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1681,
@@ -340,11 +333,11 @@
 "preferred_label": "聖殿"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1641,
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "審判"
+"preferred_label": "根基"
 },
 {
 "id": "place:Euphrates",
@@ -354,25 +347,11 @@
 "preferred_label": "幼發拉底河"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "猶大人"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "以利亞"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "尼羅河"
+"preferred_label": "亞舍拉"
 },
 {
 "id": "keyterm:Truth",
@@ -382,6 +361,20 @@
 "preferred_label": "信實（誠實）"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "尼羅河"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "審判"
+},
+{
 "id": "place:Cush.2",
 "type": "place",
 "confidence": 0.1641,
@@ -389,18 +382,11 @@
 "preferred_label": "古實"
 },
 {
-"id": "deity:Asherah",
-"type": "deity",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "亞舍拉"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "天使"
+"preferred_label": "以利亞"
 },
 {
 "id": "person:Jesus.2",
@@ -410,11 +396,18 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "flora:Cattails",
-"type": "flora",
-"confidence": 0.1103,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "香蒲"
+"preferred_label": "猶大人"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "天使"
 },
 {
 "id": "realia:Crown.2",
@@ -424,32 +417,11 @@
 "preferred_label": "冠冕"
 },
 {
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "蒺藜"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "王冠"
-},
-{
-"id": "realia:Pen",
-"type": "realia",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "筆"
-},
-{
-"id": "flora:LotusPlants",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "蓮葉植物"
 },
 {
 "id": "realia:Ink",
@@ -466,11 +438,39 @@
 "preferred_label": "皂莢木"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
+"id": "flora:LotusPlants",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "蓮葉植物"
+},
+{
+"id": "flora:Cattails",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "香蒲"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "蒺藜"
+},
+{
+"id": "realia:Pen",
+"type": "realia",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "筆"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "豺狗"
+"preferred_label": "木偶"
 },
 {
 "id": "realia:Thread",
@@ -480,11 +480,18 @@
 "preferred_label": "線"
 },
 {
-"id": "realia:Room",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "房間"
+"preferred_label": "黑刺李"
+},
+{
+"id": "flora:Papyrus",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "蒲草"
 },
 {
 "id": "realia:Lamp",
@@ -508,18 +515,18 @@
 "preferred_label": "細麻布"
 },
 {
-"id": "flora:Papyrus",
-"type": "flora",
+"id": "fauna:Jackal",
+"type": "fauna",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "蒲草"
+"preferred_label": "豺狗"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Room",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "木偶"
+"preferred_label": "房間"
 },
 {
 "id": "realia:CityWall",
@@ -527,13 +534,6 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "城牆"
-},
-{
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "黑刺李"
 }
 ]
 }

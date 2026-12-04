@@ -236,13 +236,6 @@
 "preferred_label": "león"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2935,
-"match_method": "canonical",
-"preferred_label": "cielo"
-},
-{
 "id": "person:Aaron",
 "type": "person",
 "confidence": 0.2935,
@@ -255,6 +248,13 @@
 "confidence": 0.2935,
 "match_method": "canonical",
 "preferred_label": "habilidad"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2935,
+"match_method": "canonical",
+"preferred_label": "cielo"
 },
 {
 "id": "realia:Rod",
@@ -285,13 +285,6 @@
 "preferred_label": "Satanás"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.229,
-"match_method": "canonical",
-"preferred_label": "Faraón"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.229,
@@ -299,11 +292,18 @@
 "preferred_label": "Egipto"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
+"id": "keyterm:Authority.2",
+"type": "keyterm",
 "confidence": 0.229,
 "match_method": "canonical",
-"preferred_label": "Un ángel"
+"preferred_label": "autoridad"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.229,
+"match_method": "canonical",
+"preferred_label": "Faraón"
 },
 {
 "id": "person:Hophra",
@@ -313,11 +313,11 @@
 "preferred_label": "Hofra"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.229,
 "match_method": "canonical",
-"preferred_label": "autoridad"
+"preferred_label": "Un ángel"
 },
 {
 "id": "keyterm:Kind.2",
@@ -341,46 +341,11 @@
 "preferred_label": "víbora"
 },
 {
-"id": "keyterm:Appoint",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "designar"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "Moisés"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "Babilonia"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "dar testimonio"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "mandamiento"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "río Nilo"
+"preferred_label": "postrarse"
 },
 {
 "id": "keyterm:Utterance",
@@ -390,25 +355,25 @@
 "preferred_label": "profecía"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "río Nilo"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "mandamiento"
+},
+{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.1645,
 "match_method": "canonical",
 "preferred_label": "Filistea"
-},
-{
-"id": "keyterm:BowDown",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "postrarse"
-},
-{
-"id": "keyterm:Curse",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "maldecir"
 },
 {
 "id": "person:Nebuchadnezzar",
@@ -432,6 +397,27 @@
 "preferred_label": "Jesús"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "dar testimonio"
+},
+{
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "maldecir"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "Moisés"
+},
+{
 "id": "keyterm:Lamentation",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -439,11 +425,18 @@
 "preferred_label": "lamento"
 },
 {
-"id": "fauna:Bear",
-"type": "fauna",
-"confidence": 0.111,
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "oso"
+"preferred_label": "designar"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "Babilonia"
 },
 {
 "id": "fauna:Frog",
@@ -460,6 +453,13 @@
 "preferred_label": "leopardo"
 },
 {
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 0.111,
+"match_method": "canonical",
+"preferred_label": "oso"
+},
+{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.111,
@@ -474,39 +474,11 @@
 "preferred_label": "espada"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "asno"
-},
-{
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "camello"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "cordero"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "corona"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "hiena"
 },
 {
 "id": "flora:Vine",
@@ -516,11 +488,39 @@
 "preferred_label": "vid"
 },
 {
+"id": "fauna:Camel",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "camello"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "asno"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "vino"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "cordero"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "hiena"
 }
 ]
 }

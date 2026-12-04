@@ -94,18 +94,18 @@
 "preferred_label": "داود"
 },
 {
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.39,
-"match_method": "canonical",
-"preferred_label": "صنايعي"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.39,
 "match_method": "canonical",
 "preferred_label": "بيت"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.39,
+"match_method": "canonical",
+"preferred_label": "صنايعي"
 },
 {
 "id": "realia:StonePlane",
@@ -115,18 +115,18 @@
 "preferred_label": "فارة حجر"
 },
 {
-"id": "person:Jude",
-"type": "person",
-"confidence": 0.3083,
-"match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
 "id": "person:Simon.3",
 "type": "person",
 "confidence": 0.3083,
 "match_method": "canonical",
 "preferred_label": "سمعان"
+},
+{
+"id": "person:Jude",
+"type": "person",
+"confidence": 0.3083,
+"match_method": "canonical",
+"preferred_label": "يهوذا"
 },
 {
 "id": "person:Hiram",
@@ -143,11 +143,11 @@
 "preferred_label": "يعقوب"
 },
 {
-"id": "place:Ammon",
+"id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "عمون"
+"preferred_label": "أورشليم"
 },
 {
 "id": "place:Tyre",
@@ -157,11 +157,11 @@
 "preferred_label": "صور"
 },
 {
-"id": "place:Jerusalem",
+"id": "place:Ammon",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "أورشليم"
+"preferred_label": "عمون"
 },
 {
 "id": "group:Ammon",
@@ -171,18 +171,18 @@
 "preferred_label": "عمونيين"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "ملاك"
-},
-{
 "id": "person:Mary",
 "type": "person",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "مريم"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "ملاك"
 },
 {
 "id": "person:Joseph.3",
@@ -199,13 +199,6 @@
 "preferred_label": "أرز"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "الرب"
-},
-{
 "id": "person:Joseph.4",
 "type": "person",
 "confidence": 0.1875,
@@ -213,32 +206,18 @@
 "preferred_label": "يوسف"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "الرب"
+},
+{
 "id": "realia:Saw",
 "type": "realia",
 "confidence": 0.1608,
 "match_method": "canonical",
 "preferred_label": "منشار"
-},
-{
-"id": "realia:Stylus.2",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "مرقم"
-},
-{
-"id": "realia:Compass",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "فرجار"
-},
-{
-"id": "realia:Skin",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "جلد"
 },
 {
 "id": "realia:BrickMold",
@@ -255,25 +234,25 @@
 "preferred_label": "إزميل"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "realia:Compass",
+"type": "realia",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "ماعز"
+"preferred_label": "فرجار"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Skin",
 "type": "realia",
-"confidence": 0.1275,
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "أساس"
+"preferred_label": "جلد"
 },
 {
-"id": "realia:Axe",
+"id": "realia:Stylus.2",
 "type": "realia",
-"confidence": 0.1275,
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "فاس"
+"preferred_label": "مرقم"
 },
 {
 "id": "realia:Rod",
@@ -283,11 +262,18 @@
 "preferred_label": "عصاية"
 },
 {
-"id": "realia:HewnStone",
-"type": "realia",
+"id": "fauna:Flock",
+"type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "حجر منحوت"
+"preferred_label": "قطيع"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "ماعز"
 },
 {
 "id": "realia:Staff",
@@ -304,11 +290,25 @@
 "preferred_label": "قصبة قياس"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Axe",
+"type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "قطيع"
+"preferred_label": "فاس"
+},
+{
+"id": "realia:HewnStone",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "حجر منحوت"
+},
+{
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "أساس"
 }
 ]
 }

@@ -137,11 +137,18 @@
 "preferred_label": "إسرائيل"
 },
 {
-"id": "person:Amaziah",
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "أمصيا"
+"preferred_label": "يهوذا"
+},
+{
+"id": "person:Joash.4",
+"type": "person",
+"confidence": 0.25,
+"match_method": "canonical",
+"preferred_label": "يوآش"
 },
 {
 "id": "group:Judah",
@@ -158,18 +165,11 @@
 "preferred_label": "الرب"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Amaziah",
 "type": "person",
 "confidence": 0.25,
 "match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
-"id": "person:Joash.4",
-"type": "person",
-"confidence": 0.25,
-"match_method": "canonical",
-"preferred_label": "يوآش"
+"preferred_label": "أمصيا"
 },
 {
 "id": "place:Lebanon",
@@ -193,13 +193,6 @@
 "preferred_label": "أرز"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
-"confidence": 0.1861,
-"match_method": "canonical",
-"preferred_label": "بحر الجليل"
-},
-{
 "id": "person:Andrew",
 "type": "person",
 "confidence": 0.1861,
@@ -207,25 +200,11 @@
 "preferred_label": "أندراوس"
 },
 {
-"id": "person:Zebah",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "زبَح"
-},
-{
-"id": "place:Memphis",
+"id": "place:GalileeSea",
 "type": "place",
-"confidence": 0.175,
+"confidence": 0.1861,
 "match_method": "canonical",
-"preferred_label": "منف"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "غبي"
+"preferred_label": "بحر الجليل"
 },
 {
 "id": "person:Peter",
@@ -235,11 +214,18 @@
 "preferred_label": "بطرس"
 },
 {
-"id": "person:Zalmunna",
-"type": "person",
+"id": "place:Memphis",
+"type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "صلمناع"
+"preferred_label": "منف"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "كامل"
 },
 {
 "id": "keyterm:Saying",
@@ -249,18 +235,25 @@
 "preferred_label": "مَثَل"
 },
 {
-"id": "keyterm:Dispossess",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "يطرد ويمتلك"
+"preferred_label": "يجرّب"
 },
 {
-"id": "place:Egypt",
+"id": "person:Zalmunna",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "صلمناع"
+},
+{
+"id": "place:Succoth",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "مصر"
+"preferred_label": "سكوت"
 },
 {
 "id": "keyterm:Bless",
@@ -277,32 +270,18 @@
 "preferred_label": "جدعون"
 },
 {
-"id": "place:Succoth",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "يطرد ويمتلك"
+},
+{
+"id": "place:Egypt",
 "type": "place",
 "confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "سكوت"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "كامل"
-},
-{
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "يجرّب"
-},
-{
-"id": "person:Job",
-"type": "person",
-"confidence": 0.175,
-"match_method": "canonical",
-"preferred_label": "أيوب"
+"preferred_label": "مصر"
 },
 {
 "id": "person:Jesus.2",
@@ -312,18 +291,39 @@
 "preferred_label": "يسوع"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.115,
+"id": "person:Job",
+"type": "person",
+"confidence": 0.175,
 "match_method": "canonical",
-"preferred_label": "شعير"
+"preferred_label": "أيوب"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "غبي"
+},
+{
+"id": "person:Zebah",
+"type": "person",
+"confidence": 0.175,
+"match_method": "canonical",
+"preferred_label": "زبَح"
+},
+{
+"id": "realia:Pit",
+"type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "نعامة"
+"preferred_label": "حفرة"
+},
+{
+"id": "realia:CastingNet",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "شبكة طرح"
 },
 {
 "id": "fauna:Fish",
@@ -333,27 +333,6 @@
 "preferred_label": "سمك"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "ابن آوى"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "قروش"
-},
-{
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "شوك"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.115,
@@ -361,11 +340,25 @@
 "preferred_label": "قمح"
 },
 {
-"id": "realia:CastingNet",
-"type": "realia",
+"id": "fauna:Owl",
+"type": "fauna",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "شبكة طرح"
+"preferred_label": "بومة"
+},
+{
+"id": "flora:Weed",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "زوان"
+},
+{
+"id": "fauna:Ostrich",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "نعامة"
 },
 {
 "id": "flora:Lily",
@@ -382,6 +375,20 @@
 "preferred_label": "سفينة"
 },
 {
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "شوك"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "ابن آوى"
+},
+{
 "id": "flora:Sandalwood",
 "type": "flora",
 "confidence": 0.115,
@@ -389,25 +396,18 @@
 "preferred_label": "صندل"
 },
 {
-"id": "flora:Weed",
+"id": "flora:Barley",
 "type": "flora",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "زوان"
+"preferred_label": "شعير"
 },
 {
-"id": "fauna:Owl",
-"type": "fauna",
-"confidence": 0.115,
-"match_method": "canonical",
-"preferred_label": "بومة"
-},
-{
-"id": "realia:Pit",
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.115,
 "match_method": "canonical",
-"preferred_label": "حفرة"
+"preferred_label": "قروش"
 }
 ]
 }

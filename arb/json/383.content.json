@@ -184,13 +184,6 @@
 "preferred_label": "مَنُوح"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.185,
-"match_method": "canonical",
-"preferred_label": "بَيْت"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.185,
@@ -198,11 +191,11 @@
 "preferred_label": "كَرْمَة"
 },
 {
-"id": "realia:Skin-bottle",
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "قربة"
+"preferred_label": "بَيْت"
 },
 {
 "id": "realia:Wine",
@@ -210,6 +203,13 @@
 "confidence": 0.185,
 "match_method": "canonical",
 "preferred_label": "خَمْر"
+},
+{
+"id": "realia:Skin-bottle",
+"type": "realia",
+"confidence": 0.185,
+"match_method": "canonical",
+"preferred_label": "قربة"
 },
 {
 "id": "place:Tabor.2",
@@ -226,67 +226,11 @@
 "preferred_label": "ٱلْعَدُلَّامِيُّونَ"
 },
 {
-"id": "keyterm:Serve.2",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "يُسْتَعْبَد"
-},
-{
-"id": "place:Adullam",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "عَدُلَّامُ"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "مقدس"
-},
-{
-"id": "person:Saul.2",
+"id": "person:Jesse",
 "type": "person",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "شَاوُل"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "تَقْدِمَة"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "بَيْت إِيل"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "وَصِيَّة"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "داود"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "محبة"
+"preferred_label": "يَسَّى"
 },
 {
 "id": "person:Samson",
@@ -296,6 +240,34 @@
 "preferred_label": "شَمْشون"
 },
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "محبة"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "شَاوُل"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "وَصِيَّة"
+},
+{
+"id": "keyterm:Serve.2",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "يُسْتَعْبَد"
+},
+{
 "id": "person:Gideon",
 "type": "person",
 "confidence": 0.1725,
@@ -303,18 +275,46 @@
 "preferred_label": "جِدْعُون"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "تَقْدِمَة"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "مقدس"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "بَيْت إِيل"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "داود"
+},
+{
+"id": "place:Adullam",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "عَدُلَّامُ"
+},
+{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "مَلَاك"
-},
-{
-"id": "person:Jesse",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "يَسَّى"
 },
 {
 "id": "fauna:Wolf",
@@ -331,11 +331,11 @@
 "preferred_label": "نَمِر"
 },
 {
-"id": "realia:Ephah",
-"type": "realia",
+"id": "fauna:Lion",
+"type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "إيفة"
+"preferred_label": "أَسَد"
 },
 {
 "id": "realia:UnleavenedBread",
@@ -345,11 +345,11 @@
 "preferred_label": "فَطِير"
 },
 {
-"id": "realia:MoltenImage",
+"id": "realia:Basket",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "تمثال مسبوك"
+"preferred_label": "سَلَّة"
 },
 {
 "id": "flora:Wheat",
@@ -359,32 +359,11 @@
 "preferred_label": "قَمْح"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "بُطْم"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "بَقَر"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "سَلَّة"
-},
-{
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "أَسَد"
 },
 {
 "id": "fauna:Donkey",
@@ -399,6 +378,27 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "بَلُّوط"
+},
+{
+"id": "realia:Ephah",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "إيفة"
+},
+{
+"id": "realia:MoltenImage",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "تمثال مسبوك"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "بُطْم"
 }
 ]
 }

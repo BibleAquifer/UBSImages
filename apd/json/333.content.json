@@ -114,6 +114,13 @@
 "preferred_label": "حمل"
 },
 {
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.3785,
+"match_method": "canonical",
+"preferred_label": "زيت المسحة"
+},
+{
 "id": "realia:Cake",
 "type": "realia",
 "confidence": 0.3785,
@@ -128,11 +135,11 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.3785,
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.3538,
 "match_method": "canonical",
-"preferred_label": "زيت المسحة"
+"preferred_label": "هارون"
 },
 {
 "id": "deity:Lord",
@@ -149,25 +156,11 @@
 "preferred_label": "تقدمة"
 },
 {
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.3538,
-"match_method": "canonical",
-"preferred_label": "هارون"
-},
-{
 "id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.2692,
 "match_method": "canonical",
 "preferred_label": "يوسف"
-},
-{
-"id": "realia:TentOfMeeting",
-"type": "realia",
-"confidence": 0.2092,
-"match_method": "canonical",
-"preferred_label": "خيمة الاجتماع"
 },
 {
 "id": "fauna:Bull",
@@ -184,18 +177,18 @@
 "preferred_label": "خمرة"
 },
 {
+"id": "realia:TentOfMeeting",
+"type": "realia",
+"confidence": 0.2092,
+"match_method": "canonical",
+"preferred_label": "خيمة الاجتماع"
+},
+{
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "دبح"
-},
-{
-"id": "group:Nazirite",
-"type": "group",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "نذيرين"
 },
 {
 "id": "keyterm:Consecration.2",
@@ -212,18 +205,18 @@
 "preferred_label": "فرعون"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "موسى"
-},
-{
-"id": "keyterm:Priesthood",
+"id": "keyterm:Smear",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "كهنوت"
+"preferred_label": "مسح"
+},
+{
+"id": "group:Nazirite",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "نذيرين"
 },
 {
 "id": "person:Gideon",
@@ -233,6 +226,13 @@
 "preferred_label": "جدعون"
 },
 {
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "موسى"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1846,
@@ -240,11 +240,18 @@
 "preferred_label": "يغلط"
 },
 {
-"id": "keyterm:Smear",
+"id": "keyterm:Priesthood",
 "type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "مسح"
+"preferred_label": "كهنوت"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "قطيع"
 },
 {
 "id": "fauna:Goat",
@@ -252,6 +259,13 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "ماعز"
+},
+{
+"id": "fauna:Kid",
+"type": "fauna",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "جدي"
 },
 {
 "id": "realia:Ephah",
@@ -266,20 +280,6 @@
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "بطم"
-},
-{
-"id": "fauna:Kid",
-"type": "fauna",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "جدي"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "قطيع"
 }
 ]
 }

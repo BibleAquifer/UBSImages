@@ -355,13 +355,6 @@
 "preferred_label": "Cây thông Aleppo"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "dầu ô-liu"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.3419,
@@ -369,11 +362,11 @@
 "preferred_label": "dầu xức"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.3333,
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.3419,
 "match_method": "canonical",
-"preferred_label": "Trái vả"
+"preferred_label": "dầu ô-liu"
 },
 {
 "id": "flora:Grain",
@@ -381,6 +374,13 @@
 "confidence": 0.3333,
 "match_method": "canonical",
 "preferred_label": "Ngũ cốc"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.3333,
+"match_method": "canonical",
+"preferred_label": "Trái vả"
 },
 {
 "id": "fauna:Mule",
@@ -397,18 +397,18 @@
 "preferred_label": "nhà"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2173,
-"match_method": "canonical",
-"preferred_label": "Tin"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.2173,
 "match_method": "canonical",
 "preferred_label": "Rao giảng"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2173,
+"match_method": "canonical",
+"preferred_label": "Tin"
 },
 {
 "id": "person:Jesus.2",
@@ -425,13 +425,6 @@
 "preferred_label": "Làm môn đệ"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.216,
-"match_method": "canonical",
-"preferred_label": "Lúa mạch"
-},
-{
 "id": "realia:Must",
 "type": "realia",
 "confidence": 0.216,
@@ -439,18 +432,11 @@
 "preferred_label": "Rượu mới"
 },
 {
-"id": "person:Baal-hanan.2",
-"type": "person",
-"confidence": 0.1625,
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.216,
 "match_method": "canonical",
-"preferred_label": "Ba-anh Ha-nan"
-},
-{
-"id": "person:Joash.8",
-"type": "person",
-"confidence": 0.1625,
-"match_method": "canonical",
-"preferred_label": "Giô-ách"
+"preferred_label": "Lúa mạch"
 },
 {
 "id": "keyterm:Parable",
@@ -460,11 +446,25 @@
 "preferred_label": "Ẩn dụ"
 },
 {
+"id": "person:Joash.8",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "Giô-ách"
+},
+{
 "id": "group:Gederah",
 "type": "group",
 "confidence": 0.1625,
 "match_method": "canonical",
 "preferred_label": "Người Ghê-đe-ra"
+},
+{
+"id": "person:Baal-hanan.2",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "Ba-anh Ha-nan"
 },
 {
 "id": "flora:Myrtle",
@@ -474,27 +474,6 @@
 "preferred_label": "Cây sim"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "người Phi-li-tin"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Đức Thánh Linh"
-},
-{
-"id": "place:Gederah",
-"type": "place",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Ghê-đê-ra"
-},
-{
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
 "confidence": 0.1587,
@@ -502,25 +481,18 @@
 "preferred_label": "Được tôn vinh và vinh hiển"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "Tước đoạt quyền sở hữu"
-},
-{
-"id": "person:Hezekiah",
+"id": "person:Noah",
 "type": "person",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Ê-xê-chia"
+"preferred_label": "Nô-ê"
 },
 {
-"id": "keyterm:GoodNews",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Tin Lành"
+"preferred_label": "Sợ hãi / Kính sợ"
 },
 {
 "id": "place:Jerusalem",
@@ -530,11 +502,39 @@
 "preferred_label": "Giê-ru-sa-lem"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Shephelah",
+"type": "place",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "Y-sơ-ra-ên"
+"preferred_label": "Sơ-phê-la"
+},
+{
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Bôi xức"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Phi-li-tin"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Tin Lành"
+},
+{
+"id": "place:Gederah",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "Ghê-đê-ra"
 }
 ]
 }

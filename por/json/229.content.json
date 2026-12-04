@@ -138,13 +138,6 @@
 "preferred_label": "videira"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2694,
-"match_method": "canonical",
-"preferred_label": "bode"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2694,
@@ -152,11 +145,11 @@
 "preferred_label": "rebanho"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Goat",
 "type": "fauna",
-"confidence": 0.1929,
+"confidence": 0.2694,
 "match_method": "canonical",
-"preferred_label": "Cordeiro"
+"preferred_label": "bode"
 },
 {
 "id": "realia:Temple",
@@ -166,6 +159,41 @@
 "preferred_label": "Templo"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "Cordeiro"
+},
+{
+"id": "person:Noah",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Noé"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Judá"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "amor"
+},
+{
+"id": "place:Shephelah",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "Sefelá"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.1765,
@@ -173,11 +201,32 @@
 "preferred_label": "Tribo de Judá"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "forçar a servir"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "autoridade"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "habilidade"
 },
 {
 "id": "place:Babylon",
@@ -194,55 +243,6 @@
 "preferred_label": "céu"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Judá"
-},
-{
-"id": "person:Noah",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Noé"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "amor"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "forçar a servir"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "Sefelá"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "habilidade"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "autoridade"
-},
-{
 "id": "realia:Crown.2",
 "type": "realia",
 "confidence": 0.1282,
@@ -257,32 +257,11 @@
 "preferred_label": "lagar"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "cevada"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "cereal"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "trigo"
-},
-{
-"id": "realia:Crown",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "coroa"
+"preferred_label": "cova"
 },
 {
 "id": "realia:Tower",
@@ -292,11 +271,32 @@
 "preferred_label": "torre"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "cereal"
+},
+{
+"id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "cova"
+"preferred_label": "coroa"
+},
+{
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "trigo"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "cevada"
 }
 ]
 }

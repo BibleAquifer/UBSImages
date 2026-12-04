@@ -421,15 +421,15 @@
 "preferred_label": "Sol"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.3857,
 "match_method": "canonical",
 "preferred_label": "Filistia"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.3857,
 "match_method": "canonical",
 "preferred_label": "Filistia"
@@ -456,6 +456,13 @@
 "preferred_label": "Abisai"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.3286,
@@ -468,13 +475,6 @@
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "Lain bilong Juda"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3286,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "realia:SmallShield",
@@ -491,13 +491,6 @@
 "preferred_label": "ba bilong masin bilong lumim laplap"
 },
 {
-"id": "person:Joab",
-"type": "person",
-"confidence": 0.2714,
-"match_method": "canonical",
-"preferred_label": "Joap"
-},
-{
 "id": "person:Goliath",
 "type": "person",
 "confidence": 0.2714,
@@ -505,18 +498,11 @@
 "preferred_label": "Goliat"
 },
 {
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.2686,
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.2714,
 "match_method": "canonical",
-"preferred_label": "banara"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2686,
-"match_method": "canonical",
-"preferred_label": "haus"
+"preferred_label": "Joap"
 },
 {
 "id": "realia:LargeShield",
@@ -526,11 +512,18 @@
 "preferred_label": "bikpela hap plang bilong pait"
 },
 {
-"id": "person:Elhanan",
-"type": "person",
-"confidence": 0.2206,
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2686,
 "match_method": "canonical",
-"preferred_label": "Elhanan"
+"preferred_label": "haus"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.2686,
+"match_method": "canonical",
+"preferred_label": "banara"
 },
 {
 "id": "person:Jaare-oregim",
@@ -540,53 +533,11 @@
 "preferred_label": "Jareoregim"
 },
 {
-"id": "person:Joshua.2",
+"id": "person:Elhanan",
 "type": "person",
-"confidence": 0.2143,
+"confidence": 0.2206,
 "match_method": "canonical",
-"preferred_label": "Josua"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "man God i makim"
-},
-{
-"id": "group:Egypt",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "ol Isip"
-},
-{
-"id": "person:Abner",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Apner"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Jonathan.3",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Jonatan"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Lain Benjamin"
+"preferred_label": "Elhanan"
 },
 {
 "id": "place:Ai",
@@ -596,11 +547,60 @@
 "preferred_label": "Ai"
 },
 {
-"id": "place:Egypt",
+"id": "person:Jonathan.3",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Jonatan"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "man God i makim"
+},
+{
+"id": "keyterm:Arrow",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "spia"
+},
+{
+"id": "place:Gath",
 "type": "place",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "Isip"
+"preferred_label": "Get"
+},
+{
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Josua"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Benjamin"
+},
+{
+"id": "person:Abner",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Apner"
 }
 ]
 }

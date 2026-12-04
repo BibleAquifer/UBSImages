@@ -75,6 +75,13 @@
 "resource": [],
 "acai": [
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.65,
+"match_method": "canonical",
+"preferred_label": "autel du tabernacle"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.65,
@@ -94,13 +101,6 @@
 "confidence": 0.65,
 "match_method": "canonical",
 "preferred_label": "autel de pierre"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.65,
-"match_method": "canonical",
-"preferred_label": "autel du tabernacle"
 },
 {
 "id": "deity:Asherah",
@@ -131,6 +131,13 @@
 "preferred_label": "image"
 },
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "Juda"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.29,
@@ -145,11 +152,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "deity:Baal",
+"type": "deity",
 "confidence": 0.29,
 "match_method": "canonical",
-"preferred_label": "Juda"
+"preferred_label": "Baal"
 },
 {
 "id": "person:Israel",
@@ -157,13 +164,6 @@
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "Israël"
-},
-{
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "Baal"
 },
 {
 "id": "realia:HighPlace",
@@ -187,18 +187,11 @@
 "preferred_label": "image taillée"
 },
 {
-"id": "place:Kidron",
-"type": "place",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "Cédron"
-},
-{
-"id": "keyterm:Instruction",
+"id": "keyterm:Destroy",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
-"preferred_label": "instruction"
+"preferred_label": "détruire"
 },
 {
 "id": "keyterm:Forgive",
@@ -208,18 +201,25 @@
 "preferred_label": "pardonner"
 },
 {
-"id": "keyterm:Destroy",
-"type": "keyterm",
-"confidence": 0.195,
-"match_method": "canonical",
-"preferred_label": "détruire"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.195,
 "match_method": "canonical",
 "preferred_label": "ardeur"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "instruction"
+},
+{
+"id": "place:Kidron",
+"type": "place",
+"confidence": 0.195,
+"match_method": "canonical",
+"preferred_label": "Cédron"
 },
 {
 "id": "keyterm:Sin",

@@ -365,18 +365,18 @@
 "preferred_label": "یهوه"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.3543,
-"match_method": "canonical",
-"preferred_label": "بز"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.3543,
 "match_method": "canonical",
 "preferred_label": "گله"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.3543,
+"match_method": "canonical",
+"preferred_label": "بز"
 },
 {
 "id": "fauna:Bull",
@@ -393,11 +393,11 @@
 "preferred_label": "عیسی"
 },
 {
-"id": "keyterm:Believe",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.2776,
 "match_method": "canonical",
-"preferred_label": "ایمان آوردن"
+"preferred_label": "محبت"
 },
 {
 "id": "keyterm:Offering",
@@ -407,25 +407,18 @@
 "preferred_label": "هدیه"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2776,
+"match_method": "canonical",
+"preferred_label": "ایمان آوردن"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.2776,
 "match_method": "canonical",
 "preferred_label": "اسرائیل"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.2776,
-"match_method": "canonical",
-"preferred_label": "محبت"
-},
-{
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "سبط لاوی"
 },
 {
 "id": "keyterm:Fear",
@@ -442,18 +435,25 @@
 "preferred_label": "اعلام کردن"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2184,
-"match_method": "canonical",
-"preferred_label": "شاگرد بودن"
-},
-{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.2184,
 "match_method": "canonical",
 "preferred_label": "لاوی"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "سبط لاوی"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2184,
+"match_method": "canonical",
+"preferred_label": "شاگرد بودن"
 },
 {
 "id": "flora:Wheat",
@@ -470,11 +470,11 @@
 "preferred_label": "به درون آوردن"
 },
 {
-"id": "group:Angels",
-"type": "group",
+"id": "keyterm:Parable",
+"type": "keyterm",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "فرشتگان"
+"preferred_label": "مَثَل"
 },
 {
 "id": "keyterm:Disbelieve",
@@ -484,11 +484,11 @@
 "preferred_label": "ایمان نیاوردن"
 },
 {
-"id": "keyterm:Parable",
-"type": "keyterm",
+"id": "group:Angels",
+"type": "group",
 "confidence": 0.1633,
 "match_method": "canonical",
-"preferred_label": "مَثَل"
+"preferred_label": "فرشتگان"
 },
 {
 "id": "keyterm:Discern",
@@ -505,18 +505,18 @@
 "preferred_label": "چراغ"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "سوگند یاد کردن"
+"preferred_label": "یهودا"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "نام"
+"preferred_label": "اورشلیم"
 },
 {
 "id": "group:Judah",
@@ -526,18 +526,11 @@
 "preferred_label": "سبط یهودا"
 },
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:AskFor",
+"type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "روح‌القدس"
-},
-{
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "حِزِقیا"
+"preferred_label": "طلبیدن"
 },
 {
 "id": "person:Aaron",
@@ -545,6 +538,13 @@
 "confidence": 0.1592,
 "match_method": "canonical",
 "preferred_label": "هارون"
+},
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "پولس"
 },
 {
 "id": "keyterm:GoodNews",
@@ -561,46 +561,11 @@
 "preferred_label": "رهانیدن"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:PutToTheTest",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "دل"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "طلبیدن"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "اورشلیم"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "یهودا"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "حیات"
-},
-{
-"id": "person:Paul",
-"type": "person",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "پولس"
+"preferred_label": "آزمودن"
 },
 {
 "id": "place:Nazareth",
@@ -610,20 +575,6 @@
 "preferred_label": "ناصره"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "ملکوت"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1592,
-"match_method": "canonical",
-"preferred_label": "برکت دادن"
-},
-{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -631,11 +582,11 @@
 "preferred_label": "رستاخیز"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "توانایی"
+"preferred_label": "روح‌القدس"
 },
 {
 "id": "keyterm:Good",
@@ -645,6 +596,13 @@
 "preferred_label": "خوب"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "ملکوت"
+},
+{
 "id": "keyterm:Vow",
 "type": "keyterm",
 "confidence": 0.1592,
@@ -652,11 +610,25 @@
 "preferred_label": "نذر کردن"
 },
 {
-"id": "keyterm:PutToTheTest",
+"id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "آزمودن"
+"preferred_label": "برکت دادن"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "حیات"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "دل"
 },
 {
 "id": "keyterm:Authority.2",
@@ -666,11 +638,32 @@
 "preferred_label": "قدرت"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1584,
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1592,
 "match_method": "canonical",
-"preferred_label": "جو"
+"preferred_label": "نام"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "توانایی"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "حِزِقیا"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.1592,
+"match_method": "canonical",
+"preferred_label": "سوگند یاد کردن"
 },
 {
 "id": "realia:House",
@@ -687,11 +680,32 @@
 "preferred_label": "سورگوم"
 },
 {
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1584,
+"match_method": "canonical",
+"preferred_label": "جو"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1033,
 "match_method": "canonical",
 "preferred_label": "آغل"
+},
+{
+"id": "realia:Hin",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "هین"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "چرخشت"
 },
 {
 "id": "flora:Fig",
@@ -701,11 +715,25 @@
 "preferred_label": "انجیر"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
+"id": "realia:ThreshingFloor",
+"type": "realia",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "انار"
+"preferred_label": "خرمنگاه"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "شراب"
+},
+{
+"id": "realia:Cross",
+"type": "realia",
+"confidence": 0.0992,
+"match_method": "canonical",
+"preferred_label": "صلیب"
 },
 {
 "id": "realia:Ephah",
@@ -729,39 +757,11 @@
 "preferred_label": "پول"
 },
 {
-"id": "realia:Winepress",
-"type": "realia",
+"id": "flora:Pomegranate",
+"type": "flora",
 "confidence": 0.0992,
 "match_method": "canonical",
-"preferred_label": "چرخشت"
-},
-{
-"id": "realia:Hin",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "هین"
-},
-{
-"id": "realia:Cross",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "صلیب"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "خرمنگاه"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.0992,
-"match_method": "canonical",
-"preferred_label": "شراب"
+"preferred_label": "انار"
 }
 ]
 }

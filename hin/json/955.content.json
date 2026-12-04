@@ -434,18 +434,18 @@
 "preferred_label": "घर"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2681,
-"match_method": "canonical",
-"preferred_label": "बकरी"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2681,
 "match_method": "canonical",
 "preferred_label": "झुंड"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.2681,
+"match_method": "canonical",
+"preferred_label": "बकरी"
 },
 {
 "id": "person:Jehosheba",
@@ -455,18 +455,18 @@
 "preferred_label": "यहोशेबा"
 },
 {
-"id": "person:Baal-zebub",
-"type": "person",
-"confidence": 0.2172,
-"match_method": "canonical",
-"preferred_label": "बाल-जबूब"
-},
-{
 "id": "person:Athaliah",
 "type": "person",
 "confidence": 0.2172,
 "match_method": "canonical",
 "preferred_label": "अतल्याह"
+},
+{
+"id": "person:Baal-zebub",
+"type": "person",
+"confidence": 0.2172,
+"match_method": "canonical",
+"preferred_label": "बाल-जबूब"
 },
 {
 "id": "person:Joash.3",
@@ -483,11 +483,18 @@
 "preferred_label": "गृहदेवता"
 },
 {
-"id": "person:David",
+"id": "place:Ekron",
+"type": "place",
+"confidence": 0.2141,
+"match_method": "canonical",
+"preferred_label": "एक्रोन"
+},
+{
+"id": "person:Ahaziah.2",
 "type": "person",
 "confidence": 0.2141,
 "match_method": "canonical",
-"preferred_label": "दाऊद"
+"preferred_label": "अहज्याह"
 },
 {
 "id": "person:Jehoiada.2",
@@ -504,18 +511,11 @@
 "preferred_label": "यहोराम"
 },
 {
-"id": "person:Ahaziah.2",
+"id": "person:David",
 "type": "person",
 "confidence": 0.2141,
 "match_method": "canonical",
-"preferred_label": "अहज्याह"
-},
-{
-"id": "place:Ekron",
-"type": "place",
-"confidence": 0.2141,
-"match_method": "canonical",
-"preferred_label": "एक्रोन"
+"preferred_label": "दाऊद"
 },
 {
 "id": "realia:HouseholdIdols",
@@ -525,60 +525,18 @@
 "preferred_label": "गृहदेवता"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "शपथ खाना"
+"preferred_label": "दण्डवत करना"
 },
 {
-"id": "group:Rephaim",
-"type": "group",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "रपाईम"
-},
-{
-"id": "group:Astrologer",
-"type": "group",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "कसदी"
-},
-{
-"id": "keyterm:Possess",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "अधिकारी बनाना"
-},
-{
-"id": "place:Ammon",
-"type": "place",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "अम्मोन"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "नाम"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.157,
-"match_method": "canonical",
-"preferred_label": "एलिय्याह"
+"preferred_label": "सदा"
 },
 {
 "id": "place:Arabah",
@@ -588,25 +546,67 @@
 "preferred_label": "अराबा"
 },
 {
-"id": "person:Belshazzar",
+"id": "person:Og",
 "type": "person",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "बेलशस्सर"
+"preferred_label": "ओग"
 },
 {
-"id": "place:Babylon",
+"id": "person:Ahab",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "अहाब"
+},
+{
+"id": "person:Haman",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "हामान"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "शाऊल"
+},
+{
+"id": "group:Astrologer",
+"type": "group",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "कसदी"
+},
+{
+"id": "group:Ammon",
+"type": "group",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "अम्मोनी"
+},
+{
+"id": "place:Ammon",
 "type": "place",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "बाबेल"
+"preferred_label": "अम्मोन"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
+"id": "person:Elisha",
+"type": "person",
 "confidence": 0.157,
 "match_method": "canonical",
-"preferred_label": "पवित्र"
+"preferred_label": "एलीशा"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.157,
+"match_method": "canonical",
+"preferred_label": "दानिय्येल"
 }
 ]
 }

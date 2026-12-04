@@ -317,18 +317,18 @@
 "preferred_label": "ГОСПОДЬ"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.3668,
-"match_method": "canonical",
-"preferred_label": "Коза"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.3668,
 "match_method": "canonical",
 "preferred_label": "Стадо"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.3668,
+"match_method": "canonical",
+"preferred_label": "Коза"
 },
 {
 "id": "fauna:Bull",
@@ -338,18 +338,18 @@
 "preferred_label": "Крупный рогатый скот"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2829,
-"match_method": "canonical",
-"preferred_label": "Верить"
-},
-{
 "id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.2829,
 "match_method": "canonical",
 "preferred_label": "Приношение"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2829,
+"match_method": "canonical",
+"preferred_label": "Верить"
 },
 {
 "id": "person:Israel",
@@ -366,11 +366,11 @@
 "preferred_label": "Пшеница"
 },
 {
-"id": "group:Levi",
-"type": "group",
+"id": "keyterm:Fear",
+"type": "keyterm",
 "confidence": 0.222,
 "match_method": "canonical",
-"preferred_label": "Колено Левия"
+"preferred_label": "Страх"
 },
 {
 "id": "keyterm:Love",
@@ -380,18 +380,25 @@
 "preferred_label": "Любовь"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.222,
-"match_method": "canonical",
-"preferred_label": "Страх"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.222,
 "match_method": "canonical",
 "preferred_label": "Провозглашать"
+},
+{
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.222,
+"match_method": "canonical",
+"preferred_label": "Левий"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.222,
+"match_method": "canonical",
+"preferred_label": "Колено Левия"
 },
 {
 "id": "person:Jesus.2",
@@ -408,25 +415,11 @@
 "preferred_label": "Быть учеником"
 },
 {
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.222,
-"match_method": "canonical",
-"preferred_label": "Левий"
-},
-{
 "id": "realia:Lamp",
 "type": "realia",
 "confidence": 0.1668,
 "match_method": "canonical",
 "preferred_label": "Лампада"
-},
-{
-"id": "keyterm:Disbelieve",
-"type": "keyterm",
-"confidence": 0.1659,
-"match_method": "canonical",
-"preferred_label": "Не верить"
 },
 {
 "id": "keyterm:Parable",
@@ -436,11 +429,11 @@
 "preferred_label": "притча"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.162,
+"id": "keyterm:Disbelieve",
+"type": "keyterm",
+"confidence": 0.1659,
 "match_method": "canonical",
-"preferred_label": "Ячмень"
+"preferred_label": "Не верить"
 },
 {
 "id": "realia:House",
@@ -457,18 +450,25 @@
 "preferred_label": "Сорго"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.161,
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "Клясться"
+"preferred_label": "Ячмень"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "Имя"
+"preferred_label": "Иуда"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Иерусалим"
 },
 {
 "id": "group:Judah",
@@ -476,20 +476,6 @@
 "confidence": 0.161,
 "match_method": "canonical",
 "preferred_label": "колено Иудино"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Святой Дух"
-},
-{
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Езекия"
 },
 {
 "id": "person:Aaron",
@@ -506,53 +492,11 @@
 "preferred_label": "Благая весть"
 },
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "Сердце"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Иерусалим"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Иуда"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Жизнь"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Царство"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Благословлять"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Способность"
+"preferred_label": "Святой Дух"
 },
 {
 "id": "keyterm:Good",
@@ -562,11 +506,39 @@
 "preferred_label": "Добрый"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Царство"
+},
+{
 "id": "keyterm:Vow",
 "type": "keyterm",
 "confidence": 0.161,
 "match_method": "canonical",
 "preferred_label": "Давать обет"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Благословлять"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Жизнь"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Сердце"
 },
 {
 "id": "keyterm:Authority.2",
@@ -576,11 +548,53 @@
 "preferred_label": "Власть"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Имя"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Способность"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Езекия"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Клясться"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1059,
 "match_method": "canonical",
 "preferred_label": "Загон для скота"
+},
+{
+"id": "realia:Hin",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "гин"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "Точило"
 },
 {
 "id": "flora:Fig",
@@ -590,11 +604,18 @@
 "preferred_label": "Смоква"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
+"id": "realia:ThreshingFloor",
+"type": "realia",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "Гранат"
+"preferred_label": "Гумно"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "Вино"
 },
 {
 "id": "realia:Ephah",
@@ -618,32 +639,11 @@
 "preferred_label": "Деньги"
 },
 {
-"id": "realia:Winepress",
-"type": "realia",
+"id": "flora:Pomegranate",
+"type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "Точило"
-},
-{
-"id": "realia:Hin",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "гин"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "Гумно"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "Вино"
+"preferred_label": "Гранат"
 }
 ]
 }

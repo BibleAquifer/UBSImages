@@ -332,6 +332,13 @@
 "preferred_label": "thước"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.357,
+"match_method": "canonical",
+"preferred_label": "bàn thờ Đền Tạm"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.357,
@@ -351,13 +358,6 @@
 "confidence": 0.357,
 "match_method": "canonical",
 "preferred_label": "Bàn thờ đá"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.357,
-"match_method": "canonical",
-"preferred_label": "bàn thờ Đền Tạm"
 },
 {
 "id": "realia:Tent",
@@ -381,13 +381,6 @@
 "preferred_label": "Môi-se"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.3379,
-"match_method": "canonical",
-"preferred_label": "Hòm Giao Ước"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.3379,
@@ -395,11 +388,11 @@
 "preferred_label": "Dây thừng"
 },
 {
-"id": "realia:Covering",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
-"confidence": 0.2826,
+"confidence": 0.3379,
 "match_method": "canonical",
-"preferred_label": "tấm phủ"
+"preferred_label": "Hòm Giao Ước"
 },
 {
 "id": "realia:EmbroideredCloth",
@@ -407,6 +400,13 @@
 "confidence": 0.2826,
 "match_method": "canonical",
 "preferred_label": "vải thêu"
+},
+{
+"id": "realia:Covering",
+"type": "realia",
+"confidence": 0.2826,
+"match_method": "canonical",
+"preferred_label": "tấm phủ"
 },
 {
 "id": "keyterm:Witness.2",
@@ -423,18 +423,18 @@
 "preferred_label": "Con thoi se sợi"
 },
 {
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.2783,
+"match_method": "canonical",
+"preferred_label": "Vải màu tím tía"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
 "preferred_label": "Vải gai"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.2783,
-"match_method": "canonical",
-"preferred_label": "bức màn"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -444,18 +444,11 @@
 "preferred_label": "Lều Hội Kiến"
 },
 {
-"id": "realia:PurpleCloth",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
-"preferred_label": "Vải màu tím tía"
-},
-{
-"id": "realia:Peg",
-"type": "realia",
-"confidence": 0.2187,
-"match_method": "canonical",
-"preferred_label": "cọc lều"
+"preferred_label": "bức màn"
 },
 {
 "id": "realia:Peg.2",
@@ -463,6 +456,13 @@
 "confidence": 0.2187,
 "match_method": "canonical",
 "preferred_label": "cọc móc"
+},
+{
+"id": "realia:Peg",
+"type": "realia",
+"confidence": 0.2187,
+"match_method": "canonical",
+"preferred_label": "cọc lều"
 },
 {
 "id": "flora:Acacia",
@@ -479,6 +479,27 @@
 "preferred_label": "Mê-ra-ri"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Bắt phục dịch"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "A-rôn"
+},
+{
+"id": "person:Gershon",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Ghẹt-sôn"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1596,
@@ -491,27 +512,6 @@
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "thánh"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "A-rôn"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Bắt phục dịch"
-},
-{
-"id": "person:Gershon",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Ghẹt-sôn"
 },
 {
 "id": "fauna:Dugong",
@@ -528,18 +528,18 @@
 "preferred_label": "Vòng khuy"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "dầu ô-liu"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "dầu xức"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1591,
+"match_method": "canonical",
+"preferred_label": "dầu ô-liu"
 },
 {
 "id": "realia:GoatHairStrips",
@@ -549,18 +549,25 @@
 "preferred_label": "Tấm màn lông dê"
 },
 {
-"id": "realia:CoverLid",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "nắp thi ân"
-},
-{
 "id": "realia:LinenStrips",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Dải màn vải gai"
+},
+{
+"id": "realia:Lampstand.2",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "chân đèn"
+},
+{
+"id": "realia:CoverLid",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "nắp thi ân"
 },
 {
 "id": "fauna:Lamb",
@@ -570,13 +577,6 @@
 "preferred_label": "chiên con"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Vải nhuộm"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.0996,
@@ -584,11 +584,11 @@
 "preferred_label": "da thuộc"
 },
 {
-"id": "realia:Lampstand.2",
+"id": "realia:DyedCloth",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
-"preferred_label": "chân đèn"
+"preferred_label": "Vải nhuộm"
 }
 ]
 }

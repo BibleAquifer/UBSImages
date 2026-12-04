@@ -364,13 +364,6 @@
 "preferred_label": "پاک"
 },
 {
-"id": "realia:Breast-piece",
-"type": "realia",
-"confidence": 0.276,
-"match_method": "canonical",
-"preferred_label": "سینه‌پوش"
-},
-{
 "id": "realia:Pit",
 "type": "realia",
 "confidence": 0.276,
@@ -378,11 +371,11 @@
 "preferred_label": "چاه"
 },
 {
-"id": "realia:Screen",
+"id": "realia:Breast-piece",
 "type": "realia",
-"confidence": 0.221,
+"confidence": 0.276,
 "match_method": "canonical",
-"preferred_label": "پرده"
+"preferred_label": "سینه‌پوش"
 },
 {
 "id": "realia:PerimiterCurtain",
@@ -392,25 +385,11 @@
 "preferred_label": "پرده‌های حیاط"
 },
 {
-"id": "group:GenericOfficials",
-"type": "group",
-"confidence": 0.218,
+"id": "realia:Screen",
+"type": "realia",
+"confidence": 0.221,
 "match_method": "canonical",
-"preferred_label": "مقامات دولتی"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.218,
-"match_method": "canonical",
-"preferred_label": "فلسطینیان"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.218,
-"match_method": "canonical",
-"preferred_label": "به تصاحب درآوردن"
+"preferred_label": "پرده"
 },
 {
 "id": "person:Ebed-melech",
@@ -420,11 +399,32 @@
 "preferred_label": "عبدملک"
 },
 {
+"id": "group:GenericOfficials",
+"type": "group",
+"confidence": 0.218,
+"match_method": "canonical",
+"preferred_label": "مقامات دولتی"
+},
+{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.218,
 "match_method": "canonical",
 "preferred_label": "فلسطین"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.218,
+"match_method": "canonical",
+"preferred_label": "به تصاحب درآوردن"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.218,
+"match_method": "canonical",
+"preferred_label": "فلسطینیان"
 },
 {
 "id": "realia:Sackcloth",
@@ -441,13 +441,6 @@
 "preferred_label": "بادبان"
 },
 {
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.163,
-"match_method": "canonical",
-"preferred_label": "موآب"
-},
-{
 "id": "person:Hammelech",
 "type": "person",
 "confidence": 0.163,
@@ -462,109 +455,11 @@
 "preferred_label": "ملکیا"
 },
 {
-"id": "keyterm:PlayTheProstitute",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "زنا کردن"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "عید مقرر"
-},
-{
-"id": "group:Ethiopia",
-"type": "group",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "حبشیان"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "در محاصره"
-},
-{
-"id": "person:Delilah",
-"type": "person",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "دلیله"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "احسان"
-},
-{
-"id": "place:Lehi",
+"id": "place:Moab",
 "type": "place",
-"confidence": 0.159,
+"confidence": 0.163,
 "match_method": "canonical",
-"preferred_label": "لحی"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "هدیه"
-},
-{
-"id": "place:Ethiopia",
-"type": "place",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "حبشه"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "اورشلیم"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "داوود"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "محبت"
-},
-{
-"id": "person:Ben-hadad",
-"type": "person",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "بنهدد"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "جلال"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "واداشتن به بندگی"
+"preferred_label": "موآب"
 },
 {
 "id": "person:Samson",
@@ -574,18 +469,39 @@
 "preferred_label": "سامسون"
 },
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "محبت"
+},
+{
+"id": "person:Delilah",
+"type": "person",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "دلیله"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "اورشلیم"
+},
+{
+"id": "keyterm:PlayTheProstitute",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "زنا کردن"
+},
+{
 "id": "keyterm:Lot",
 "type": "keyterm",
 "confidence": 0.159,
 "match_method": "canonical",
 "preferred_label": "قرعه"
-},
-{
-"id": "keyterm:Woe.2",
-"type": "keyterm",
-"confidence": 0.159,
-"match_method": "canonical",
-"preferred_label": "وای"
 },
 {
 "id": "keyterm:Ardour",
@@ -595,11 +511,88 @@
 "preferred_label": "غیرت"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "واداشتن به بندگی"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "جلال"
+},
+{
+"id": "group:Ethiopia",
+"type": "group",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "حبشیان"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "عید مقرر"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "احسان"
+},
+{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.159,
 "match_method": "canonical",
 "preferred_label": "نجاست"
+},
+{
+"id": "keyterm:Woe.2",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "وای"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "هدیه"
+},
+{
+"id": "place:Lehi",
+"type": "place",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "لحی"
+},
+{
+"id": "place:Ethiopia",
+"type": "place",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "حبشه"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "در محاصره"
+},
+{
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.159,
+"match_method": "canonical",
+"preferred_label": "بنهدد"
 },
 {
 "id": "keyterm:Sin",
@@ -609,74 +602,11 @@
 "preferred_label": "گناه کردن"
 },
 {
-"id": "realia:LinenStrips",
-"type": "realia",
-"confidence": 0.158,
+"id": "person:David",
+"type": "person",
+"confidence": 0.159,
 "match_method": "canonical",
-"preferred_label": "نوارهای کتانی"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "پول"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "مذبح معبد"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "مذبح"
-},
-{
-"id": "realia:Ephod",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "ایفود"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "مذبح سنگی"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "مذبح خیمهٔ عبادت"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "خانه"
-},
-{
-"id": "realia:GoatHairStrips",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "نوارهای موی بز"
-},
-{
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.158,
-"match_method": "canonical",
-"preferred_label": "پارچه ارغوانی"
+"preferred_label": "داوود"
 },
 {
 "id": "realia:Tent",
@@ -686,11 +616,74 @@
 "preferred_label": "خیمه"
 },
 {
-"id": "flora:Cotton",
-"type": "flora",
-"confidence": 0.103,
+"id": "realia:LinenStrips",
+"type": "realia",
+"confidence": 0.158,
 "match_method": "canonical",
-"preferred_label": "پنبه"
+"preferred_label": "نوارهای کتانی"
+},
+{
+"id": "realia:Ephod",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "ایفود"
+},
+{
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "مذبح خیمهٔ عبادت"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "مذبح معبد"
+},
+{
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "پارچه ارغوانی"
+},
+{
+"id": "realia:GoatHairStrips",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "نوارهای موی بز"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "خانه"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "مذبح"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "مذبح سنگی"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.158,
+"match_method": "canonical",
+"preferred_label": "پول"
 },
 {
 "id": "realia:Window",
@@ -698,13 +691,6 @@
 "confidence": 0.103,
 "match_method": "canonical",
 "preferred_label": "پنجره"
-},
-{
-"id": "realia:Mast",
-"type": "realia",
-"confidence": 0.103,
-"match_method": "canonical",
-"preferred_label": "دکل"
 },
 {
 "id": "realia:Whip",
@@ -721,32 +707,18 @@
 "preferred_label": "سکان"
 },
 {
-"id": "realia:Anchor",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "لنگر"
-},
-{
-"id": "flora:BalsamTree",
+"id": "flora:Cotton",
 "type": "flora",
-"confidence": 0.099,
+"confidence": 0.103,
 "match_method": "canonical",
-"preferred_label": "درخت بلسان"
+"preferred_label": "پنبه"
 },
 {
-"id": "realia:EmbroideredCloth",
+"id": "realia:Mast",
 "type": "realia",
-"confidence": 0.099,
+"confidence": 0.103,
 "match_method": "canonical",
-"preferred_label": "پارچه گلدوزی‌شده"
-},
-{
-"id": "realia:Thread",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "نخ"
+"preferred_label": "دکل"
 },
 {
 "id": "realia:Bed",
@@ -756,6 +728,34 @@
 "preferred_label": "تختخواب"
 },
 {
+"id": "realia:ClayJar",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "کوزه سفالی"
+},
+{
+"id": "realia:Anchor",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "لنگر"
+},
+{
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "ارابه"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "گاو"
+},
+{
 "id": "flora:Flax",
 "type": "flora",
 "confidence": 0.099,
@@ -763,11 +763,25 @@
 "preferred_label": "کتان"
 },
 {
-"id": "realia:ClayJar",
+"id": "realia:Linen",
 "type": "realia",
 "confidence": 0.099,
 "match_method": "canonical",
-"preferred_label": "کوزه سفالی"
+"preferred_label": "کتان"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "معبد"
+},
+{
+"id": "realia:Yoke",
+"type": "realia",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "یوغ"
 },
 {
 "id": "fauna:Lamb",
@@ -784,13 +798,6 @@
 "preferred_label": "گاو وحشی"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "معبد"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.099,
@@ -798,18 +805,11 @@
 "preferred_label": "کشتی"
 },
 {
-"id": "realia:Linen",
+"id": "realia:Thread",
 "type": "realia",
 "confidence": 0.099,
 "match_method": "canonical",
-"preferred_label": "کتان"
-},
-{
-"id": "realia:Yoke",
-"type": "realia",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "یوغ"
+"preferred_label": "نخ"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -819,18 +819,18 @@
 "preferred_label": "خیمهٔ ملاقات"
 },
 {
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.099,
-"match_method": "canonical",
-"preferred_label": "گاو"
-},
-{
-"id": "realia:Wagon",
+"id": "realia:EmbroideredCloth",
 "type": "realia",
 "confidence": 0.099,
 "match_method": "canonical",
-"preferred_label": "ارابه"
+"preferred_label": "پارچه گلدوزی‌شده"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.099,
+"match_method": "canonical",
+"preferred_label": "درخت بلسان"
 }
 ]
 }

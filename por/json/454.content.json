@@ -107,6 +107,27 @@
 "preferred_label": "navio"
 },
 {
+"id": "person:Tarshish",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Társis"
+},
+{
+"id": "group:Kittim",
+"type": "group",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Quitim"
+},
+{
+"id": "place:Tyre",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "Tiro"
+},
+{
 "id": "group:Dodanim",
 "type": "group",
 "confidence": 0.3,
@@ -119,27 +140,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "Elisá"
-},
-{
-"id": "person:Tarshish",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Társis"
-},
-{
-"id": "place:Tyre",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Tiro"
-},
-{
-"id": "group:Kittim",
-"type": "group",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "Quitim"
 },
 {
 "id": "person:Javan",
@@ -156,11 +156,18 @@
 "preferred_label": "perceber"
 },
 {
-"id": "place:Phoenicia",
+"id": "place:Tarshish",
 "type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Fenícia"
+"preferred_label": "Társis"
+},
+{
+"id": "place:Seleucia",
+"type": "place",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Selêucia"
 },
 {
 "id": "person:Mark",
@@ -177,74 +184,11 @@
 "preferred_label": "Antioquia"
 },
 {
-"id": "place:Tarshish",
+"id": "place:Phoenicia",
 "type": "place",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "Társis"
-},
-{
-"id": "place:Seleucia",
-"type": "place",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Selêucia"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "judeus"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Espírito Santo"
-},
-{
-"id": "person:Barnabas",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Barnabé"
-},
-{
-"id": "person:Stephen",
-"type": "person",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Estêvão"
-},
-{
-"id": "place:Bashan",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Basã"
-},
-{
-"id": "keyterm:Utterance",
-"type": "keyterm",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "pronunciamento"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Assíria"
-},
-{
-"id": "place:Sidon",
-"type": "place",
-"confidence": 0.1846,
-"match_method": "canonical",
-"preferred_label": "Sidom"
+"preferred_label": "Fenícia"
 },
 {
 "id": "person:Eber",
@@ -254,11 +198,18 @@
 "preferred_label": "Héber"
 },
 {
-"id": "person:Kedar",
-"type": "person",
+"id": "keyterm:Utterance",
+"type": "keyterm",
 "confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "Quedar"
+"preferred_label": "pronunciamento"
+},
+{
+"id": "place:Sidon",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Sidom"
 },
 {
 "id": "keyterm:Covenant",
@@ -268,11 +219,53 @@
 "preferred_label": "aliança"
 },
 {
-"id": "realia:Deck",
-"type": "realia",
-"confidence": 0.14,
+"id": "person:Barnabas",
+"type": "person",
+"confidence": 0.1846,
 "match_method": "canonical",
-"preferred_label": "convés"
+"preferred_label": "Barnabé"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Espírito Santo"
+},
+{
+"id": "person:Kedar",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Quedar"
+},
+{
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Assíria"
+},
+{
+"id": "place:Bashan",
+"type": "place",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Basã"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "judeus"
+},
+{
+"id": "person:Stephen",
+"type": "person",
+"confidence": 0.1846,
+"match_method": "canonical",
+"preferred_label": "Estêvão"
 },
 {
 "id": "realia:Oar",
@@ -280,6 +273,27 @@
 "confidence": 0.14,
 "match_method": "canonical",
 "preferred_label": "remo"
+},
+{
+"id": "realia:Deck",
+"type": "realia",
+"confidence": 0.14,
+"match_method": "canonical",
+"preferred_label": "convés"
+},
+{
+"id": "flora:Juniper",
+"type": "flora",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "zimbro-da-grécia"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1246,
+"match_method": "canonical",
+"preferred_label": "casa"
 },
 {
 "id": "fauna:Ostrich",
@@ -296,25 +310,11 @@
 "preferred_label": "cipreste"
 },
 {
-"id": "flora:Juniper",
-"type": "flora",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "zimbro-da-grécia"
-},
-{
 "id": "flora:Oak",
 "type": "flora",
 "confidence": 0.1246,
 "match_method": "canonical",
 "preferred_label": "carvalho"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1246,
-"match_method": "canonical",
-"preferred_label": "casa"
 },
 {
 "id": "flora:Fir",

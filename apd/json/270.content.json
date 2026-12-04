@@ -297,13 +297,6 @@
 "preferred_label": "عَبْدَمَلِك"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.285,
-"match_method": "canonical",
-"preferred_label": "بيت"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.285,
@@ -318,18 +311,18 @@
 "preferred_label": "كرمة"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.285,
+"match_method": "canonical",
+"preferred_label": "بيت"
+},
+{
 "id": "person:Benaiah",
 "type": "person",
 "confidence": 0.2275,
 "match_method": "canonical",
 "preferred_label": "بنايا"
-},
-{
-"id": "person:Jehoiada",
-"type": "person",
-"confidence": 0.2275,
-"match_method": "canonical",
-"preferred_label": "يهوياداع"
 },
 {
 "id": "place:Kabzeel",
@@ -339,11 +332,11 @@
 "preferred_label": "قبصئيل"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.2238,
+"id": "person:Jehoiada",
+"type": "person",
+"confidence": 0.2275,
 "match_method": "canonical",
-"preferred_label": "قروش"
+"preferred_label": "يهوياداع"
 },
 {
 "id": "fauna:Lion",
@@ -353,25 +346,18 @@
 "preferred_label": "أسد"
 },
 {
-"id": "person:Nethaniah",
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.2238,
+"match_method": "canonical",
+"preferred_label": "قروش"
+},
+{
+"id": "person:Reuben",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "نثنيا"
-},
-{
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "الفلسطينيين"
-},
-{
-"id": "group:Ethiopia",
-"type": "group",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "الإثيوبيين"
+"preferred_label": "رأوبين"
 },
 {
 "id": "person:Ishmael.2",
@@ -381,32 +367,11 @@
 "preferred_label": "إسماعيل"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
+"id": "group:Ethiopia",
+"type": "group",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "حزقيا"
-},
-{
-"id": "place:Ethiopia",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "إثيوبيا"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "مؤاب"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2225,
-"match_method": "canonical",
-"preferred_label": "إسرائيل"
+"preferred_label": "الإثيوبيين"
 },
 {
 "id": "place:Philistine",
@@ -430,6 +395,41 @@
 "preferred_label": "أشور"
 },
 {
+"id": "person:Nethaniah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "نثنيا"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "الفلسطينيين"
+},
+{
+"id": "place:Ethiopia",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "إثيوبيا"
+},
+{
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "مؤاب"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2225,
+"match_method": "canonical",
+"preferred_label": "حزقيا"
+},
+{
 "id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.2225,
@@ -437,25 +437,11 @@
 "preferred_label": "يوسف"
 },
 {
-"id": "person:Reuben",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.2225,
 "match_method": "canonical",
-"preferred_label": "رأوبين"
-},
-{
-"id": "place:Beth-eked",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "بيت عاقد"
-},
-{
-"id": "place:BenjaminGate",
-"type": "place",
-"confidence": 0.1663,
-"match_method": "canonical",
-"preferred_label": "بوابة بنيامين"
+"preferred_label": "إسرائيل"
 },
 {
 "id": "person:Hammelech",
@@ -465,6 +451,13 @@
 "preferred_label": "هملِك"
 },
 {
+"id": "person:Malchiah",
+"type": "person",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "ملكية"
+},
+{
 "id": "place:Secu",
 "type": "place",
 "confidence": 0.1663,
@@ -472,11 +465,18 @@
 "preferred_label": "سيكو"
 },
 {
-"id": "person:Malchiah",
-"type": "person",
+"id": "place:BenjaminGate",
+"type": "place",
 "confidence": 0.1663,
 "match_method": "canonical",
-"preferred_label": "ملكية"
+"preferred_label": "بوابة بنيامين"
+},
+{
+"id": "place:Beth-eked",
+"type": "place",
+"confidence": 0.1663,
+"match_method": "canonical",
+"preferred_label": "بيت عاقد"
 },
 {
 "id": "flora:Fig",
@@ -493,81 +493,11 @@
 "preferred_label": "شجرة زيتون"
 },
 {
-"id": "group:Midian",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "المديانيين"
-},
-{
-"id": "person:Gedaliah.2",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "جدليا"
-},
-{
-"id": "person:Baasha",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "بعشا"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "يطرد ويمتلك"
-},
-{
-"id": "person:Ishmael",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "إسماعيل"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "صموئيل"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "group:Ishmael",
-"type": "group",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "الإسماعيليين"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
 "preferred_label": "خوف"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "مصر"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1613,
-"match_method": "canonical",
-"preferred_label": "الشفيلة"
 },
 {
 "id": "person:Asa",
@@ -577,25 +507,53 @@
 "preferred_label": "آسا"
 },
 {
-"id": "keyterm:LeanOn",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "يثق"
+"preferred_label": "عهد"
 },
 {
-"id": "keyterm:Pure",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "طاهر"
+"preferred_label": "محبة"
 },
 {
-"id": "place:Naioth",
+"id": "place:Shephelah",
 "type": "place",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "نايوت"
+"preferred_label": "الشفيلة"
+},
+{
+"id": "group:Ishmael",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "الإسماعيليين"
+},
+{
+"id": "person:Gedaliah.2",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "جدليا"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "صموئيل"
+},
+{
+"id": "person:Ishmael",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "إسماعيل"
 },
 {
 "id": "keyterm:Defilement",
@@ -605,11 +563,18 @@
 "preferred_label": "تنجيس"
 },
 {
-"id": "place:Midian",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "مديان"
+"preferred_label": "يطرد ويمتلك"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "طاهر"
 },
 {
 "id": "place:Ramah",
@@ -619,11 +584,81 @@
 "preferred_label": "الرامة"
 },
 {
-"id": "keyterm:Covenant",
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "مصر"
+},
+{
+"id": "person:Baasha",
+"type": "person",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "بعشا"
+},
+{
+"id": "keyterm:LeanOn",
 "type": "keyterm",
 "confidence": 0.1613,
 "match_method": "canonical",
-"preferred_label": "عهد"
+"preferred_label": "يثق"
+},
+{
+"id": "place:Naioth",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "نايوت"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "مديان"
+},
+{
+"id": "group:Midian",
+"type": "group",
+"confidence": 0.1613,
+"match_method": "canonical",
+"preferred_label": "المديانيين"
+},
+{
+"id": "realia:Tower",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "برج"
+},
+{
+"id": "realia:ClayJar",
+"type": "realia",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "جَرّة فخار"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "بقر"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "حمار"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1013,
+"match_method": "canonical",
+"preferred_label": "الضبع"
 },
 {
 "id": "fauna:Bear",
@@ -640,46 +675,11 @@
 "preferred_label": "ابن آوى"
 },
 {
-"id": "realia:ClayJar",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "جَرّة فخار"
-},
-{
 "id": "flora:Thistle",
 "type": "flora",
 "confidence": 0.1013,
 "match_method": "canonical",
 "preferred_label": "شكاعة"
-},
-{
-"id": "realia:Tower",
-"type": "realia",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "برج"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "الضبع"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "بقر"
-},
-{
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.1013,
-"match_method": "canonical",
-"preferred_label": "حمار"
 }
 ]
 }

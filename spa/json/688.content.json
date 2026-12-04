@@ -296,6 +296,27 @@
 "preferred_label": "rebelarse"
 },
 {
+"id": "fauna:Horse",
+"type": "fauna",
+"confidence": 0.162,
+"match_method": "canonical",
+"preferred_label": "caballo"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.162,
+"match_method": "canonical",
+"preferred_label": "serpiente"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.162,
+"match_method": "canonical",
+"preferred_label": "ganado vacuno"
+},
+{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.162,
@@ -310,25 +331,53 @@
 "preferred_label": "barco"
 },
 {
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.162,
+"id": "keyterm:Midheaven",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "ganado vacuno"
+"preferred_label": "medio del cielo"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
-"confidence": 0.162,
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "caballo"
+"preferred_label": "desastre"
 },
 {
-"id": "fauna:Snake",
-"type": "fauna",
-"confidence": 0.162,
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "serpiente"
+"preferred_label": "amor"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Saúl"
+},
+{
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "pacto"
+},
+{
+"id": "person:Jonathan.3",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Jonatán"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "instrucción"
 },
 {
 "id": "keyterm:Woe",
@@ -345,67 +394,11 @@
 "preferred_label": "dejar en herencia"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "cuerpo"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Babilonia"
-},
-{
-"id": "person:Saul.2",
+"id": "person:Abraham",
 "type": "person",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "Saúl"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "instrucción"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "fuerza"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Moab"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:Midheaven",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "medio del cielo"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "amor"
+"preferred_label": "Abraham"
 },
 {
 "id": "place:Edom",
@@ -415,6 +408,13 @@
 "preferred_label": "Edom"
 },
 {
+"id": "keyterm:Strength",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "fuerza"
+},
+{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.161,
@@ -422,11 +422,11 @@
 "preferred_label": "Egipto"
 },
 {
-"id": "person:Abraham",
-"type": "person",
+"id": "place:Moab",
+"type": "place",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "Abraham"
+"preferred_label": "Moab"
 },
 {
 "id": "place:Bozrah.2",
@@ -436,25 +436,11 @@
 "preferred_label": "Bosra"
 },
 {
-"id": "person:Jonathan.3",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Jonatán"
-},
-{
-"id": "keyterm:Disaster",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "desastre"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Un ángel"
+"preferred_label": "cuerpo"
 },
 {
 "id": "place:Lebanon",
@@ -464,11 +450,25 @@
 "preferred_label": "Líbano"
 },
 {
-"id": "keyterm:Covenant",
-"type": "keyterm",
+"id": "place:Babylon",
+"type": "place",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "pacto"
+"preferred_label": "Babilonia"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Un ángel"
 },
 {
 "id": "fauna:BarnOwl",
@@ -499,25 +499,11 @@
 "preferred_label": "águila pescadora"
 },
 {
-"id": "flora:Cedar",
-"type": "flora",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "cedro"
-},
-{
-"id": "realia:Trumpet",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "trompeta"
-},
-{
-"id": "fauna:Wolf",
+"id": "fauna:Falcon",
 "type": "fauna",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "lobo"
+"preferred_label": "halcón"
 },
 {
 "id": "fauna:Bird",
@@ -527,39 +513,11 @@
 "preferred_label": "ave"
 },
 {
-"id": "fauna:Leopard",
-"type": "fauna",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "leopardo"
-},
-{
-"id": "realia:WingedCreature",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "criatura alada"
-},
-{
-"id": "flora:Papyrus",
+"id": "flora:Cedar",
 "type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "papiro"
-},
-{
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "carro"
-},
-{
-"id": "realia:RamsHorn",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "cuerno de carnero"
+"preferred_label": "cedro"
 },
 {
 "id": "flora:Vine",
@@ -569,11 +527,25 @@
 "preferred_label": "vid"
 },
 {
-"id": "fauna:Falcon",
+"id": "fauna:Wolf",
 "type": "fauna",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "halcón"
+"preferred_label": "lobo"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "carro"
+},
+{
+"id": "flora:Papyrus",
+"type": "flora",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "papiro"
 },
 {
 "id": "fauna:Crow",
@@ -581,6 +553,34 @@
 "confidence": 0.101,
 "match_method": "canonical",
 "preferred_label": "cuervo"
+},
+{
+"id": "fauna:Leopard",
+"type": "fauna",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "leopardo"
+},
+{
+"id": "realia:Trumpet",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "trompeta"
+},
+{
+"id": "realia:RamsHorn",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "cuerno de carnero"
+},
+{
+"id": "realia:WingedCreature",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "criatura alada"
 }
 ]
 }

@@ -154,18 +154,18 @@
 "preferred_label": "भेंट"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "दाऊद"
-},
-{
 "id": "person:Ornan",
 "type": "person",
 "confidence": 0.26,
 "match_method": "canonical",
 "preferred_label": "ओर्नान"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "दाऊद"
 },
 {
 "id": "realia:WinnowingFork",
@@ -182,13 +182,6 @@
 "preferred_label": "खलिहान"
 },
 {
-"id": "realia:Barn",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "खत्ता"
-},
-{
 "id": "realia:Wagon",
 "type": "realia",
 "confidence": 0.2,
@@ -196,32 +189,11 @@
 "preferred_label": "गाड़ी"
 },
 {
-"id": "place:BrookOfEgypt",
-"type": "place",
-"confidence": 0.1933,
+"id": "realia:Barn",
+"type": "realia",
+"confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "मिस्र का नाला"
-},
-{
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "ओप्रा"
-},
-{
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "गिदोन"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "भागी होना"
+"preferred_label": "खत्ता"
 },
 {
 "id": "group:Abiezer",
@@ -231,11 +203,25 @@
 "preferred_label": "अबीएजेरी"
 },
 {
-"id": "person:Joash",
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "भागी होना"
+},
+{
+"id": "place:BrookOfEgypt",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "मिस्र का नाला"
+},
+{
+"id": "person:Gideon",
 "type": "person",
 "confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "योआश"
+"preferred_label": "गिदोन"
 },
 {
 "id": "person:Abiezer",
@@ -245,11 +231,18 @@
 "preferred_label": "अबीएजेर"
 },
 {
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.18,
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.1933,
 "match_method": "canonical",
-"preferred_label": "पवित्रशास्त्र"
+"preferred_label": "योआश"
+},
+{
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "ओप्रा"
 },
 {
 "id": "place:Euphrates",
@@ -266,11 +259,39 @@
 "preferred_label": "बाध्य"
 },
 {
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "एक स्वर्गदूत"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "मूसा"
+},
+{
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "पवित्रशास्त्र"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "आशा"
+},
+{
+"id": "place:Midian",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "मिद्यान"
 },
 {
 "id": "keyterm:Law",
@@ -287,27 +308,6 @@
 "preferred_label": "इस्राएल"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "आशा"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "एक स्वर्गदूत"
-},
-{
-"id": "place:Midian",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "मिद्यान"
-},
-{
 "id": "flora:Cumin",
 "type": "flora",
 "confidence": 0.1333,
@@ -322,20 +322,6 @@
 "preferred_label": "कलौंजी"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "जौ"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "एपा"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.12,
@@ -343,11 +329,11 @@
 "preferred_label": "छड़ी"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "बांज वृक्ष"
+"preferred_label": "लाठी"
 },
 {
 "id": "realia:Winepress",
@@ -357,11 +343,25 @@
 "preferred_label": "रसकुण्ड"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "लाठी"
+"preferred_label": "एपा"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "बांज वृक्ष"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "जौ"
 },
 {
 "id": "flora:OliveTree",

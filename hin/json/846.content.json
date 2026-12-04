@@ -209,18 +209,18 @@
 "preferred_label": "घूँघट"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.23,
-"match_method": "canonical",
-"preferred_label": "पवित्र"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.23,
 "match_method": "canonical",
 "preferred_label": "यरूशलेम"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.23,
+"match_method": "canonical",
+"preferred_label": "पवित्र"
 },
 {
 "id": "place:Lebanon",
@@ -237,11 +237,11 @@
 "preferred_label": "अनार"
 },
 {
-"id": "place:Timnah",
+"id": "place:HermonMount",
 "type": "place",
 "confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "तिम्नाह"
+"preferred_label": "हेर्मोन पर्वत"
 },
 {
 "id": "keyterm:Praise",
@@ -251,11 +251,11 @@
 "preferred_label": "स्तुति"
 },
 {
-"id": "place:Enaim",
+"id": "place:Timnah",
 "type": "place",
 "confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "एनैम"
+"preferred_label": "तिम्नाह"
 },
 {
 "id": "group:GenericChurch",
@@ -272,18 +272,11 @@
 "preferred_label": "अमाना पर्वत"
 },
 {
-"id": "place:HermonMount",
+"id": "place:Enaim",
 "type": "place",
 "confidence": 0.1717,
 "match_method": "canonical",
-"preferred_label": "हेर्मोन पर्वत"
-},
-{
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.17,
-"match_method": "canonical",
-"preferred_label": "बलसान का वृक्ष"
+"preferred_label": "एनैम"
 },
 {
 "id": "flora:Vine",
@@ -307,67 +300,11 @@
 "preferred_label": "दाखमधु"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.165,
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.17,
 "match_method": "canonical",
-"preferred_label": "उद्धार"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "पवित्र आत्मा"
-},
-{
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "आज्ञा देना"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "आकाश"
-},
-{
-"id": "person:GenericPerson",
-"type": "person",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "एक व्यक्ति"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "करुणा"
-},
-{
-"id": "keyterm:Priesthood",
-"type": "keyterm",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "याजकपद"
-},
-{
-"id": "place:Gilead",
-"type": "place",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "गिलाद"
+"preferred_label": "बलसान का वृक्ष"
 },
 {
 "id": "person:Judah.4",
@@ -377,32 +314,32 @@
 "preferred_label": "यहूदा"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Gilead",
+"type": "place",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "इस्राएल"
+"preferred_label": "गिलाद"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "जीवन"
+"preferred_label": "आकाश"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
+"id": "group:Judah",
+"type": "group",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "एक स्वर्गदूत"
+"preferred_label": "यहूदा का गोत्र"
 },
 {
-"id": "person:GenericServant",
+"id": "person:GenericPerson",
 "type": "person",
 "confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "एक सेवक"
+"preferred_label": "एक व्यक्ति"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -412,6 +349,41 @@
 "preferred_label": "आनन्द का कारण"
 },
 {
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "करुणा"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "पवित्र आत्मा"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "उद्धार"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "जीवन"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "आज्ञा देना"
+},
+{
 "id": "person:Shelah",
 "type": "person",
 "confidence": 0.165,
@@ -419,11 +391,32 @@
 "preferred_label": "शेला"
 },
 {
-"id": "realia:Robe",
-"type": "realia",
-"confidence": 0.1117,
+"id": "person:GenericServant",
+"type": "person",
+"confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "बागा"
+"preferred_label": "एक सेवक"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "एक स्वर्गदूत"
+},
+{
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "याजकपद"
 },
 {
 "id": "realia:Turban.2",
@@ -433,88 +426,18 @@
 "preferred_label": "पगड़ी"
 },
 {
+"id": "realia:Robe",
+"type": "realia",
+"confidence": 0.1117,
+"match_method": "canonical",
+"preferred_label": "बागा"
+},
+{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1117,
 "match_method": "canonical",
 "preferred_label": "कटोरा"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "बकरी"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "चोगा"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "अंगरखा"
-},
-{
-"id": "realia:Thread",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "सूत"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "गन्धरस"
-},
-{
-"id": "fauna:Dove",
-"type": "fauna",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "कबूतर"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "घर"
-},
-{
-"id": "fauna:Leopard",
-"type": "fauna",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "चीता"
-},
-{
-"id": "realia:Lamp",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "दीपक"
-},
-{
-"id": "realia:Earring",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "बाली"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.105,
-"match_method": "canonical",
-"preferred_label": "जैतून का तेल"
 },
 {
 "id": "fauna:Lion",
@@ -524,11 +447,11 @@
 "preferred_label": "सिंह"
 },
 {
-"id": "realia:AnointingOil",
+"id": "realia:Tunic.2",
 "type": "realia",
 "confidence": 0.105,
 "match_method": "canonical",
-"preferred_label": "अभिषेक का तेल"
+"preferred_label": "अंगरखा"
 },
 {
 "id": "fauna:Flock",
@@ -536,6 +459,83 @@
 "confidence": 0.105,
 "match_method": "canonical",
 "preferred_label": "झुंड"
+},
+{
+"id": "realia:Thread",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "सूत"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "बकरी"
+},
+{
+"id": "fauna:Dove",
+"type": "fauna",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "कबूतर"
+},
+{
+"id": "realia:Earring",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "बाली"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "चोगा"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "अभिषेक का तेल"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "घर"
+},
+{
+"id": "realia:Lamp",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "दीपक"
+},
+{
+"id": "fauna:Leopard",
+"type": "fauna",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "चीता"
+},
+{
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "गन्धरस"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.105,
+"match_method": "canonical",
+"preferred_label": "जैतून का तेल"
 }
 ]
 }

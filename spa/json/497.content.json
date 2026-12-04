@@ -149,13 +149,6 @@
 "preferred_label": "Pablo"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.3175,
-"match_method": "canonical",
-"preferred_label": "judío"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.3175,
@@ -163,11 +156,11 @@
 "preferred_label": "Jerusalén"
 },
 {
-"id": "keyterm:Lawful",
-"type": "keyterm",
-"confidence": 0.245,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.3175,
 "match_method": "canonical",
-"preferred_label": "ser lícito"
+"preferred_label": "judío"
 },
 {
 "id": "keyterm:Fear",
@@ -177,6 +170,13 @@
 "preferred_label": "temor"
 },
 {
+"id": "keyterm:Lawful",
+"type": "keyterm",
+"confidence": 0.245,
+"match_method": "canonical",
+"preferred_label": "ser lícito"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.245,
@@ -184,25 +184,11 @@
 "preferred_label": "Jesús"
 },
 {
-"id": "group:Pontus",
-"type": "group",
+"id": "person:Claudius",
+"type": "person",
 "confidence": 0.1825,
 "match_method": "canonical",
-"preferred_label": "habitantes del Ponto"
-},
-{
-"id": "place:Phrygia",
-"type": "place",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "Frigia"
-},
-{
-"id": "keyterm:CheerUp",
-"type": "keyterm",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "cobrar ánimo"
+"preferred_label": "Claudio"
 },
 {
 "id": "place:Pontus",
@@ -219,11 +205,11 @@
 "preferred_label": "Aquila"
 },
 {
-"id": "person:Claudius",
-"type": "person",
+"id": "place:Cyrene",
+"type": "place",
 "confidence": 0.1825,
 "match_method": "canonical",
-"preferred_label": "Claudio"
+"preferred_label": "Cirene"
 },
 {
 "id": "keyterm:Beloved",
@@ -233,20 +219,6 @@
 "preferred_label": "amado"
 },
 {
-"id": "place:Achaia",
-"type": "place",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "Acaya"
-},
-{
-"id": "place:Libya",
-"type": "place",
-"confidence": 0.1825,
-"match_method": "canonical",
-"preferred_label": "Libia"
-},
-{
 "id": "person:Priscilla",
 "type": "person",
 "confidence": 0.1825,
@@ -254,11 +226,25 @@
 "preferred_label": "Priscila"
 },
 {
-"id": "place:Cyrene",
+"id": "keyterm:CheerUp",
+"type": "keyterm",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "cobrar ánimo"
+},
+{
+"id": "group:Pontus",
+"type": "group",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "habitantes del Ponto"
+},
+{
+"id": "place:Achaia",
 "type": "place",
 "confidence": 0.1825,
 "match_method": "canonical",
-"preferred_label": "Cirene"
+"preferred_label": "Acaya"
 },
 {
 "id": "place:Macedonia",
@@ -268,6 +254,34 @@
 "preferred_label": "Macedonia"
 },
 {
+"id": "place:Libya",
+"type": "place",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "Libia"
+},
+{
+"id": "place:Phrygia",
+"type": "place",
+"confidence": 0.1825,
+"match_method": "canonical",
+"preferred_label": "Frigia"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "perdonar"
+},
+{
+"id": "keyterm:Rescue",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "rescatar"
+},
+{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.1725,
@@ -275,11 +289,53 @@
 "preferred_label": "favor"
 },
 {
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "rogar"
+},
+{
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "hacer la paz"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "espíritu"
+},
+{
+"id": "person:MilitaryMember",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "militar"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "buenas noticias"
+},
+{
 "id": "keyterm:Word",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "palabra"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Jehová"
 },
 {
 "id": "place:Italy",
@@ -296,60 +352,11 @@
 "preferred_label": "creer"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "place:Egypt",
+"type": "place",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "nombre"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Jehová"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "santo"
-},
-{
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "perdonar"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "buenas noticias"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "dar testimonio"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "espíritu"
-},
-{
-"id": "keyterm:AskFor",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "Egipto"
 },
 {
 "id": "place:Pamphylia",
@@ -359,25 +366,25 @@
 "preferred_label": "Panfilia"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Egipto"
-},
-{
-"id": "person:MilitaryMember",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "militar"
-},
-{
-"id": "keyterm:Peace",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "hacer la paz"
+"preferred_label": "santo"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "dar testimonio"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "nombre"
 },
 {
 "id": "keyterm:Declare",
@@ -385,13 +392,6 @@
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "testificar solemnemente"
-},
-{
-"id": "keyterm:Rescue",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "rescatar"
 },
 {
 "id": "realia:Prison",
