@@ -359,32 +359,11 @@
 "preferred_label": "Hếch"
 },
 {
-"id": "group:Hivites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "Người Hê-vi"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "người Ca-na-an"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "người A-mô-rít"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "Người Hê-tít"
 },
 {
 "id": "place:Canaan",
@@ -399,6 +378,27 @@
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "người Giê-bu-sít"
+},
+{
+"id": "group:Hivites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "Người Hê-vi"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "người A-mô-rít"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "Người Hê-tít"
 },
 {
 "id": "realia:Wine",
@@ -422,13 +422,6 @@
 "preferred_label": "dê con"
 },
 {
-"id": "keyterm:BearTheConsequencesOf",
-"type": "keyterm",
-"confidence": 0.2188,
-"match_method": "canonical",
-"preferred_label": "Mang lấy hình phạt"
-},
-{
 "id": "keyterm:EnticedToServe",
 "type": "keyterm",
 "confidence": 0.2188,
@@ -443,11 +436,11 @@
 "preferred_label": "Thề nguyện"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.2181,
+"id": "keyterm:BearTheConsequencesOf",
+"type": "keyterm",
+"confidence": 0.2188,
 "match_method": "canonical",
-"preferred_label": "chiên con"
+"preferred_label": "Mang lấy hình phạt"
 },
 {
 "id": "fauna:Flock",
@@ -457,6 +450,13 @@
 "preferred_label": "Bầy"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.2181,
+"match_method": "canonical",
+"preferred_label": "chiên con"
+},
+{
 "id": "keyterm:FundamentalPrinciples",
 "type": "keyterm",
 "confidence": 0.1635,
@@ -464,46 +464,18 @@
 "preferred_label": "nguyên lý căn bản"
 },
 {
-"id": "place:East",
-"type": "place",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Phương Đông"
-},
-{
-"id": "keyterm:Salvation",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Sự cứu rỗi"
+"preferred_label": "Thật vậy!"
 },
 {
-"id": "keyterm:IntactState",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "sự bình an"
-},
-{
-"id": "keyterm:ComeOn",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Nào!"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Dân ngoại"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Ban cho làm sản nghiệp"
+"preferred_label": "Giao ước"
 },
 {
 "id": "keyterm:Ought",
@@ -513,18 +485,53 @@
 "preferred_label": "Bổn phận"
 },
 {
-"id": "keyterm:LongFor",
+"id": "keyterm:ComeOn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Khao khát"
+"preferred_label": "Nào!"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Rational",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "thánh"
+"preferred_label": "Hợp lẽ"
+},
+{
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Lời thề"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Công việc"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Nhận biết"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Trọn vẹn"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Hành động công chính"
 },
 {
 "id": "keyterm:Instruction",
@@ -532,6 +539,69 @@
 "confidence": 0.1594,
 "match_method": "canonical",
 "preferred_label": "sự dạy dỗ"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Sa-mu-ên"
+},
+{
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Dự phần"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "sự bình an"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Ban cho làm sản nghiệp"
+},
+{
+"id": "keyterm:LongFor",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Khao khát"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Sự cứu rỗi"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Ban phước"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Dân ngoại"
+},
+{
+"id": "keyterm:Unadulterated",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "không pha tạp"
 },
 {
 "id": "keyterm:Dispossess",
@@ -548,18 +618,11 @@
 "preferred_label": "Lễ vật"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Cứng đầu"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Hành động công chính"
+"preferred_label": "thánh"
 },
 {
 "id": "place:Bashan",
@@ -569,76 +632,6 @@
 "preferred_label": "Ba-san"
 },
 {
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Sa-mu-ên"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Nhận biết"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Ban phước"
-},
-{
-"id": "keyterm:Rational",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Hợp lẽ"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Dự phần"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Công việc"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Trọn vẹn"
-},
-{
-"id": "keyterm:Unadulterated",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "không pha tạp"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Lời thề"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "Thật vậy!"
-},
-{
 "id": "place:Lebanon",
 "type": "place",
 "confidence": 0.1594,
@@ -646,11 +639,18 @@
 "preferred_label": "Li-ban"
 },
 {
-"id": "keyterm:Covenant",
+"id": "keyterm:Stubborn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "Giao ước"
+"preferred_label": "Cứng đầu"
+},
+{
+"id": "place:East",
+"type": "place",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "Phương Đông"
 },
 {
 "id": "flora:Wheat",
@@ -660,13 +660,6 @@
 "preferred_label": "Lúa mì"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "nhà"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1588,
@@ -674,39 +667,11 @@
 "preferred_label": "Bò"
 },
 {
-"id": "realia:Cloak",
+"id": "realia:House",
 "type": "realia",
-"confidence": 0.0994,
+"confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "áo choàng"
-},
-{
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "Cây một dược"
-},
-{
-"id": "realia:Cup",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "chén"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "Tiền bạc"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "Một dược"
+"preferred_label": "nhà"
 },
 {
 "id": "fauna:Dove",
@@ -716,6 +681,20 @@
 "preferred_label": "Bồ câu"
 },
 {
+"id": "realia:Cup",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "chén"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "áo choàng"
+},
+{
 "id": "flora:Sorghum",
 "type": "flora",
 "confidence": 0.0994,
@@ -723,11 +702,32 @@
 "preferred_label": "lúa miến"
 },
 {
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "Một dược"
+},
+{
 "id": "realia:Skin-bottle",
 "type": "realia",
 "confidence": 0.0994,
 "match_method": "canonical",
 "preferred_label": "Bầu da"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "Tiền bạc"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "Cây một dược"
 }
 ]
 }

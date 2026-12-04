@@ -147,32 +147,11 @@
 "preferred_label": "Đa-gôn"
 },
 {
-"id": "realia:Window",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Cửa sổ"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "cây sậy"
-},
-{
-"id": "realia:Reed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Cây sậy đo"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "Cây sậy đo"
 },
 {
 "id": "realia:Doorpost",
@@ -182,25 +161,32 @@
 "preferred_label": "Cột cửa"
 },
 {
+"id": "realia:Window",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Cửa sổ"
+},
+{
+"id": "realia:MeasuringReed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Cây sậy đo"
+},
+{
+"id": "realia:Reed",
+"type": "realia",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "Cây sậy đo"
+},
+{
 "id": "place:Tirzah",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "Tia-xa"
-},
-{
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "bổ nhiệm"
-},
-{
-"id": "place:Ashdod",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Ách-đốt"
 },
 {
 "id": "keyterm:Deceit",
@@ -210,32 +196,18 @@
 "preferred_label": "Lừa dối"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Lễ vật"
-},
-{
-"id": "person:Jeroboam",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Giê-rô-bô-am"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Y-sơ-ra-ên"
-},
-{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "Hòm Giao Ước"
+},
+{
+"id": "place:Ashdod",
+"type": "place",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Ách-đốt"
 },
 {
 "id": "keyterm:Defilement",
@@ -245,6 +217,34 @@
 "preferred_label": "Làm ô uế"
 },
 {
+"id": "person:Jeroboam",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Giê-rô-bô-am"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Lễ vật"
+},
+{
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "bổ nhiệm"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "Y-sơ-ra-ên"
+},
+{
 "id": "fauna:Owl.3",
 "type": "fauna",
 "confidence": 0.1333,
@@ -252,60 +252,11 @@
 "preferred_label": "cú vọ"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Hòm Giao Ước"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "dê"
-},
-{
-"id": "realia:Capital",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Đầu cột"
-},
-{
-"id": "realia:Cubit",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "thước"
-},
-{
-"id": "realia:WritingCase",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Hộp bút mực"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Bàn thờ đền thờ"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "bàn thờ"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "Bàn thờ đá"
+"preferred_label": "Bầy"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -315,11 +266,25 @@
 "preferred_label": "bàn thờ Đền Tạm"
 },
 {
-"id": "realia:Linen",
+"id": "realia:Capital",
 "type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Vải gai"
+"preferred_label": "Đầu cột"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Bàn thờ đền thờ"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "dê"
 },
 {
 "id": "fauna:Jackdaw",
@@ -329,6 +294,13 @@
 "preferred_label": "chim ác là"
 },
 {
+"id": "realia:Cubit",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "thước"
+},
+{
 "id": "fauna:Crow",
 "type": "fauna",
 "confidence": 0.12,
@@ -336,11 +308,39 @@
 "preferred_label": "Quạ"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Altar",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "Bầy"
+"preferred_label": "bàn thờ"
+},
+{
+"id": "realia:Linen",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Vải gai"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Bàn thờ đá"
+},
+{
+"id": "realia:WritingCase",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Hộp bút mực"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "Hòm Giao Ước"
 }
 ]
 }

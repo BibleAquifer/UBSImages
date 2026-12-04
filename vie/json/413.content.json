@@ -109,6 +109,13 @@
 "preferred_label": "Lễ vật"
 },
 {
+"id": "person:Ornan",
+"type": "person",
+"confidence": 0.2818,
+"match_method": "canonical",
+"preferred_label": "Ọt-nan"
+},
+{
 "id": "person:David",
 "type": "person",
 "confidence": 0.2818,
@@ -116,11 +123,11 @@
 "preferred_label": "Đa-vít"
 },
 {
-"id": "person:Ornan",
-"type": "person",
-"confidence": 0.2818,
+"id": "realia:Wagon",
+"type": "realia",
+"confidence": 0.2218,
 "match_method": "canonical",
-"preferred_label": "Ọt-nan"
+"preferred_label": "Xe kéo"
 },
 {
 "id": "flora:Wheat",
@@ -137,11 +144,11 @@
 "preferred_label": "Bò"
 },
 {
-"id": "realia:Wagon",
-"type": "realia",
-"confidence": 0.2218,
+"id": "group:Abiezer",
+"type": "group",
+"confidence": 0.2091,
 "match_method": "canonical",
-"preferred_label": "Xe kéo"
+"preferred_label": "Người A-bi-ê-xe"
 },
 {
 "id": "place:BrookOfEgypt",
@@ -151,32 +158,11 @@
 "preferred_label": "Khe Ê-díp-tô"
 },
 {
-"id": "place:Ophrah.2",
-"type": "place",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Óp-ra"
-},
-{
 "id": "person:Gideon",
 "type": "person",
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "Ghi-đê-ôn"
-},
-{
-"id": "group:Abiezer",
-"type": "group",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Người A-bi-ê-xe"
-},
-{
-"id": "person:Joash",
-"type": "person",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "Giô-ách"
 },
 {
 "id": "person:Abiezer",
@@ -186,18 +172,25 @@
 "preferred_label": "A-bi-ê-xe"
 },
 {
+"id": "place:Ophrah.2",
+"type": "place",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Óp-ra"
+},
+{
+"id": "person:Joash",
+"type": "person",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "Giô-ách"
+},
+{
 "id": "place:Euphrates",
 "type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Sông Ơ-phơ-rát"
-},
-{
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "Đa-mách"
 },
 {
 "id": "place:Gilead",
@@ -207,11 +200,11 @@
 "preferred_label": "Ga-la-át"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Y-sơ-ra-ên"
+"preferred_label": "Một thiên sứ"
 },
 {
 "id": "keyterm:Rebel",
@@ -221,11 +214,11 @@
 "preferred_label": "Nổi loạn"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
+"id": "place:Damascus",
+"type": "place",
 "confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "Một thiên sứ"
+"preferred_label": "Đa-mách"
 },
 {
 "id": "place:Midian",
@@ -233,6 +226,13 @@
 "confidence": 0.1909,
 "match_method": "canonical",
 "preferred_label": "Ma-đi-an"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "Y-sơ-ra-ên"
 },
 {
 "id": "flora:Cumin",
@@ -249,20 +249,6 @@
 "preferred_label": "Thìa là đen"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "Lúa mạch"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "ê-pha"
-},
-{
 "id": "realia:Rod",
 "type": "realia",
 "confidence": 0.1309,
@@ -270,11 +256,11 @@
 "preferred_label": "Cây gậy"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
+"id": "realia:Staff",
+"type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "cây vương hương"
+"preferred_label": "Gậy"
 },
 {
 "id": "realia:Winepress",
@@ -284,11 +270,25 @@
 "preferred_label": "Hầm ép nho"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Ephah",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "Gậy"
+"preferred_label": "ê-pha"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "cây vương hương"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "Lúa mạch"
 },
 {
 "id": "flora:OliveTree",

@@ -154,6 +154,13 @@
 "preferred_label": "Phao-lô"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3114,
+"match_method": "canonical",
+"preferred_label": "Chúa Giê-xu"
+},
+{
 "id": "group:Pharisee",
 "type": "group",
 "confidence": 0.3114,
@@ -161,11 +168,11 @@
 "preferred_label": "người Pha-ri-si"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3114,
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.2409,
 "match_method": "canonical",
-"preferred_label": "Chúa Giê-xu"
+"preferred_label": "Làm chứng"
 },
 {
 "id": "keyterm:Name",
@@ -180,13 +187,6 @@
 "confidence": 0.2409,
 "match_method": "canonical",
 "preferred_label": "người Do Thái"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "Làm chứng"
 },
 {
 "id": "realia:Synagogue",
@@ -217,34 +217,6 @@
 "preferred_label": "Vụ kiện"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Sự phán xét"
-},
-{
-"id": "keyterm:Decision",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Quyết định"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Định"
-},
-{
-"id": "keyterm:Conscience",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "lương tâm"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1705,
@@ -252,25 +224,18 @@
 "preferred_label": "Biểu tượng"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "CHÚA"
-},
-{
-"id": "keyterm:SomethingDefinite",
+"id": "keyterm:UnrighteousAct",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Điều chắc chắn"
+"preferred_label": "hành vi bất chính"
 },
 {
-"id": "keyterm:Live.3",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Sống"
+"preferred_label": "Sự phán xét"
 },
 {
 "id": "keyterm:AskFor",
@@ -280,32 +245,25 @@
 "preferred_label": "Khẩn xin"
 },
 {
-"id": "place:Hell",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Hỏa ngục"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Y-sơ-ra-ên"
-},
-{
-"id": "person:Pilate",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Phi-lát"
-},
-{
-"id": "keyterm:Hope",
+"id": "keyterm:Decision",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Hy vọng"
+"preferred_label": "Quyết định"
+},
+{
+"id": "keyterm:SomethingDefinite",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Điều chắc chắn"
+},
+{
+"id": "group:Sadducee",
+"type": "group",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "người Sa-đu-sê"
 },
 {
 "id": "keyterm:Resurrection",
@@ -322,18 +280,60 @@
 "preferred_label": "Thiện"
 },
 {
-"id": "keyterm:UnrighteousAct",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "CHÚA"
+},
+{
+"id": "keyterm:Conscience",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "hành vi bất chính"
+"preferred_label": "lương tâm"
 },
 {
-"id": "group:Sadducee",
-"type": "group",
+"id": "keyterm:Live.3",
+"type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "người Sa-đu-sê"
+"preferred_label": "Sống"
+},
+{
+"id": "place:Hell",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Hỏa ngục"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Hy vọng"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Định"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Y-sơ-ra-ên"
+},
+{
+"id": "person:Pilate",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Phi-lát"
 },
 {
 "id": "deity:Angel",

@@ -317,18 +317,18 @@
 "preferred_label": "CHÚA"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.3668,
-"match_method": "canonical",
-"preferred_label": "dê"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.3668,
 "match_method": "canonical",
 "preferred_label": "Bầy"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.3668,
+"match_method": "canonical",
+"preferred_label": "dê"
 },
 {
 "id": "fauna:Bull",
@@ -338,18 +338,18 @@
 "preferred_label": "Bò"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2829,
-"match_method": "canonical",
-"preferred_label": "Tin"
-},
-{
 "id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.2829,
 "match_method": "canonical",
 "preferred_label": "Lễ vật"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2829,
+"match_method": "canonical",
+"preferred_label": "Tin"
 },
 {
 "id": "person:Israel",
@@ -366,11 +366,11 @@
 "preferred_label": "Lúa mì"
 },
 {
-"id": "group:Levi",
-"type": "group",
+"id": "keyterm:Fear",
+"type": "keyterm",
 "confidence": 0.222,
 "match_method": "canonical",
-"preferred_label": "Bộ tộc Lê-vi"
+"preferred_label": "Sợ hãi / Kính sợ"
 },
 {
 "id": "keyterm:Love",
@@ -380,18 +380,25 @@
 "preferred_label": "Yêu"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.222,
-"match_method": "canonical",
-"preferred_label": "Sợ hãi / Kính sợ"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.222,
 "match_method": "canonical",
 "preferred_label": "Rao giảng"
+},
+{
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.222,
+"match_method": "canonical",
+"preferred_label": "Lê-vi"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.222,
+"match_method": "canonical",
+"preferred_label": "Bộ tộc Lê-vi"
 },
 {
 "id": "person:Jesus.2",
@@ -408,25 +415,11 @@
 "preferred_label": "Làm môn đệ"
 },
 {
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.222,
-"match_method": "canonical",
-"preferred_label": "Lê-vi"
-},
-{
 "id": "realia:Lamp",
 "type": "realia",
 "confidence": 0.1668,
 "match_method": "canonical",
 "preferred_label": "đèn dầu"
-},
-{
-"id": "keyterm:Disbelieve",
-"type": "keyterm",
-"confidence": 0.1659,
-"match_method": "canonical",
-"preferred_label": "Không tin"
 },
 {
 "id": "keyterm:Parable",
@@ -436,11 +429,11 @@
 "preferred_label": "Ẩn dụ"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.162,
+"id": "keyterm:Disbelieve",
+"type": "keyterm",
+"confidence": 0.1659,
 "match_method": "canonical",
-"preferred_label": "Lúa mạch"
+"preferred_label": "Không tin"
 },
 {
 "id": "realia:House",
@@ -457,18 +450,25 @@
 "preferred_label": "lúa miến"
 },
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.161,
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.162,
 "match_method": "canonical",
-"preferred_label": "Thề"
+"preferred_label": "Lúa mạch"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "Tên"
+"preferred_label": "Giu-đa"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Giê-ru-sa-lem"
 },
 {
 "id": "group:Judah",
@@ -476,20 +476,6 @@
 "confidence": 0.161,
 "match_method": "canonical",
 "preferred_label": "Bộ tộc Giu-đa"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Đức Thánh Linh"
-},
-{
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Ê-xê-chia"
 },
 {
 "id": "person:Aaron",
@@ -506,53 +492,11 @@
 "preferred_label": "Tin Lành"
 },
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.161,
 "match_method": "canonical",
-"preferred_label": "Lòng"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Giê-ru-sa-lem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Giu-đa"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Sự sống"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Nước"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Ban phước"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.161,
-"match_method": "canonical",
-"preferred_label": "Khả năng"
+"preferred_label": "Đức Thánh Linh"
 },
 {
 "id": "keyterm:Good",
@@ -562,11 +506,39 @@
 "preferred_label": "Thiện"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Nước"
+},
+{
 "id": "keyterm:Vow",
 "type": "keyterm",
 "confidence": 0.161,
 "match_method": "canonical",
 "preferred_label": "Khấn nguyện"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Ban phước"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Sự sống"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Lòng"
 },
 {
 "id": "keyterm:Authority.2",
@@ -576,11 +548,53 @@
 "preferred_label": "Uy quyền"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Tên"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Khả năng"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Ê-xê-chia"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.161,
+"match_method": "canonical",
+"preferred_label": "Thề"
+},
+{
 "id": "realia:AnimalPen",
 "type": "realia",
 "confidence": 0.1059,
 "match_method": "canonical",
 "preferred_label": "chuồng súc vật"
+},
+{
+"id": "realia:Hin",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "hin"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "Hầm ép nho"
 },
 {
 "id": "flora:Fig",
@@ -590,11 +604,18 @@
 "preferred_label": "Trái vả"
 },
 {
-"id": "flora:Pomegranate",
-"type": "flora",
+"id": "realia:ThreshingFloor",
+"type": "realia",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "Cây lựu"
+"preferred_label": "Sân đập lúa"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.101,
+"match_method": "canonical",
+"preferred_label": "Rượu nho"
 },
 {
 "id": "realia:Ephah",
@@ -618,32 +639,11 @@
 "preferred_label": "Tiền bạc"
 },
 {
-"id": "realia:Winepress",
-"type": "realia",
+"id": "flora:Pomegranate",
+"type": "flora",
 "confidence": 0.101,
 "match_method": "canonical",
-"preferred_label": "Hầm ép nho"
-},
-{
-"id": "realia:Hin",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "hin"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "Sân đập lúa"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.101,
-"match_method": "canonical",
-"preferred_label": "Rượu nho"
+"preferred_label": "Cây lựu"
 }
 ]
 }

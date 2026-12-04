@@ -203,6 +203,13 @@
 "preferred_label": "Đa-vít"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1809,
+"match_method": "canonical",
+"preferred_label": "Bầy"
+},
+{
 "id": "realia:ClayJar",
 "type": "realia",
 "confidence": 0.1809,
@@ -217,116 +224,11 @@
 "preferred_label": "dê con"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1809,
-"match_method": "canonical",
-"preferred_label": "Bầy"
-},
-{
 "id": "place:Tabor.2",
 "type": "place",
 "confidence": 0.1795,
 "match_method": "canonical",
 "preferred_label": "Cây sồi Tha-bô"
-},
-{
-"id": "person:Abigail",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "A-bi-ga-in"
-},
-{
-"id": "place:Shiloh",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Si-lô"
-},
-{
-"id": "keyterm:Crafty",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Xảo quyệt"
-},
-{
-"id": "person:Ziba",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Xi-ba"
-},
-{
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Sau-lơ"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Bê-tên"
-},
-{
-"id": "place:Beersheba",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Bê-e-sê-ba"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Y-sơ-ra-ên"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Áp-ra-ham"
-},
-{
-"id": "person:Hagar",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "A-ga"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Khả năng"
-},
-{
-"id": "keyterm:Woe.2",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Khốn thay"
-},
-{
-"id": "keyterm:Decree",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Luật lệ"
-},
-{
-"id": "person:Mephibosheth",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Mê-phi-bô-sết"
 },
 {
 "id": "person:Jesse",
@@ -336,25 +238,109 @@
 "preferred_label": "Gie-sê"
 },
 {
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Sau-lơ"
+},
+{
+"id": "place:Shiloh",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Si-lô"
+},
+{
+"id": "person:Mephibosheth",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Mê-phi-bô-sết"
+},
+{
+"id": "person:Hagar",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "A-ga"
+},
+{
+"id": "person:Abigail",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "A-bi-ga-in"
+},
+{
+"id": "person:Ziba",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Xi-ba"
+},
+{
+"id": "keyterm:Woe.2",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Khốn thay"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Áp-ra-ham"
+},
+{
+"id": "keyterm:Decree",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Luật lệ"
+},
+{
+"id": "place:Beersheba",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Bê-e-sê-ba"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Khả năng"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Bê-tên"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Y-sơ-ra-ên"
+},
+{
+"id": "keyterm:Crafty",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Xảo quyệt"
+},
+{
 "id": "realia:FigCake",
 "type": "realia",
 "confidence": 0.1195,
 "match_method": "canonical",
 "preferred_label": "bánh trái vả"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "áo choàng"
-},
-{
-"id": "realia:Ephah",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "ê-pha"
 },
 {
 "id": "realia:Seah",
@@ -364,18 +350,11 @@
 "preferred_label": "Sê-a"
 },
 {
-"id": "realia:House",
+"id": "realia:Cloak",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "nhà"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "Túi"
+"preferred_label": "áo choàng"
 },
 {
 "id": "fauna:Bull",
@@ -385,6 +364,13 @@
 "preferred_label": "Bò"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "nhà"
+},
+{
 "id": "realia:ToSaddle",
 "type": "realia",
 "confidence": 0.1105,
@@ -392,11 +378,25 @@
 "preferred_label": "Đóng yên"
 },
 {
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "Túi"
+},
+{
 "id": "flora:Oak",
 "type": "flora",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "Cây sồi"
+},
+{
+"id": "realia:Ephah",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "ê-pha"
 }
 ]
 }

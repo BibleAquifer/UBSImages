@@ -184,13 +184,6 @@
 "preferred_label": "Ma-nô-a"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.185,
-"match_method": "canonical",
-"preferred_label": "nhà"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.185,
@@ -198,11 +191,11 @@
 "preferred_label": "cây nho"
 },
 {
-"id": "realia:Skin-bottle",
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "Bầu da"
+"preferred_label": "nhà"
 },
 {
 "id": "realia:Wine",
@@ -210,6 +203,13 @@
 "confidence": 0.185,
 "match_method": "canonical",
 "preferred_label": "Rượu nho"
+},
+{
+"id": "realia:Skin-bottle",
+"type": "realia",
+"confidence": 0.185,
+"match_method": "canonical",
+"preferred_label": "Bầu da"
 },
 {
 "id": "place:Tabor.2",
@@ -226,67 +226,11 @@
 "preferred_label": "Người A-đu-lam"
 },
 {
-"id": "keyterm:Serve.2",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Làm nô lệ"
-},
-{
-"id": "place:Adullam",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "A-đu-lam"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "thánh"
-},
-{
-"id": "person:Saul.2",
+"id": "person:Jesse",
 "type": "person",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "Sau-lơ"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Lễ vật"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Bê-tên"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Điều răn"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Đa-vít"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Yêu"
+"preferred_label": "Gie-sê"
 },
 {
 "id": "person:Samson",
@@ -296,6 +240,34 @@
 "preferred_label": "Sam-sôn"
 },
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Yêu"
+},
+{
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Sau-lơ"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Điều răn"
+},
+{
+"id": "keyterm:Serve.2",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Làm nô lệ"
+},
+{
 "id": "person:Gideon",
 "type": "person",
 "confidence": 0.1725,
@@ -303,18 +275,46 @@
 "preferred_label": "Ghi-đê-ôn"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Lễ vật"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "thánh"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Bê-tên"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Đa-vít"
+},
+{
+"id": "place:Adullam",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "A-đu-lam"
+},
+{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "Một thiên sứ"
-},
-{
-"id": "person:Jesse",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Gie-sê"
 },
 {
 "id": "fauna:Wolf",
@@ -331,11 +331,11 @@
 "preferred_label": "báo"
 },
 {
-"id": "realia:Ephah",
-"type": "realia",
+"id": "fauna:Lion",
+"type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "ê-pha"
+"preferred_label": "sư tử"
 },
 {
 "id": "realia:UnleavenedBread",
@@ -345,11 +345,11 @@
 "preferred_label": "Bánh không men"
 },
 {
-"id": "realia:MoltenImage",
+"id": "realia:Basket",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "Tượng đúc"
+"preferred_label": "Giỏ"
 },
 {
 "id": "flora:Wheat",
@@ -359,32 +359,11 @@
 "preferred_label": "Lúa mì"
 },
 {
-"id": "flora:Terebinth",
-"type": "flora",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "cây vương hương"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "Bò"
-},
-{
-"id": "realia:Basket",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "Giỏ"
-},
-{
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "sư tử"
 },
 {
 "id": "fauna:Donkey",
@@ -399,6 +378,27 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "Cây sồi"
+},
+{
+"id": "realia:Ephah",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "ê-pha"
+},
+{
+"id": "realia:MoltenImage",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "Tượng đúc"
+},
+{
+"id": "flora:Terebinth",
+"type": "flora",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "cây vương hương"
 }
 ]
 }

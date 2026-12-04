@@ -271,13 +271,6 @@
 "preferred_label": "nhà"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.2855,
-"match_method": "canonical",
-"preferred_label": "Môi-se"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2855,
@@ -290,6 +283,13 @@
 "confidence": 0.2855,
 "match_method": "canonical",
 "preferred_label": "Ai Cập"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.2855,
+"match_method": "canonical",
+"preferred_label": "Môi-se"
 },
 {
 "id": "keyterm:FeastOfWeeks",
@@ -306,11 +306,11 @@
 "preferred_label": "Đa-vít"
 },
 {
-"id": "place:EphraimGate",
+"id": "place:Succoth",
 "type": "place",
 "confidence": 0.1671,
 "match_method": "canonical",
-"preferred_label": "Cổng Ép-ra-im"
+"preferred_label": "Su-cốt"
 },
 {
 "id": "place:WaterGate",
@@ -320,11 +320,11 @@
 "preferred_label": "Cổng Nước"
 },
 {
-"id": "place:Succoth",
+"id": "place:EphraimGate",
 "type": "place",
 "confidence": 0.1671,
 "match_method": "canonical",
-"preferred_label": "Su-cốt"
+"preferred_label": "Cổng Ép-ra-im"
 },
 {
 "id": "keyterm:Chosen",
@@ -341,88 +341,11 @@
 "preferred_label": "Bánh không men"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Ngày Sa-bát"
-},
-{
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "người Y-sơ-ra-ên"
-},
-{
-"id": "person:Nun",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Nun"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Bị vây hãm"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "kỳ lễ ấn định"
-},
-{
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Tai họa"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Tên"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Bộ tộc Giu-đa"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1618,
 "match_method": "canonical",
 "preferred_label": "Giô-suê"
-},
-{
-"id": "person:Uriah",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "U-ri"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "sự dạy dỗ"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Nhân từ"
 },
 {
 "id": "keyterm:Forgive",
@@ -432,39 +355,11 @@
 "preferred_label": "Tha thứ"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Lễ vật"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.1618,
 "match_method": "canonical",
 "preferred_label": "Giu-đa"
-},
-{
-"id": "person:Ben-hadad",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Bên Ha-đát"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Hòm Giao Ước"
-},
-{
-"id": "person:Jonah.2",
-"type": "person",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Giô-na"
 },
 {
 "id": "keyterm:Perceive",
@@ -474,11 +369,25 @@
 "preferred_label": "Nhận biết"
 },
 {
-"id": "keyterm:Bless",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Bộ tộc Giu-đa"
+},
+{
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1618,
 "match_method": "canonical",
-"preferred_label": "Ban phước"
+"preferred_label": "Ngày Sa-bát"
+},
+{
+"id": "person:Nun",
+"type": "person",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Nun"
 },
 {
 "id": "place:Capernaum",
@@ -488,25 +397,46 @@
 "preferred_label": "Ca-bê-na-um"
 },
 {
-"id": "person:Joab",
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Hòm Giao Ước"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "sự dạy dỗ"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "kỳ lễ ấn định"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Nhân từ"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Ban phước"
+},
+{
+"id": "person:Jonah.2",
 "type": "person",
 "confidence": 0.1618,
 "match_method": "canonical",
-"preferred_label": "Giô-áp"
-},
-{
-"id": "keyterm:Refuge",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Nơi nương náu"
-},
-{
-"id": "keyterm:NewMoonFestival",
-"type": "keyterm",
-"confidence": 0.1618,
-"match_method": "canonical",
-"preferred_label": "Lễ trăng mới"
+"preferred_label": "Giô-na"
 },
 {
 "id": "keyterm:Punishment",
@@ -516,6 +446,55 @@
 "preferred_label": "Hình phạt"
 },
 {
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Lễ vật"
+},
+{
+"id": "keyterm:Blow",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Tai họa"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Bị vây hãm"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Tên"
+},
+{
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Giô-áp"
+},
+{
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Bên Ha-đát"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "người Y-sơ-ra-ên"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1618,
@@ -523,11 +502,25 @@
 "preferred_label": "Phạm tội"
 },
 {
-"id": "flora:Muskmelon",
-"type": "flora",
-"confidence": 0.1071,
+"id": "person:Uriah",
+"type": "person",
+"confidence": 0.1618,
 "match_method": "canonical",
-"preferred_label": "Dưa gang"
+"preferred_label": "U-ri"
+},
+{
+"id": "keyterm:NewMoonFestival",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Lễ trăng mới"
+},
+{
+"id": "keyterm:Refuge",
+"type": "keyterm",
+"confidence": 0.1618,
+"match_method": "canonical",
+"preferred_label": "Nơi nương náu"
 },
 {
 "id": "flora:Myrtle",
@@ -537,25 +530,18 @@
 "preferred_label": "Cây sim"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1018,
+"id": "flora:Muskmelon",
+"type": "flora",
+"confidence": 0.1071,
 "match_method": "canonical",
-"preferred_label": "Hòm Giao Ước"
+"preferred_label": "Dưa gang"
 },
 {
-"id": "fauna:Moth",
-"type": "fauna",
-"confidence": 0.1018,
-"match_method": "canonical",
-"preferred_label": "Bướm đêm"
-},
-{
-"id": "flora:DatePalm",
+"id": "flora:Vine",
 "type": "flora",
 "confidence": 0.1018,
 "match_method": "canonical",
-"preferred_label": "Cây chà là"
+"preferred_label": "cây nho"
 },
 {
 "id": "flora:PineTree",
@@ -572,13 +558,6 @@
 "preferred_label": "Hầm ép nho"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1018,
-"match_method": "canonical",
-"preferred_label": "cây nho"
-},
-{
 "id": "realia:ThreshingFloor",
 "type": "realia",
 "confidence": 0.1018,
@@ -586,11 +565,18 @@
 "preferred_label": "Sân đập lúa"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:DatePalm",
 "type": "flora",
 "confidence": 0.1018,
 "match_method": "canonical",
-"preferred_label": "Cây ô-liu"
+"preferred_label": "Cây chà là"
+},
+{
+"id": "fauna:Moth",
+"type": "fauna",
+"confidence": 0.1018,
+"match_method": "canonical",
+"preferred_label": "Bướm đêm"
 },
 {
 "id": "realia:Fortification",
@@ -598,6 +584,20 @@
 "confidence": 0.1018,
 "match_method": "canonical",
 "preferred_label": "công sự"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1018,
+"match_method": "canonical",
+"preferred_label": "Hòm Giao Ước"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1018,
+"match_method": "canonical",
+"preferred_label": "Cây ô-liu"
 }
 ]
 }

@@ -226,11 +226,11 @@
 "preferred_label": "CHÚA"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.2265,
 "match_method": "canonical",
-"preferred_label": "thánh"
+"preferred_label": "Đời đời"
 },
 {
 "id": "place:Ai",
@@ -240,13 +240,6 @@
 "preferred_label": "A-hi"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2265,
-"match_method": "canonical",
-"preferred_label": "Y-sơ-ra-ên"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.2265,
@@ -254,11 +247,11 @@
 "preferred_label": "Vinh quang"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.2265,
 "match_method": "canonical",
-"preferred_label": "Đời đời"
+"preferred_label": "thánh"
 },
 {
 "id": "keyterm:Ability",
@@ -266,6 +259,13 @@
 "confidence": 0.2265,
 "match_method": "canonical",
 "preferred_label": "Khả năng"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.2265,
+"match_method": "canonical",
+"preferred_label": "Y-sơ-ra-ên"
 },
 {
 "id": "deity:Angel",
@@ -289,109 +289,11 @@
 "preferred_label": "lò nung"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Sự cứu rỗi"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Tên"
-},
-{
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Biểu tượng"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1632,
 "match_method": "canonical",
 "preferred_label": "Giô-suê"
-},
-{
-"id": "keyterm:Abyss",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Vực thẳm"
-},
-{
-"id": "place:SinaiMount",
-"type": "place",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Núi Si-nai"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Trời"
-},
-{
-"id": "person:Benjamin",
-"type": "person",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Bên-gia-min"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Cầu nguyện"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Giê-ru-sa-lem"
-},
-{
-"id": "keyterm:Fornication",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Tội gian dâm"
-},
-{
-"id": "keyterm:Foolish",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Điên rồ"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Máu"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Phi-li-tin"
-},
-{
-"id": "keyterm:Lot",
-"type": "keyterm",
-"confidence": 0.1632,
-"match_method": "canonical",
-"preferred_label": "Thăm"
 },
 {
 "id": "keyterm:BowDown",
@@ -401,11 +303,74 @@
 "preferred_label": "Sấp mình"
 },
 {
-"id": "group:Benjamin",
-"type": "group",
+"id": "keyterm:Example",
+"type": "keyterm",
 "confidence": 0.1632,
 "match_method": "canonical",
-"preferred_label": "Chi tộc Bên-gia-min"
+"preferred_label": "Biểu tượng"
+},
+{
+"id": "keyterm:Foolish",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Điên rồ"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Giê-ru-sa-lem"
+},
+{
+"id": "keyterm:Lot",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Thăm"
+},
+{
+"id": "place:SinaiMount",
+"type": "place",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Núi Si-nai"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Phi-li-tin"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Sự cứu rỗi"
+},
+{
+"id": "keyterm:Blood",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Máu"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Bên-gia-min"
+},
+{
+"id": "keyterm:Fornication",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Tội gian dâm"
 },
 {
 "id": "keyterm:Authority.2",
@@ -415,11 +380,39 @@
 "preferred_label": "Uy quyền"
 },
 {
-"id": "realia:Incense",
-"type": "realia",
-"confidence": 0.1091,
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.1632,
 "match_method": "canonical",
-"preferred_label": "hương"
+"preferred_label": "Tên"
+},
+{
+"id": "keyterm:Abyss",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Vực thẳm"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Cầu nguyện"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Chi tộc Bên-gia-min"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.1632,
+"match_method": "canonical",
+"preferred_label": "Trời"
 },
 {
 "id": "fauna:Mosquito",
@@ -429,74 +422,11 @@
 "preferred_label": "Muỗi"
 },
 {
-"id": "realia:Image",
+"id": "realia:Incense",
 "type": "realia",
-"confidence": 0.1032,
+"confidence": 0.1091,
 "match_method": "canonical",
-"preferred_label": "hình tượng"
-},
-{
-"id": "flora:Frankincense",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Nhũ hương"
-},
-{
-"id": "fauna:Scorpion",
-"type": "fauna",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Bò cạp"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Cỏ"
-},
-{
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Bậc cửa"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Một dược"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "nhà"
-},
-{
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Đền Thờ"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "cây nho"
-},
-{
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.1032,
-"match_method": "canonical",
-"preferred_label": "Sân đập lúa"
+"preferred_label": "hương"
 },
 {
 "id": "fauna:Lion",
@@ -506,11 +436,11 @@
 "preferred_label": "sư tử"
 },
 {
-"id": "fauna:Locust",
-"type": "fauna",
+"id": "flora:Frankincense",
+"type": "flora",
 "confidence": 0.1032,
 "match_method": "canonical",
-"preferred_label": "châu chấu"
+"preferred_label": "Nhũ hương"
 },
 {
 "id": "fauna:Horse",
@@ -520,11 +450,81 @@
 "preferred_label": "ngựa"
 },
 {
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "hình tượng"
+},
+{
+"id": "fauna:Scorpion",
+"type": "fauna",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Bò cạp"
+},
+{
+"id": "realia:Doorstep",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Bậc cửa"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "cây nho"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "nhà"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Cỏ"
+},
+{
+"id": "realia:ThreshingFloor",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Sân đập lúa"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1032,
 "match_method": "canonical",
 "preferred_label": "Rượu nho"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Đền Thờ"
+},
+{
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "Một dược"
+},
+{
+"id": "fauna:Locust",
+"type": "fauna",
+"confidence": 0.1032,
+"match_method": "canonical",
+"preferred_label": "châu chấu"
 }
 ]
 }
