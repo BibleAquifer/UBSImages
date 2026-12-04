@@ -359,32 +359,11 @@
 "preferred_label": "赫"
 },
 {
-"id": "group:Hivites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "希未人"
-},
-{
 "id": "group:Canaan",
 "type": "group",
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "迦南人"
-},
-{
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "亚摩利人"
-},
-{
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.2781,
-"match_method": "canonical",
-"preferred_label": "赫人"
 },
 {
 "id": "place:Canaan",
@@ -399,6 +378,27 @@
 "confidence": 0.2781,
 "match_method": "canonical",
 "preferred_label": "耶布斯人"
+},
+{
+"id": "group:Hivites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "希未人"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "亚摩利人"
+},
+{
+"id": "group:Hittite",
+"type": "group",
+"confidence": 0.2781,
+"match_method": "canonical",
+"preferred_label": "赫人"
 },
 {
 "id": "realia:Wine",
@@ -422,13 +422,6 @@
 "preferred_label": "山羊羔"
 },
 {
-"id": "keyterm:BearTheConsequencesOf",
-"type": "keyterm",
-"confidence": 0.2188,
-"match_method": "canonical",
-"preferred_label": "担当后果"
-},
-{
 "id": "keyterm:EnticedToServe",
 "type": "keyterm",
 "confidence": 0.2188,
@@ -443,11 +436,11 @@
 "preferred_label": "起誓"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.2181,
+"id": "keyterm:BearTheConsequencesOf",
+"type": "keyterm",
+"confidence": 0.2188,
 "match_method": "canonical",
-"preferred_label": "羊羔"
+"preferred_label": "担当后果"
 },
 {
 "id": "fauna:Flock",
@@ -457,6 +450,13 @@
 "preferred_label": "羊群"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.2181,
+"match_method": "canonical",
+"preferred_label": "羊羔"
+},
+{
 "id": "keyterm:FundamentalPrinciples",
 "type": "keyterm",
 "confidence": 0.1635,
@@ -464,46 +464,18 @@
 "preferred_label": "基本原理"
 },
 {
-"id": "place:East",
-"type": "place",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "东方"
-},
-{
-"id": "keyterm:Salvation",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "救恩"
+"preferred_label": "确实！"
 },
 {
-"id": "keyterm:IntactState",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "平安"
-},
-{
-"id": "keyterm:ComeOn",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "来吧！"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "外邦人"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "使承受为业"
+"preferred_label": "约"
 },
 {
 "id": "keyterm:Ought",
@@ -513,18 +485,53 @@
 "preferred_label": "应当"
 },
 {
-"id": "keyterm:LongFor",
+"id": "keyterm:ComeOn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "渴望"
+"preferred_label": "来吧！"
 },
 {
-"id": "keyterm:Holy",
+"id": "keyterm:Rational",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "圣洁"
+"preferred_label": "合理的"
+},
+{
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "誓言"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "工作"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "察觉"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "纯全"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "显为公义/行事公正"
 },
 {
 "id": "keyterm:Instruction",
@@ -532,6 +539,69 @@
 "confidence": 0.1594,
 "match_method": "canonical",
 "preferred_label": "训诲"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "撒母耳"
+},
+{
+"id": "keyterm:Partake",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "同享"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "平安"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "使承受为业"
+},
+{
+"id": "keyterm:LongFor",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "渴望"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "救恩"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "赐福（嘉许）"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "外邦人"
+},
+{
+"id": "keyterm:Unadulterated",
+"type": "keyterm",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "纯净"
 },
 {
 "id": "keyterm:Dispossess",
@@ -548,18 +618,11 @@
 "preferred_label": "奉献"
 },
 {
-"id": "keyterm:Stubborn",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "顽固"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "显为公义/行事公正"
+"preferred_label": "圣洁"
 },
 {
 "id": "place:Bashan",
@@ -569,76 +632,6 @@
 "preferred_label": "巴珊"
 },
 {
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "撒母耳"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "察觉"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "赐福（嘉许）"
-},
-{
-"id": "keyterm:Rational",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "合理的"
-},
-{
-"id": "keyterm:Partake",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "同享"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "工作"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "纯全"
-},
-{
-"id": "keyterm:Unadulterated",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "纯净"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "誓言"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.1594,
-"match_method": "canonical",
-"preferred_label": "确实！"
-},
-{
 "id": "place:Lebanon",
 "type": "place",
 "confidence": 0.1594,
@@ -646,11 +639,18 @@
 "preferred_label": "黎巴嫩"
 },
 {
-"id": "keyterm:Covenant",
+"id": "keyterm:Stubborn",
 "type": "keyterm",
 "confidence": 0.1594,
 "match_method": "canonical",
-"preferred_label": "约"
+"preferred_label": "顽固"
+},
+{
+"id": "place:East",
+"type": "place",
+"confidence": 0.1594,
+"match_method": "canonical",
+"preferred_label": "东方"
 },
 {
 "id": "flora:Wheat",
@@ -660,13 +660,6 @@
 "preferred_label": "小麦"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1588,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.1588,
@@ -674,39 +667,11 @@
 "preferred_label": "牛"
 },
 {
-"id": "realia:Cloak",
+"id": "realia:House",
 "type": "realia",
-"confidence": 0.0994,
+"confidence": 0.1588,
 "match_method": "canonical",
-"preferred_label": "外衣"
-},
-{
-"id": "flora:BalsamTree",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "香脂树"
-},
-{
-"id": "realia:Cup",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "杯"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "金钱"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.0994,
-"match_method": "canonical",
-"preferred_label": "没药"
+"preferred_label": "房屋"
 },
 {
 "id": "fauna:Dove",
@@ -716,6 +681,20 @@
 "preferred_label": "鸽子"
 },
 {
+"id": "realia:Cup",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "杯"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "外衣"
+},
+{
 "id": "flora:Sorghum",
 "type": "flora",
 "confidence": 0.0994,
@@ -723,11 +702,32 @@
 "preferred_label": "高粱"
 },
 {
+"id": "flora:Myrrh",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "没药"
+},
+{
 "id": "realia:Skin-bottle",
 "type": "realia",
 "confidence": 0.0994,
 "match_method": "canonical",
 "preferred_label": "皮袋"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "金钱"
+},
+{
+"id": "flora:BalsamTree",
+"type": "flora",
+"confidence": 0.0994,
+"match_method": "canonical",
+"preferred_label": "香脂树"
 }
 ]
 }

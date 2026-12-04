@@ -94,18 +94,18 @@
 "preferred_label": "大卫"
 },
 {
-"id": "realia:Craftsman",
-"type": "realia",
-"confidence": 0.39,
-"match_method": "canonical",
-"preferred_label": "匠人"
-},
-{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.39,
 "match_method": "canonical",
 "preferred_label": "房屋"
+},
+{
+"id": "realia:Craftsman",
+"type": "realia",
+"confidence": 0.39,
+"match_method": "canonical",
+"preferred_label": "匠人"
 },
 {
 "id": "realia:StonePlane",
@@ -115,18 +115,18 @@
 "preferred_label": "石刨"
 },
 {
-"id": "person:Jude",
-"type": "person",
-"confidence": 0.3083,
-"match_method": "canonical",
-"preferred_label": "犹大"
-},
-{
 "id": "person:Simon.3",
 "type": "person",
 "confidence": 0.3083,
 "match_method": "canonical",
 "preferred_label": "西门"
+},
+{
+"id": "person:Jude",
+"type": "person",
+"confidence": 0.3083,
+"match_method": "canonical",
+"preferred_label": "犹大"
 },
 {
 "id": "person:Hiram",
@@ -143,11 +143,11 @@
 "preferred_label": "雅各（耶稣的兄弟）"
 },
 {
-"id": "place:Ammon",
+"id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "亚扪"
+"preferred_label": "耶路撒冷"
 },
 {
 "id": "place:Tyre",
@@ -157,11 +157,11 @@
 "preferred_label": "推罗"
 },
 {
-"id": "place:Jerusalem",
+"id": "place:Ammon",
 "type": "place",
 "confidence": 0.275,
 "match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "亚扪"
 },
 {
 "id": "group:Ammon",
@@ -171,18 +171,18 @@
 "preferred_label": "亚扪人"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.275,
-"match_method": "canonical",
-"preferred_label": "一位天使"
-},
-{
 "id": "person:Mary",
 "type": "person",
 "confidence": 0.275,
 "match_method": "canonical",
 "preferred_label": "马利亚（耶稣之母）"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.275,
+"match_method": "canonical",
+"preferred_label": "一位天使"
 },
 {
 "id": "person:Joseph.3",
@@ -199,13 +199,6 @@
 "preferred_label": "香柏树"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "耶和华"
-},
-{
 "id": "person:Joseph.4",
 "type": "person",
 "confidence": 0.1875,
@@ -213,32 +206,18 @@
 "preferred_label": "约瑟"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "耶和华"
+},
+{
 "id": "realia:Saw",
 "type": "realia",
 "confidence": 0.1608,
 "match_method": "canonical",
 "preferred_label": "锯"
-},
-{
-"id": "realia:Stylus.2",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "划线笔"
-},
-{
-"id": "realia:Compass",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "圆规"
-},
-{
-"id": "realia:Skin",
-"type": "realia",
-"confidence": 0.1442,
-"match_method": "canonical",
-"preferred_label": "兽皮"
 },
 {
 "id": "realia:BrickMold",
@@ -255,25 +234,25 @@
 "preferred_label": "凿子"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1275,
+"id": "realia:Compass",
+"type": "realia",
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "山羊"
+"preferred_label": "圆规"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Skin",
 "type": "realia",
-"confidence": 0.1275,
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "根基"
+"preferred_label": "兽皮"
 },
 {
-"id": "realia:Axe",
+"id": "realia:Stylus.2",
 "type": "realia",
-"confidence": 0.1275,
+"confidence": 0.1442,
 "match_method": "canonical",
-"preferred_label": "斧头"
+"preferred_label": "划线笔"
 },
 {
 "id": "realia:Rod",
@@ -283,11 +262,18 @@
 "preferred_label": "杖"
 },
 {
-"id": "realia:HewnStone",
-"type": "realia",
+"id": "fauna:Flock",
+"type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "凿成的石头"
+"preferred_label": "羊群"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "山羊"
 },
 {
 "id": "realia:Staff",
@@ -304,11 +290,25 @@
 "preferred_label": "量苇"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
+"id": "realia:Axe",
+"type": "realia",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "羊群"
+"preferred_label": "斧头"
+},
+{
+"id": "realia:HewnStone",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "凿成的石头"
+},
+{
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "根基"
 }
 ]
 }

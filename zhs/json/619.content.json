@@ -172,6 +172,13 @@
 "preferred_label": "耶和华"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.312,
+"match_method": "canonical",
+"preferred_label": "祭坛"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.312,
@@ -193,53 +200,11 @@
 "preferred_label": "石坛"
 },
 {
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.312,
-"match_method": "canonical",
-"preferred_label": "祭坛"
-},
-{
 "id": "deity:Baal",
 "type": "deity",
 "confidence": 0.236,
 "match_method": "canonical",
 "preferred_label": "巴力"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "金钱"
-},
-{
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "艾城"
-},
-{
-"id": "place:Bethel",
-"type": "place",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "伯特利（以法莲）"
-},
-{
-"id": "person:Enosh",
-"type": "person",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "以挪士"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.176,
-"match_method": "canonical",
-"preferred_label": "牛"
 },
 {
 "id": "realia:Tent",
@@ -249,11 +214,53 @@
 "preferred_label": "帐棚"
 },
 {
-"id": "keyterm:Salvation",
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "艾城"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "牛"
+},
+{
+"id": "person:Enosh",
+"type": "person",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "以挪士"
+},
+{
+"id": "place:Bethel",
+"type": "place",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "伯特利（以法莲）"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.176,
+"match_method": "canonical",
+"preferred_label": "金钱"
+},
+{
+"id": "keyterm:Slaughtering",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "救恩"
+"preferred_label": "宰杀祭牲"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "热忱"
 },
 {
 "id": "person:Seth",
@@ -263,11 +270,39 @@
 "preferred_label": "塞特"
 },
 {
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "以撒"
+},
+{
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "强迫服役"
+},
+{
 "id": "person:Naaman.3",
 "type": "person",
 "confidence": 0.168,
 "match_method": "canonical",
 "preferred_label": "乃缦"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "亚伦"
+},
+{
+"id": "person:Samuel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "撒母耳"
 },
 {
 "id": "keyterm:Praise",
@@ -284,67 +319,18 @@
 "preferred_label": "以利亚"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "摩西"
-},
-{
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "传染性皮肤病"
+"preferred_label": "救恩"
 },
 {
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "亚伦"
-},
-{
-"id": "keyterm:Slaughtering",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "宰杀祭牲"
-},
-{
-"id": "place:Beersheba",
-"type": "place",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "别是巴"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
-"id": "person:Samuel",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "撒母耳"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "强迫服役"
-},
-{
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.168,
-"match_method": "canonical",
-"preferred_label": "以撒"
+"preferred_label": "玷污（行为）"
 },
 {
 "id": "person:Abraham",
@@ -354,18 +340,32 @@
 "preferred_label": "亚伯拉罕"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
+"id": "place:Beersheba",
+"type": "place",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "热忱"
+"preferred_label": "别是巴"
 },
 {
-"id": "keyterm:Defilement",
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "摩西"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.168,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
 "type": "keyterm",
 "confidence": 0.168,
 "match_method": "canonical",
-"preferred_label": "玷污（行为）"
+"preferred_label": "传染性皮肤病"
 },
 {
 "id": "flora:Tamarisk",

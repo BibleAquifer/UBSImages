@@ -119,13 +119,6 @@
 "preferred_label": "鹿"
 },
 {
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "洁净"
-},
-{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.34,
@@ -133,25 +126,11 @@
 "preferred_label": "玷污（行为）"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:Pure",
 "type": "keyterm",
-"confidence": 0.26,
+"confidence": 0.34,
 "match_method": "canonical",
-"preferred_label": "起誓"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "耶和华"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "洁净"
 },
 {
 "id": "keyterm:Love",
@@ -161,18 +140,32 @@
 "preferred_label": "爱"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "耶和华"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.26,
+"match_method": "canonical",
+"preferred_label": "起誓"
+},
+{
 "id": "place:BetherMountain",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "比特"
-},
-{
-"id": "person:Asahel",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "亚撒黑"
 },
 {
 "id": "person:Abishai",
@@ -182,18 +175,25 @@
 "preferred_label": "亚比筛"
 },
 {
-"id": "person:Zeruiah",
-"type": "person",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "洗鲁雅"
-},
-{
 "id": "place:Bath-rabbim",
 "type": "place",
 "confidence": 0.1933,
 "match_method": "canonical",
 "preferred_label": "巴特·拉并"
+},
+{
+"id": "person:Asahel",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "亚撒黑"
+},
+{
+"id": "person:Zeruiah",
+"type": "person",
+"confidence": 0.1933,
+"match_method": "canonical",
+"preferred_label": "洗鲁雅"
 },
 {
 "id": "place:Heshbon",
@@ -203,20 +203,6 @@
 "preferred_label": "希实本"
 },
 {
-"id": "place:Damascus",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "大马士革"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "大卫"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.18,
@@ -224,11 +210,11 @@
 "preferred_label": "赐福（嘉许）"
 },
 {
-"id": "person:Joab",
-"type": "person",
+"id": "place:Damascus",
+"type": "place",
 "confidence": 0.18,
 "match_method": "canonical",
-"preferred_label": "约押"
+"preferred_label": "大马士革"
 },
 {
 "id": "place:Lebanon",
@@ -238,25 +224,25 @@
 "preferred_label": "黎巴嫩"
 },
 {
+"id": "person:Joab",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "约押"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "大卫"
+},
+{
 "id": "fauna:Ibex",
 "type": "fauna",
 "confidence": 0.1333,
 "match_method": "canonical",
 "preferred_label": "野山羊"
-},
-{
-"id": "fauna:Oryx",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "黄羊"
-},
-{
-"id": "fauna:BubalHartebeest",
-"type": "fauna",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "黄羊"
 },
 {
 "id": "fauna:Hartebeest",
@@ -266,6 +252,20 @@
 "preferred_label": "狷羚"
 },
 {
+"id": "fauna:BubalHartebeest",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "黄羊"
+},
+{
+"id": "fauna:Oryx",
+"type": "fauna",
+"confidence": 0.1333,
+"match_method": "canonical",
+"preferred_label": "黄羊"
+},
+{
 "id": "fauna:Addax",
 "type": "fauna",
 "confidence": 0.1333,
@@ -273,11 +273,11 @@
 "preferred_label": "旋角羚"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
+"id": "realia:Tower",
+"type": "realia",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "山羊"
+"preferred_label": "瞭望楼"
 },
 {
 "id": "realia:Trap",
@@ -287,11 +287,11 @@
 "preferred_label": "陷阱"
 },
 {
-"id": "flora:BalsamTree",
-"type": "flora",
+"id": "fauna:Flock",
+"type": "fauna",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "香脂树"
+"preferred_label": "羊群"
 },
 {
 "id": "realia:Window",
@@ -299,6 +299,13 @@
 "confidence": 0.12,
 "match_method": "canonical",
 "preferred_label": "窗户"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.12,
+"match_method": "canonical",
+"preferred_label": "山羊"
 },
 {
 "id": "fauna:Bird",
@@ -322,18 +329,11 @@
 "preferred_label": "百合花"
 },
 {
-"id": "realia:Tower",
-"type": "realia",
+"id": "flora:BalsamTree",
+"type": "flora",
 "confidence": 0.12,
 "match_method": "canonical",
-"preferred_label": "瞭望楼"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "羊群"
+"preferred_label": "香脂树"
 }
 ]
 }

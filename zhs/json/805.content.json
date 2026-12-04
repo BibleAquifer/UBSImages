@@ -218,13 +218,6 @@
 "preferred_label": "彼得"
 },
 {
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.2982,
-"match_method": "canonical",
-"preferred_label": "以利亚"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.2982,
@@ -232,11 +225,11 @@
 "preferred_label": "耶路撒冷"
 },
 {
-"id": "person:David",
+"id": "person:Elijah",
 "type": "person",
 "confidence": 0.2982,
 "match_method": "canonical",
-"preferred_label": "大卫"
+"preferred_label": "以利亚"
 },
 {
 "id": "place:Egypt",
@@ -251,6 +244,13 @@
 "confidence": 0.2982,
 "match_method": "canonical",
 "preferred_label": "耶稣"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2982,
+"match_method": "canonical",
+"preferred_label": "大卫"
 },
 {
 "id": "keyterm:FeastOfWeeks",
@@ -281,95 +281,11 @@
 "preferred_label": "房屋"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "安息日"
-},
-{
-"id": "group:Israel",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "以色列人"
-},
-{
-"id": "person:Nun",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "嫩"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "被围困"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "节期"
-},
-{
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "灾害"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "犹大人"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "犹大支派"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
 "preferred_label": "约书亚"
-},
-{
-"id": "person:Uriah",
-"type": "person",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "乌利亚"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "训诲"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "慈爱"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.1661,
-"match_method": "canonical",
-"preferred_label": "奉献"
 },
 {
 "id": "person:Judah.4",
@@ -379,11 +295,25 @@
 "preferred_label": "犹大"
 },
 {
-"id": "person:Ben-hadad",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "犹大支派"
+},
+{
+"id": "keyterm:Sabbath",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "安息日"
+},
+{
+"id": "person:Nun",
 "type": "person",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "便·哈达"
+"preferred_label": "嫩"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -393,11 +323,25 @@
 "preferred_label": "约柜"
 },
 {
-"id": "person:Jonah.2",
-"type": "person",
+"id": "keyterm:Instruction",
+"type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "约拿"
+"preferred_label": "训诲"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "节期"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "慈爱"
 },
 {
 "id": "keyterm:Bless",
@@ -407,11 +351,39 @@
 "preferred_label": "赐福（嘉许）"
 },
 {
-"id": "keyterm:Refuge",
+"id": "person:Jonah.2",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "约拿"
+},
+{
+"id": "keyterm:Punishment",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "避难所（藏身处）"
+"preferred_label": "惩罚"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "奉献"
+},
+{
+"id": "keyterm:Blow",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "灾害"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "被围困"
 },
 {
 "id": "person:Joab",
@@ -421,6 +393,34 @@
 "preferred_label": "约押"
 },
 {
+"id": "person:Ben-hadad",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "便·哈达"
+},
+{
+"id": "group:Israel",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "以色列人"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "犹大人"
+},
+{
+"id": "person:Uriah",
+"type": "person",
+"confidence": 0.1661,
+"match_method": "canonical",
+"preferred_label": "乌利亚"
+},
+{
 "id": "keyterm:NewMoonFestival",
 "type": "keyterm",
 "confidence": 0.1661,
@@ -428,11 +428,18 @@
 "preferred_label": "月朔节"
 },
 {
-"id": "keyterm:Punishment",
+"id": "keyterm:Refuge",
 "type": "keyterm",
 "confidence": 0.1661,
 "match_method": "canonical",
-"preferred_label": "惩罚"
+"preferred_label": "避难所（藏身处）"
+},
+{
+"id": "flora:Myrtle",
+"type": "flora",
+"confidence": 0.1132,
+"match_method": "canonical",
+"preferred_label": "番石榴树"
 },
 {
 "id": "realia:FestivalOfTheTabernacles",
@@ -449,53 +456,11 @@
 "preferred_label": "甜瓜"
 },
 {
-"id": "flora:Myrtle",
-"type": "flora",
-"confidence": 0.1132,
-"match_method": "canonical",
-"preferred_label": "番石榴树"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "约柜"
-},
-{
-"id": "fauna:Moth",
-"type": "fauna",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "蛀虫"
-},
-{
-"id": "flora:DatePalm",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "棕树"
-},
-{
 "id": "realia:Tabernacle",
 "type": "realia",
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "圣幕"
-},
-{
-"id": "flora:PineTree",
-"type": "flora",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "阿勒颇松"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.1061,
-"match_method": "canonical",
-"preferred_label": "榨酒池"
 },
 {
 "id": "flora:Vine",
@@ -505,6 +470,20 @@
 "preferred_label": "葡萄树"
 },
 {
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "榨酒池"
+},
+{
+"id": "flora:PineTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "阿勒颇松"
+},
+{
 "id": "realia:ThreshingFloor",
 "type": "realia",
 "confidence": 0.1061,
@@ -512,11 +491,18 @@
 "preferred_label": "禾场"
 },
 {
-"id": "flora:OliveTree",
+"id": "flora:DatePalm",
 "type": "flora",
 "confidence": 0.1061,
 "match_method": "canonical",
-"preferred_label": "橄榄树"
+"preferred_label": "棕树"
+},
+{
+"id": "fauna:Moth",
+"type": "fauna",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "蛀虫"
 },
 {
 "id": "realia:Fortification",
@@ -524,6 +510,20 @@
 "confidence": 0.1061,
 "match_method": "canonical",
 "preferred_label": "防御工事"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "约柜"
+},
+{
+"id": "flora:OliveTree",
+"type": "flora",
+"confidence": 0.1061,
+"match_method": "canonical",
+"preferred_label": "橄榄树"
 }
 ]
 }

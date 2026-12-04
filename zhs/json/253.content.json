@@ -88,11 +88,11 @@
 "preferred_label": "投石器"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "非利士人"
+"preferred_label": "非利士"
 },
 {
 "id": "deity:Lord",
@@ -102,11 +102,11 @@
 "preferred_label": "耶和华"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.3727,
 "match_method": "canonical",
-"preferred_label": "非利士"
+"preferred_label": "非利士人"
 },
 {
 "id": "person:David",
@@ -114,20 +114,6 @@
 "confidence": 0.2818,
 "match_method": "canonical",
 "preferred_label": "大卫"
-},
-{
-"id": "person:Uzziah",
-"type": "person",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "乌西雅"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1909,
-"match_method": "canonical",
-"preferred_label": "愚蠢"
 },
 {
 "id": "place:Kir",
@@ -144,11 +130,18 @@
 "preferred_label": "荣耀"
 },
 {
-"id": "realia:Pouch",
-"type": "realia",
-"confidence": 0.1491,
+"id": "person:Uzziah",
+"type": "person",
+"confidence": 0.1909,
 "match_method": "canonical",
-"preferred_label": "囊"
+"preferred_label": "乌西雅"
+},
+{
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1909,
+"match_method": "canonical",
+"preferred_label": "愚蠢"
 },
 {
 "id": "realia:Breastplate",
@@ -165,6 +158,27 @@
 "preferred_label": "灯心草"
 },
 {
+"id": "realia:Pouch",
+"type": "realia",
+"confidence": 0.1491,
+"match_method": "canonical",
+"preferred_label": "囊"
+},
+{
+"id": "realia:Rod",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "杖"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "羊群"
+},
+{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.1309,
@@ -172,25 +186,11 @@
 "preferred_label": "剑"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "山羊"
-},
-{
-"id": "realia:CookingPot",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "煮锅"
-},
-{
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "弓"
+"preferred_label": "祭坛"
 },
 {
 "id": "realia:TempleAltar",
@@ -200,6 +200,41 @@
 "preferred_label": "圣殿祭坛"
 },
 {
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "山羊"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "杖"
+},
+{
+"id": "realia:CookingPot",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "煮锅"
+},
+{
+"id": "realia:Helmet",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "头盔"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "葡萄树"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.1309,
@@ -207,11 +242,25 @@
 "preferred_label": "祭坛"
 },
 {
-"id": "realia:Spear",
+"id": "realia:Bag",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "矛"
+"preferred_label": "袋子"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "弓"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1309,
+"match_method": "canonical",
+"preferred_label": "酒"
 },
 {
 "id": "fauna:Lamb",
@@ -228,39 +277,11 @@
 "preferred_label": "石坛"
 },
 {
-"id": "realia:Rod",
+"id": "realia:Spear",
 "type": "realia",
 "confidence": 0.1309,
 "match_method": "canonical",
-"preferred_label": "杖"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "祭坛"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "袋子"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "葡萄树"
-},
-{
-"id": "realia:Staff",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "杖"
+"preferred_label": "矛"
 },
 {
 "id": "realia:SmallShield",
@@ -268,27 +289,6 @@
 "confidence": 0.1309,
 "match_method": "canonical",
 "preferred_label": "小盾牌"
-},
-{
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "酒"
-},
-{
-"id": "realia:Helmet",
-"type": "realia",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "头盔"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1309,
-"match_method": "canonical",
-"preferred_label": "羊群"
 }
 ]
 }

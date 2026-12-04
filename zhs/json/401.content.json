@@ -72,11 +72,11 @@
 "preferred_label": "肿瘤"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "非利士人"
+"preferred_label": "非利士"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -86,18 +86,11 @@
 "preferred_label": "约柜"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "非利士"
-},
-{
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.29,
-"match_method": "canonical",
-"preferred_label": "约柜"
+"preferred_label": "非利士人"
 },
 {
 "id": "realia:Image",
@@ -105,6 +98,13 @@
 "confidence": 0.29,
 "match_method": "canonical",
 "preferred_label": "像"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.29,
+"match_method": "canonical",
+"preferred_label": "约柜"
 },
 {
 "id": "place:Abel",
@@ -121,39 +121,25 @@
 "preferred_label": "约书亚"
 },
 {
-"id": "keyterm:Blow",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "灾害"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "圣洁"
-},
-{
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "奉献"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "荣耀"
+},
+{
+"id": "place:Beth-shemesh",
+"type": "place",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "伯·示麦"
+},
+{
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "玷污（行为）"
 },
 {
 "id": "keyterm:Kind.2",
@@ -170,25 +156,32 @@
 "preferred_label": "洁净"
 },
 {
-"id": "keyterm:Defilement",
+"id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "玷污（行为）"
+"preferred_label": "奉献"
 },
 {
-"id": "place:Beth-shemesh",
-"type": "place",
+"id": "keyterm:Blow",
+"type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "伯·示麦"
+"preferred_label": "灾害"
 },
 {
-"id": "fauna:Pig",
-"type": "fauna",
-"confidence": 0.1983,
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.225,
 "match_method": "canonical",
-"preferred_label": "猪"
+"preferred_label": "圣洁"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "以色列"
 },
 {
 "id": "fauna:Lizard",
@@ -205,11 +198,11 @@
 "preferred_label": "獴"
 },
 {
-"id": "fauna:Jackal",
+"id": "fauna:Pig",
 "type": "fauna",
-"confidence": 0.165,
+"confidence": 0.1983,
 "match_method": "canonical",
-"preferred_label": "豺狼"
+"preferred_label": "猪"
 },
 {
 "id": "realia:Wagon",
@@ -217,6 +210,13 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "车辆"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "豺狼"
 }
 ]
 }

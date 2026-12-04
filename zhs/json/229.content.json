@@ -138,13 +138,6 @@
 "preferred_label": "葡萄树"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2694,
-"match_method": "canonical",
-"preferred_label": "山羊"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2694,
@@ -152,11 +145,11 @@
 "preferred_label": "羊群"
 },
 {
-"id": "fauna:Lamb",
+"id": "fauna:Goat",
 "type": "fauna",
-"confidence": 0.1929,
+"confidence": 0.2694,
 "match_method": "canonical",
-"preferred_label": "羊羔"
+"preferred_label": "山羊"
 },
 {
 "id": "realia:Temple",
@@ -166,6 +159,41 @@
 "preferred_label": "圣殿"
 },
 {
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1929,
+"match_method": "canonical",
+"preferred_label": "羊羔"
+},
+{
+"id": "person:Noah",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "挪亚"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "犹大"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "爱"
+},
+{
+"id": "place:Shephelah",
+"type": "place",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "谢非拉"
+},
+{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.1765,
@@ -173,11 +201,32 @@
 "preferred_label": "犹大支派"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "强迫服役"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1765,
 "match_method": "canonical",
 "preferred_label": "耶和华"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "权柄（统管）"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1765,
+"match_method": "canonical",
+"preferred_label": "技能"
 },
 {
 "id": "place:Babylon",
@@ -194,55 +243,6 @@
 "preferred_label": "天"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "犹大"
-},
-{
-"id": "person:Noah",
-"type": "person",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "挪亚"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "爱"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "强迫服役"
-},
-{
-"id": "place:Shephelah",
-"type": "place",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "谢非拉"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "技能"
-},
-{
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.1765,
-"match_method": "canonical",
-"preferred_label": "权柄（统管）"
-},
-{
 "id": "realia:Crown.2",
 "type": "realia",
 "confidence": 0.1282,
@@ -257,32 +257,11 @@
 "preferred_label": "榨酒池"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "大麦"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "谷物"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1165,
-"match_method": "canonical",
-"preferred_label": "小麦"
-},
-{
-"id": "realia:Crown",
+"id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "王冠"
+"preferred_label": "坑"
 },
 {
 "id": "realia:Tower",
@@ -292,11 +271,32 @@
 "preferred_label": "瞭望楼"
 },
 {
-"id": "realia:Pit",
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "谷物"
+},
+{
+"id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1165,
 "match_method": "canonical",
-"preferred_label": "坑"
+"preferred_label": "王冠"
+},
+{
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "小麦"
+},
+{
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.1165,
+"match_method": "canonical",
+"preferred_label": "大麦"
 }
 ]
 }
