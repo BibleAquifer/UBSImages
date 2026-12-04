@@ -206,6 +206,13 @@
 "preferred_label": "祭壇"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.3938,
+"match_method": "canonical",
+"preferred_label": "房屋"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.3938,
@@ -218,13 +225,6 @@
 "confidence": 0.3938,
 "match_method": "canonical",
 "preferred_label": "石壇"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.3938,
-"match_method": "canonical",
-"preferred_label": "房屋"
 },
 {
 "id": "realia:BreadOfDisplay",
@@ -262,11 +262,11 @@
 "preferred_label": "聖殿"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
+"id": "person:Solomon",
+"type": "person",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "聖潔"
+"preferred_label": "所羅門"
 },
 {
 "id": "keyterm:Offering",
@@ -276,11 +276,11 @@
 "preferred_label": "供物"
 },
 {
-"id": "person:Solomon",
-"type": "person",
+"id": "keyterm:Holy",
+"type": "keyterm",
 "confidence": 0.2346,
 "match_method": "canonical",
-"preferred_label": "所羅門"
+"preferred_label": "聖潔"
 },
 {
 "id": "realia:Dish",
@@ -297,13 +297,6 @@
 "preferred_label": "亞比亞他"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "約櫃"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.1746,
@@ -318,13 +311,6 @@
 "preferred_label": "罐"
 },
 {
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.1746,
-"match_method": "canonical",
-"preferred_label": "幔子"
-},
-{
 "id": "realia:TentOfMeeting",
 "type": "realia",
 "confidence": 0.1746,
@@ -332,18 +318,18 @@
 "preferred_label": "會幕"
 },
 {
-"id": "person:Hezekiah",
-"type": "person",
-"confidence": 0.1673,
-"match_method": "canonical",
-"preferred_label": "希西家"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.1673,
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.1746,
 "match_method": "canonical",
 "preferred_label": "約櫃"
+},
+{
+"id": "realia:Curtain",
+"type": "realia",
+"confidence": 0.1746,
+"match_method": "canonical",
+"preferred_label": "幔子"
 },
 {
 "id": "place:HolyPlace",
@@ -353,11 +339,18 @@
 "preferred_label": "聖所（會幕）"
 },
 {
-"id": "realia:TheHolyPlace",
-"type": "realia",
-"confidence": 0.115,
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.1673,
 "match_method": "canonical",
-"preferred_label": "聖所"
+"preferred_label": "約櫃"
+},
+{
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.1673,
+"match_method": "canonical",
+"preferred_label": "希西家"
 },
 {
 "id": "realia:Tabernacle",
@@ -365,6 +358,27 @@
 "confidence": 0.115,
 "match_method": "canonical",
 "preferred_label": "帳幕"
+},
+{
+"id": "realia:TheHolyPlace",
+"type": "realia",
+"confidence": 0.115,
+"match_method": "canonical",
+"preferred_label": "聖所"
+},
+{
+"id": "realia:MostHolyPlace",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "至聖所"
+},
+{
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.1073,
+"match_method": "canonical",
+"preferred_label": "紫色布"
 },
 {
 "id": "realia:Screen",
@@ -381,25 +395,11 @@
 "preferred_label": "燈盞"
 },
 {
-"id": "realia:PurpleCloth",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "紫色布"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1073,
 "match_method": "canonical",
 "preferred_label": "酒"
-},
-{
-"id": "realia:MostHolyPlace",
-"type": "realia",
-"confidence": 0.1073,
-"match_method": "canonical",
-"preferred_label": "至聖所"
 }
 ]
 }

@@ -658,18 +658,18 @@
 "preferred_label": "會幕"
 },
 {
-"id": "realia:WingedCreature",
-"type": "realia",
-"confidence": 0.3173,
-"match_method": "canonical",
-"preferred_label": "有翅膀的活物"
-},
-{
 "id": "realia:Tent",
 "type": "realia",
 "confidence": 0.3173,
 "match_method": "canonical",
 "preferred_label": "帳棚"
+},
+{
+"id": "realia:WingedCreature",
+"type": "realia",
+"confidence": 0.3173,
+"match_method": "canonical",
+"preferred_label": "有翅膀的活物"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -693,13 +693,6 @@
 "preferred_label": "法度"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2091,
-"match_method": "canonical",
-"preferred_label": "聖潔"
-},
-{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.2091,
@@ -712,6 +705,13 @@
 "confidence": 0.2091,
 "match_method": "canonical",
 "preferred_label": "賜福（認可）"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2091,
+"match_method": "canonical",
+"preferred_label": "聖潔"
 },
 {
 "id": "person:Miriam",
@@ -728,11 +728,11 @@
 "preferred_label": "約櫃"
 },
 {
-"id": "person:Ichabod",
-"type": "person",
+"id": "keyterm:Speak",
+"type": "keyterm",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "以迦博"
+"preferred_label": "說預言"
 },
 {
 "id": "place:SinaiMount",
@@ -749,11 +749,18 @@
 "preferred_label": "法度"
 },
 {
-"id": "keyterm:Speak",
-"type": "keyterm",
+"id": "person:Ichabod",
+"type": "person",
 "confidence": 0.1566,
 "match_method": "canonical",
-"preferred_label": "說預言"
+"preferred_label": "以迦博"
+},
+{
+"id": "place:Paran",
+"type": "place",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "巴蘭"
 },
 {
 "id": "group:Egypt",
@@ -763,46 +770,18 @@
 "preferred_label": "埃及人"
 },
 {
-"id": "keyterm:InfectiousSkinDisease",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "傳染性皮膚病"
+"preferred_label": "懼怕"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:TheWay",
 "type": "keyterm",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "供物"
-},
-{
-"id": "keyterm:MiraculousSign",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "神蹟兆頭"
-},
-{
-"id": "keyterm:Slaughtering",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "宰殺祭牲"
-},
-{
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "力量"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1545,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "這道"
 },
 {
 "id": "keyterm:Love",
@@ -812,11 +791,32 @@
 "preferred_label": "愛"
 },
 {
-"id": "place:Chebar",
+"id": "keyterm:Slaughtering",
+"type": "keyterm",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "宰殺祭牲"
+},
+{
+"id": "person:Solomon",
+"type": "person",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "所羅門"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1545,
+"match_method": "canonical",
+"preferred_label": "天使"
+},
+{
+"id": "place:HolyPlace",
 "type": "place",
 "confidence": 0.1545,
 "match_method": "canonical",
-"preferred_label": "迦巴魯河"
+"preferred_label": "聖所（會幕）"
 }
 ]
 }

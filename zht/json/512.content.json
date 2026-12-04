@@ -595,13 +595,6 @@
 "preferred_label": "強迫服事"
 },
 {
-"id": "deity:Baal",
-"type": "deity",
-"confidence": 0.3745,
-"match_method": "canonical",
-"preferred_label": "巴力"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.3745,
@@ -609,11 +602,11 @@
 "preferred_label": "以色列"
 },
 {
-"id": "deity:Asherah",
+"id": "deity:Baal",
 "type": "deity",
-"confidence": 0.3196,
+"confidence": 0.3745,
 "match_method": "canonical",
-"preferred_label": "亞舍拉"
+"preferred_label": "巴力"
 },
 {
 "id": "keyterm:Church",
@@ -623,11 +616,11 @@
 "preferred_label": "教會"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2647,
+"id": "deity:Asherah",
+"type": "deity",
+"confidence": 0.3196,
 "match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "亞舍拉"
 },
 {
 "id": "person:David",
@@ -637,11 +630,11 @@
 "preferred_label": "大衛"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.2596,
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2647,
 "match_method": "canonical",
-"preferred_label": "祭壇"
+"preferred_label": "耶路撒冷"
 },
 {
 "id": "realia:Altar",
@@ -658,6 +651,13 @@
 "preferred_label": "帳幕的壇"
 },
 {
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.2596,
+"match_method": "canonical",
+"preferred_label": "祭壇"
+},
+{
 "id": "realia:StoneAltar",
 "type": "realia",
 "confidence": 0.2596,
@@ -672,74 +672,11 @@
 "preferred_label": "賜福（認可）"
 },
 {
-"id": "keyterm:Name",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "名"
-},
-{
-"id": "deity:Molech",
-"type": "deity",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "摩洛"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "榮耀（神的同在）"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "能力（技能）"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "反叛（行動）"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "猶大"
-},
-{
-"id": "keyterm:Counsel",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "籌算"
-},
-{
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "起誓"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "趕逐奪業"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.2098,
-"match_method": "canonical",
-"preferred_label": "猶大支派"
+"preferred_label": "俯伏敬拜"
 },
 {
 "id": "keyterm:Example",
@@ -749,11 +686,60 @@
 "preferred_label": "象徵（記號）"
 },
 {
-"id": "person:Hezekiah",
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "榮耀（神的同在）"
+},
+{
+"id": "deity:Molech",
+"type": "deity",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "摩洛"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "趕逐奪業"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "反叛（行動）"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "名"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "希西家"
+"preferred_label": "猶大"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "猶大支派"
+},
+{
+"id": "keyterm:Counsel",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "籌算"
 },
 {
 "id": "keyterm:Offering",
@@ -763,18 +749,32 @@
 "preferred_label": "供物"
 },
 {
-"id": "keyterm:BowDown",
+"id": "person:Hezekiah",
+"type": "person",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "希西家"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.2098,
 "match_method": "canonical",
-"preferred_label": "俯伏敬拜"
+"preferred_label": "能力（技能）"
 },
 {
-"id": "realia:SacredPole",
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.2098,
+"match_method": "canonical",
+"preferred_label": "起誓"
+},
+{
+"id": "realia:HighPlace",
 "type": "realia",
 "confidence": 0.2047,
 "match_method": "canonical",
-"preferred_label": "木偶"
+"preferred_label": "邱壇"
 }
 ]
 }

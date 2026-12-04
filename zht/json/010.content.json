@@ -162,6 +162,13 @@
 "preferred_label": "耶和華"
 },
 {
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.44,
+"match_method": "canonical",
+"preferred_label": "鬣狗"
+},
+{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.44,
@@ -169,11 +176,18 @@
 "preferred_label": "豺狗"
 },
 {
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.44,
+"id": "person:Saul.2",
+"type": "person",
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "鬣狗"
+"preferred_label": "掃羅（基士之子）"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "非利士"
 },
 {
 "id": "keyterm:IntactState",
@@ -190,25 +204,11 @@
 "preferred_label": "非利士人"
 },
 {
-"id": "person:Saul.2",
-"type": "person",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "掃羅（基士之子）"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "大衛"
-},
-{
-"id": "place:Philistine",
-"type": "place",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "非利士"
 },
 {
 "id": "fauna:Dove",
@@ -225,32 +225,11 @@
 "preferred_label": "檀香木"
 },
 {
-"id": "keyterm:Salvation",
+"id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "拯救"
-},
-{
-"id": "keyterm:Stupid",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "愚昧（愚蠢）"
-},
-{
-"id": "keyterm:UncircumcisedPerson",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "未受割禮的人"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "約"
 },
 {
 "id": "keyterm:Foolish",
@@ -260,32 +239,32 @@
 "preferred_label": "愚昧"
 },
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "拯救"
+},
+{
+"id": "keyterm:UncircumcisedPerson",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "未受割禮的人"
+},
+{
 "id": "person:Hushai",
 "type": "person",
 "confidence": 0.1714,
 "match_method": "canonical",
 "preferred_label": "戶篩"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "能力（技能）"
-},
-{
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "約瑟"
-},
-{
-"id": "keyterm:Safety",
-"type": "keyterm",
-"confidence": 0.1714,
-"match_method": "canonical",
-"preferred_label": "安全"
 },
 {
 "id": "keyterm:Authority.2",
@@ -295,18 +274,32 @@
 "preferred_label": "權柄（控制）"
 },
 {
-"id": "keyterm:Covenant",
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "約瑟"
+},
+{
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "約"
+"preferred_label": "能力（技能）"
 },
 {
-"id": "fauna:WildCat",
-"type": "fauna",
-"confidence": 0.121,
+"id": "keyterm:Stupid",
+"type": "keyterm",
+"confidence": 0.1714,
 "match_method": "canonical",
-"preferred_label": "野貓"
+"preferred_label": "愚昧（愚蠢）"
+},
+{
+"id": "keyterm:Safety",
+"type": "keyterm",
+"confidence": 0.1714,
+"match_method": "canonical",
+"preferred_label": "安全"
 },
 {
 "id": "fauna:Leopard",
@@ -316,53 +309,11 @@
 "preferred_label": "豹"
 },
 {
-"id": "fauna:Dragon",
+"id": "fauna:WildCat",
 "type": "fauna",
-"confidence": 0.1114,
+"confidence": 0.121,
 "match_method": "canonical",
-"preferred_label": "龍"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "山羊"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "彩衣"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "綿羊"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "船"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.1114,
-"match_method": "canonical",
-"preferred_label": "牛"
+"preferred_label": "野貓"
 },
 {
 "id": "realia:Pit",
@@ -372,11 +323,11 @@
 "preferred_label": "坑"
 },
 {
-"id": "fauna:Snake",
-"type": "fauna",
+"id": "realia:Tunic.2",
+"type": "realia",
 "confidence": 0.1114,
 "match_method": "canonical",
-"preferred_label": "蛇"
+"preferred_label": "彩衣"
 },
 {
 "id": "fauna:Flock",
@@ -384,6 +335,55 @@
 "confidence": 0.1114,
 "match_method": "canonical",
 "preferred_label": "羊群"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "山羊"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "蛇"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "牛"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "房屋"
+},
+{
+"id": "fauna:Dragon",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "龍"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "綿羊"
+},
+{
+"id": "realia:Ship",
+"type": "realia",
+"confidence": 0.1114,
+"match_method": "canonical",
+"preferred_label": "船"
 }
 ]
 }

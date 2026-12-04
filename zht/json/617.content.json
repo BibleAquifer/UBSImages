@@ -374,6 +374,13 @@
 "preferred_label": "第三個活物"
 },
 {
+"id": "deity:FourthLivingCreature",
+"type": "deity",
+"confidence": 0.2277,
+"match_method": "canonical",
+"preferred_label": "第四個活物"
+},
+{
 "id": "deity:SecondLivingCreature",
 "type": "deity",
 "confidence": 0.2277,
@@ -386,34 +393,6 @@
 "confidence": 0.2277,
 "match_method": "canonical",
 "preferred_label": "第一個活物"
-},
-{
-"id": "deity:FourthLivingCreature",
-"type": "deity",
-"confidence": 0.2277,
-"match_method": "canonical",
-"preferred_label": "第四個活物"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "聖潔"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "生命"
-},
-{
-"id": "place:Chebar",
-"type": "place",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "迦巴魯河"
 },
 {
 "id": "keyterm:Always",
@@ -430,6 +409,27 @@
 "preferred_label": "實在！"
 },
 {
+"id": "place:Chebar",
+"type": "place",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "迦巴魯河"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "生命"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "聖潔"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2187,
@@ -437,11 +437,32 @@
 "preferred_label": "細麻布"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "懼怕"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "心靈"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "救贖"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "隱形之聲"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -458,25 +479,11 @@
 "preferred_label": "禱告"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1596,
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.1591,
 "match_method": "canonical",
-"preferred_label": "心靈"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "懼怕"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "隱形之聲"
+"preferred_label": "獅子"
 },
 {
 "id": "fauna:Vulture",
@@ -486,25 +493,11 @@
 "preferred_label": "禿鷹"
 },
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "獅子"
-},
-{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "碗"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1038,
-"match_method": "canonical",
-"preferred_label": "得拿利"
 },
 {
 "id": "realia:Balance",
@@ -521,46 +514,18 @@
 "preferred_label": "升"
 },
 {
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1038,
+"match_method": "canonical",
+"preferred_label": "得拿利"
+},
+{
 "id": "flora:Barley",
 "type": "flora",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "大麥"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "小麥"
-},
-{
-"id": "realia:Incense",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "香"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "琴"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "牛"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "橄欖油"
 },
 {
 "id": "fauna:Horse",
@@ -570,6 +535,27 @@
 "preferred_label": "馬"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "小麥"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "牛"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "琴"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.0996,
@@ -577,11 +563,25 @@
 "preferred_label": "書卷"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "香"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "酒"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "橄欖油"
 }
 ]
 }

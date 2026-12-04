@@ -236,13 +236,6 @@
 "preferred_label": "獅子"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.2935,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "person:Aaron",
 "type": "person",
 "confidence": 0.2935,
@@ -255,6 +248,13 @@
 "confidence": 0.2935,
 "match_method": "canonical",
 "preferred_label": "能力（技能）"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.2935,
+"match_method": "canonical",
+"preferred_label": "天"
 },
 {
 "id": "realia:Rod",
@@ -285,13 +285,6 @@
 "preferred_label": "撒但"
 },
 {
-"id": "person:Pharaoh.6",
-"type": "person",
-"confidence": 0.229,
-"match_method": "canonical",
-"preferred_label": "法老"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.229,
@@ -299,11 +292,18 @@
 "preferred_label": "埃及"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
+"id": "keyterm:Authority.2",
+"type": "keyterm",
 "confidence": 0.229,
 "match_method": "canonical",
-"preferred_label": "天使"
+"preferred_label": "權柄（控制）"
+},
+{
+"id": "person:Pharaoh.6",
+"type": "person",
+"confidence": 0.229,
+"match_method": "canonical",
+"preferred_label": "法老"
 },
 {
 "id": "person:Hophra",
@@ -313,11 +313,11 @@
 "preferred_label": "合弗拉"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
+"id": "deity:Angel",
+"type": "deity",
 "confidence": 0.229,
 "match_method": "canonical",
-"preferred_label": "權柄（控制）"
+"preferred_label": "天使"
 },
 {
 "id": "keyterm:Kind.2",
@@ -341,46 +341,11 @@
 "preferred_label": "毒蛇"
 },
 {
-"id": "keyterm:Appoint",
+"id": "keyterm:BowDown",
 "type": "keyterm",
 "confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "委派"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "摩西"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "巴比倫"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "作見證"
-},
-{
-"id": "keyterm:Commandment",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "誡命"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "尼羅河"
+"preferred_label": "俯伏敬拜"
 },
 {
 "id": "keyterm:Utterance",
@@ -390,25 +355,25 @@
 "preferred_label": "默示"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "尼羅河"
+},
+{
+"id": "keyterm:Commandment",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "誡命"
+},
+{
 "id": "place:Philistine",
 "type": "place",
 "confidence": 0.1645,
 "match_method": "canonical",
 "preferred_label": "非利士"
-},
-{
-"id": "keyterm:BowDown",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "俯伏敬拜"
-},
-{
-"id": "keyterm:Curse",
-"type": "keyterm",
-"confidence": 0.1645,
-"match_method": "canonical",
-"preferred_label": "咒詛"
 },
 {
 "id": "person:Nebuchadnezzar",
@@ -432,6 +397,27 @@
 "preferred_label": "耶穌"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "作見證"
+},
+{
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "咒詛"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "摩西"
+},
+{
 "id": "keyterm:Lamentation",
 "type": "keyterm",
 "confidence": 0.1645,
@@ -439,11 +425,18 @@
 "preferred_label": "哀歌"
 },
 {
-"id": "fauna:Bear",
-"type": "fauna",
-"confidence": 0.111,
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.1645,
 "match_method": "canonical",
-"preferred_label": "熊"
+"preferred_label": "委派"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.1645,
+"match_method": "canonical",
+"preferred_label": "巴比倫"
 },
 {
 "id": "fauna:Frog",
@@ -460,6 +453,13 @@
 "preferred_label": "豹"
 },
 {
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 0.111,
+"match_method": "canonical",
+"preferred_label": "熊"
+},
+{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.111,
@@ -474,39 +474,11 @@
 "preferred_label": "刀劍"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "驢"
-},
-{
-"id": "fauna:Camel",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "駱駝"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "綿羊"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "王冠"
-},
-{
-"id": "fauna:Hyena",
-"type": "fauna",
-"confidence": 0.1045,
-"match_method": "canonical",
-"preferred_label": "鬣狗"
 },
 {
 "id": "flora:Vine",
@@ -516,11 +488,39 @@
 "preferred_label": "葡萄樹"
 },
 {
+"id": "fauna:Camel",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "駱駝"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "驢"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.1045,
 "match_method": "canonical",
 "preferred_label": "酒"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "綿羊"
+},
+{
+"id": "fauna:Hyena",
+"type": "fauna",
+"confidence": 0.1045,
+"match_method": "canonical",
+"preferred_label": "鬣狗"
 }
 ]
 }

@@ -332,6 +332,13 @@
 "preferred_label": "肘"
 },
 {
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.357,
+"match_method": "canonical",
+"preferred_label": "帳幕的壇"
+},
+{
 "id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.357,
@@ -351,13 +358,6 @@
 "confidence": 0.357,
 "match_method": "canonical",
 "preferred_label": "石壇"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.357,
-"match_method": "canonical",
-"preferred_label": "帳幕的壇"
 },
 {
 "id": "realia:Tent",
@@ -381,13 +381,6 @@
 "preferred_label": "摩西"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.3379,
-"match_method": "canonical",
-"preferred_label": "約櫃"
-},
-{
 "id": "realia:Rope",
 "type": "realia",
 "confidence": 0.3379,
@@ -395,11 +388,11 @@
 "preferred_label": "繩子"
 },
 {
-"id": "realia:Covering",
+"id": "realia:ArkOfTheCovenant",
 "type": "realia",
-"confidence": 0.2826,
+"confidence": 0.3379,
 "match_method": "canonical",
-"preferred_label": "蓋"
+"preferred_label": "約櫃"
 },
 {
 "id": "realia:EmbroideredCloth",
@@ -407,6 +400,13 @@
 "confidence": 0.2826,
 "match_method": "canonical",
 "preferred_label": "繡花布"
+},
+{
+"id": "realia:Covering",
+"type": "realia",
+"confidence": 0.2826,
+"match_method": "canonical",
+"preferred_label": "蓋"
 },
 {
 "id": "keyterm:Witness.2",
@@ -423,18 +423,18 @@
 "preferred_label": "紡錘"
 },
 {
+"id": "realia:PurpleCloth",
+"type": "realia",
+"confidence": 0.2783,
+"match_method": "canonical",
+"preferred_label": "紫色布"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
 "preferred_label": "細麻布"
-},
-{
-"id": "realia:Curtain",
-"type": "realia",
-"confidence": 0.2783,
-"match_method": "canonical",
-"preferred_label": "幔子"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -444,18 +444,11 @@
 "preferred_label": "會幕"
 },
 {
-"id": "realia:PurpleCloth",
+"id": "realia:Curtain",
 "type": "realia",
 "confidence": 0.2783,
 "match_method": "canonical",
-"preferred_label": "紫色布"
-},
-{
-"id": "realia:Peg",
-"type": "realia",
-"confidence": 0.2187,
-"match_method": "canonical",
-"preferred_label": "橛子"
+"preferred_label": "幔子"
 },
 {
 "id": "realia:Peg.2",
@@ -463,6 +456,13 @@
 "confidence": 0.2187,
 "match_method": "canonical",
 "preferred_label": "釘子"
+},
+{
+"id": "realia:Peg",
+"type": "realia",
+"confidence": 0.2187,
+"match_method": "canonical",
+"preferred_label": "橛子"
 },
 {
 "id": "flora:Acacia",
@@ -479,6 +479,27 @@
 "preferred_label": "米拉利"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "強迫服事"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "亞倫"
+},
+{
+"id": "person:Gershon",
+"type": "person",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "革順"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.1596,
@@ -491,27 +512,6 @@
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "聖潔"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "亞倫"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "強迫服事"
-},
-{
-"id": "person:Gershon",
-"type": "person",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "革順"
 },
 {
 "id": "fauna:Dugong",
@@ -528,18 +528,18 @@
 "preferred_label": "鈕扣"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "橄欖油"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "膏油"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.1591,
+"match_method": "canonical",
+"preferred_label": "橄欖油"
 },
 {
 "id": "realia:GoatHairStrips",
@@ -549,18 +549,25 @@
 "preferred_label": "山羊毛幔子"
 },
 {
-"id": "realia:CoverLid",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "施恩座"
-},
-{
 "id": "realia:LinenStrips",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "幔子"
+},
+{
+"id": "realia:Lampstand.2",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "燈臺"
+},
+{
+"id": "realia:CoverLid",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "施恩座"
 },
 {
 "id": "fauna:Lamb",
@@ -570,13 +577,6 @@
 "preferred_label": "綿羊"
 },
 {
-"id": "realia:DyedCloth",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "染布"
-},
-{
 "id": "realia:Leather",
 "type": "realia",
 "confidence": 0.0996,
@@ -584,11 +584,11 @@
 "preferred_label": "皮革"
 },
 {
-"id": "realia:Lampstand.2",
+"id": "realia:DyedCloth",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
-"preferred_label": "燈臺"
+"preferred_label": "染布"
 }
 ]
 }

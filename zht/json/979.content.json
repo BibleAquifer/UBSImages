@@ -355,13 +355,6 @@
 "preferred_label": "阿勒頗松"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "橄欖油"
-},
-{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.3419,
@@ -369,11 +362,11 @@
 "preferred_label": "膏油"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.3333,
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.3419,
 "match_method": "canonical",
-"preferred_label": "無花果"
+"preferred_label": "橄欖油"
 },
 {
 "id": "flora:Grain",
@@ -381,6 +374,13 @@
 "confidence": 0.3333,
 "match_method": "canonical",
 "preferred_label": "五穀"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.3333,
+"match_method": "canonical",
+"preferred_label": "無花果"
 },
 {
 "id": "fauna:Mule",
@@ -397,18 +397,18 @@
 "preferred_label": "房屋"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2173,
-"match_method": "canonical",
-"preferred_label": "相信"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.2173,
 "match_method": "canonical",
 "preferred_label": "宣告"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2173,
+"match_method": "canonical",
+"preferred_label": "相信"
 },
 {
 "id": "person:Jesus.2",
@@ -425,13 +425,6 @@
 "preferred_label": "作門徒"
 },
 {
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.216,
-"match_method": "canonical",
-"preferred_label": "大麥"
-},
-{
 "id": "realia:Must",
 "type": "realia",
 "confidence": 0.216,
@@ -439,18 +432,11 @@
 "preferred_label": "新酒"
 },
 {
-"id": "person:Baal-hanan.2",
-"type": "person",
-"confidence": 0.1625,
+"id": "flora:Barley",
+"type": "flora",
+"confidence": 0.216,
 "match_method": "canonical",
-"preferred_label": "巴勒‧哈南"
-},
-{
-"id": "person:Joash.8",
-"type": "person",
-"confidence": 0.1625,
-"match_method": "canonical",
-"preferred_label": "約阿施"
+"preferred_label": "大麥"
 },
 {
 "id": "keyterm:Parable",
@@ -460,11 +446,25 @@
 "preferred_label": "比喻"
 },
 {
+"id": "person:Joash.8",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "約阿施"
+},
+{
 "id": "group:Gederah",
 "type": "group",
 "confidence": 0.1625,
 "match_method": "canonical",
 "preferred_label": "基第利人"
+},
+{
+"id": "person:Baal-hanan.2",
+"type": "person",
+"confidence": 0.1625,
+"match_method": "canonical",
+"preferred_label": "巴勒‧哈南"
 },
 {
 "id": "flora:Myrtle",
@@ -474,27 +474,6 @@
 "preferred_label": "番石榴樹"
 },
 {
-"id": "group:Philistine",
-"type": "group",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "非利士人"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "聖靈"
-},
-{
-"id": "place:Gederah",
-"type": "place",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "基底拉（猶大）"
-},
-{
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
 "confidence": 0.1587,
@@ -502,25 +481,18 @@
 "preferred_label": "使自己得尊榮"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.1587,
-"match_method": "canonical",
-"preferred_label": "趕逐奪業"
-},
-{
-"id": "person:Hezekiah",
+"id": "person:Noah",
 "type": "person",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "希西家"
+"preferred_label": "挪亞"
 },
 {
-"id": "keyterm:GoodNews",
+"id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "福音"
+"preferred_label": "懼怕"
 },
 {
 "id": "place:Jerusalem",
@@ -530,11 +502,39 @@
 "preferred_label": "耶路撒冷"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Shephelah",
+"type": "place",
 "confidence": 0.1587,
 "match_method": "canonical",
-"preferred_label": "以色列"
+"preferred_label": "謝非拉"
+},
+{
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "塗抹"
+},
+{
+"id": "place:Philistine",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "非利士"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "福音"
+},
+{
+"id": "place:Gederah",
+"type": "place",
+"confidence": 0.1587,
+"match_method": "canonical",
+"preferred_label": "基底拉（猶大）"
 }
 ]
 }
