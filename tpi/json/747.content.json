@@ -242,18 +242,18 @@
 "preferred_label": "Bikpela"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2963,
-"match_method": "canonical",
-"preferred_label": "haus"
-},
-{
 "id": "realia:Staff",
 "type": "realia",
 "confidence": 0.2963,
 "match_method": "canonical",
 "preferred_label": "stik"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2963,
+"match_method": "canonical",
+"preferred_label": "haus"
 },
 {
 "id": "realia:MeasuringRod",
@@ -277,18 +277,18 @@
 "preferred_label": "kiubit"
 },
 {
+"id": "keyterm:BowDown",
+"type": "keyterm",
+"confidence": 0.2281,
+"match_method": "canonical",
+"preferred_label": "brukim skru"
+},
+{
 "id": "person:John",
 "type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
 "preferred_label": "Jon"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.2281,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "keyterm:LeanOn",
@@ -298,11 +298,11 @@
 "preferred_label": "Bilip strong"
 },
 {
-"id": "keyterm:BowDown",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.2281,
 "match_method": "canonical",
-"preferred_label": "brukim skru"
+"preferred_label": "Israel"
 },
 {
 "id": "realia:SourWine",
@@ -312,11 +312,11 @@
 "preferred_label": "wain i pait olsem viniga"
 },
 {
-"id": "realia:Foundation",
+"id": "realia:Doorstep",
 "type": "realia",
 "confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "as bilong haus"
+"preferred_label": "plang bilong dua"
 },
 {
 "id": "flora:Grass",
@@ -326,13 +326,6 @@
 "preferred_label": "gras"
 },
 {
-"id": "realia:Doorstep",
-"type": "realia",
-"confidence": 0.1681,
-"match_method": "canonical",
-"preferred_label": "plang bilong dua"
-},
-{
 "id": "realia:Temple",
 "type": "realia",
 "confidence": 0.1681,
@@ -340,11 +333,11 @@
 "preferred_label": "tempel"
 },
 {
-"id": "keyterm:Judgment",
-"type": "keyterm",
-"confidence": 0.1641,
+"id": "realia:Foundation",
+"type": "realia",
+"confidence": 0.1681,
 "match_method": "canonical",
-"preferred_label": "Kot"
+"preferred_label": "as bilong haus"
 },
 {
 "id": "place:Euphrates",
@@ -354,25 +347,11 @@
 "preferred_label": "Wara Yufretis"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "deity:Asherah",
+"type": "deity",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "ol Juda"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Elaija"
-},
-{
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Wara Nail"
+"preferred_label": "Asera"
 },
 {
 "id": "keyterm:Truth",
@@ -382,6 +361,20 @@
 "preferred_label": "Tok tru"
 },
 {
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Wara Nail"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Kot"
+},
+{
 "id": "place:Cush.2",
 "type": "place",
 "confidence": 0.1641,
@@ -389,18 +382,11 @@
 "preferred_label": "Kus"
 },
 {
-"id": "deity:Asherah",
-"type": "deity",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "Asera"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.1641,
-"match_method": "canonical",
-"preferred_label": "Wanpela Ensel"
+"preferred_label": "Elaija"
 },
 {
 "id": "person:Jesus.2",
@@ -410,11 +396,18 @@
 "preferred_label": "Jisas"
 },
 {
-"id": "flora:Cattails",
-"type": "flora",
-"confidence": 0.1103,
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.1641,
 "match_method": "canonical",
-"preferred_label": "gras pitpit"
+"preferred_label": "ol Juda"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.1641,
+"match_method": "canonical",
+"preferred_label": "Wanpela Ensel"
 },
 {
 "id": "realia:Crown.2",
@@ -424,32 +417,11 @@
 "preferred_label": "kraisin hat"
 },
 {
-"id": "flora:Brier",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "rop i gat nil"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.1103,
 "match_method": "canonical",
 "preferred_label": "hat bilong king"
-},
-{
-"id": "realia:Pen",
-"type": "realia",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "pen bilong rait"
-},
-{
-"id": "flora:LotusPlants",
-"type": "flora",
-"confidence": 0.1103,
-"match_method": "canonical",
-"preferred_label": "diwai lotus"
 },
 {
 "id": "realia:Ink",
@@ -466,11 +438,39 @@
 "preferred_label": "Diwai akas"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
+"id": "flora:LotusPlants",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "diwai lotus"
+},
+{
+"id": "flora:Cattails",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "gras pitpit"
+},
+{
+"id": "flora:Brier",
+"type": "flora",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "rop i gat nil"
+},
+{
+"id": "realia:Pen",
+"type": "realia",
+"confidence": 0.1103,
+"match_method": "canonical",
+"preferred_label": "pen bilong rait"
+},
+{
+"id": "realia:SacredPole",
+"type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "weldok"
+"preferred_label": "pos diwai bilong Asera"
 },
 {
 "id": "realia:Thread",
@@ -480,11 +480,18 @@
 "preferred_label": "tret"
 },
 {
-"id": "realia:Room",
-"type": "realia",
+"id": "flora:Boxthorn",
+"type": "flora",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "rum"
+"preferred_label": "liklik diwai i gat nil"
+},
+{
+"id": "flora:Papyrus",
+"type": "flora",
+"confidence": 0.1041,
+"match_method": "canonical",
+"preferred_label": "papiras"
 },
 {
 "id": "realia:Lamp",
@@ -508,18 +515,18 @@
 "preferred_label": "laplap linen"
 },
 {
-"id": "flora:Papyrus",
-"type": "flora",
+"id": "fauna:Jackal",
+"type": "fauna",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "papiras"
+"preferred_label": "weldok"
 },
 {
-"id": "realia:SacredPole",
+"id": "realia:Room",
 "type": "realia",
 "confidence": 0.1041,
 "match_method": "canonical",
-"preferred_label": "pos diwai bilong Asera"
+"preferred_label": "rum"
 },
 {
 "id": "realia:CityWall",
@@ -527,13 +534,6 @@
 "confidence": 0.1041,
 "match_method": "canonical",
 "preferred_label": "banis bilong taun"
-},
-{
-"id": "flora:Boxthorn",
-"type": "flora",
-"confidence": 0.1041,
-"match_method": "canonical",
-"preferred_label": "liklik diwai i gat nil"
 }
 ]
 }

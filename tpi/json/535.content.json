@@ -135,13 +135,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.4625,
-"match_method": "canonical",
-"preferred_label": "Bikpela"
-},
-{
 "id": "person:Samson",
 "type": "person",
 "confidence": 0.4625,
@@ -149,8 +142,15 @@
 "preferred_label": "Samson"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.4625,
+"match_method": "canonical",
+"preferred_label": "Bikpela"
+},
+{
+"id": "place:Philistine",
+"type": "place",
 "confidence": 0.39,
 "match_method": "canonical",
 "preferred_label": "Filistia"
@@ -163,8 +163,8 @@
 "preferred_label": "strong"
 },
 {
-"id": "place:Philistine",
-"type": "place",
+"id": "group:Philistine",
+"type": "group",
 "confidence": 0.39,
 "match_method": "canonical",
 "preferred_label": "Filistia"
@@ -184,11 +184,11 @@
 "preferred_label": "tret"
 },
 {
-"id": "realia:Bow",
+"id": "realia:Rope",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "banara"
+"preferred_label": "baklain"
 },
 {
 "id": "realia:House",
@@ -198,32 +198,11 @@
 "preferred_label": "haus"
 },
 {
-"id": "realia:Rope",
+"id": "realia:Bow",
 "type": "realia",
 "confidence": 0.185,
 "match_method": "canonical",
-"preferred_label": "baklain"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Kisim bek"
-},
-{
-"id": "keyterm:StateOfBeingUnderSiege",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "I stap long banis bilong birua"
-},
-{
-"id": "place:Lehi",
-"type": "place",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Lehi"
+"preferred_label": "banara"
 },
 {
 "id": "place:Jerusalem",
@@ -233,11 +212,32 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "keyterm:Shield",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "hap plang bilong pait"
+"preferred_label": "autim tok olsem profet"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Kisim bek"
+},
+{
+"id": "place:Lehi",
+"type": "place",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Lehi"
+},
+{
+"id": "keyterm:StateOfBeingUnderSiege",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "I stap long banis bilong birua"
 },
 {
 "id": "person:Israel",
@@ -247,11 +247,11 @@
 "preferred_label": "Israel"
 },
 {
-"id": "keyterm:Speak",
+"id": "keyterm:Shield",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "autim tok olsem profet"
+"preferred_label": "hap plang bilong pait"
 },
 {
 "id": "realia:Craftsman",
@@ -261,11 +261,25 @@
 "preferred_label": "man bilong wokim ol samting"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "lain sipsip"
+},
+{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "meme"
+},
+{
+"id": "realia:Hammer",
+"type": "realia",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "hama"
 },
 {
 "id": "flora:Flax",
@@ -275,11 +289,11 @@
 "preferred_label": "fleks"
 },
 {
-"id": "realia:Hammer",
+"id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.1125,
 "match_method": "canonical",
-"preferred_label": "hama"
+"preferred_label": "stik mambu bilong metaim"
 },
 {
 "id": "fauna:Lamb",
@@ -294,20 +308,6 @@
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "liklik hap plang bilong pait"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "stik mambu bilong metaim"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "lain sipsip"
 }
 ]
 }
