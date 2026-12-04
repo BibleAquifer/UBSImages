@@ -374,6 +374,13 @@
 "preferred_label": "Kiumbe cha Tatu Chenye Uhai"
 },
 {
+"id": "deity:FourthLivingCreature",
+"type": "deity",
+"confidence": 0.2277,
+"match_method": "canonical",
+"preferred_label": "Kiumbe Hai wa Nne"
+},
+{
 "id": "deity:SecondLivingCreature",
 "type": "deity",
 "confidence": 0.2277,
@@ -386,34 +393,6 @@
 "confidence": 0.2277,
 "match_method": "canonical",
 "preferred_label": "Kiumbe Hai wa Kwanza"
-},
-{
-"id": "deity:FourthLivingCreature",
-"type": "deity",
-"confidence": 0.2277,
-"match_method": "canonical",
-"preferred_label": "Kiumbe Hai wa Nne"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "-takatifu"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "Uzima"
-},
-{
-"id": "place:Chebar",
-"type": "place",
-"confidence": 0.2191,
-"match_method": "canonical",
-"preferred_label": "Kebari"
 },
 {
 "id": "keyterm:Always",
@@ -430,6 +409,27 @@
 "preferred_label": "Hakika!"
 },
 {
+"id": "place:Chebar",
+"type": "place",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "Kebari"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "Uzima"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.2191,
+"match_method": "canonical",
+"preferred_label": "-takatifu"
+},
+{
 "id": "realia:Linen",
 "type": "realia",
 "confidence": 0.2187,
@@ -437,11 +437,32 @@
 "preferred_label": "Kitani"
 },
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Hofu"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Roho"
+},
+{
 "id": "keyterm:Redeem",
 "type": "keyterm",
 "confidence": 0.1596,
 "match_method": "canonical",
 "preferred_label": "Kukomboa"
+},
+{
+"id": "deity:Voice",
+"type": "deity",
+"confidence": 0.1596,
+"match_method": "canonical",
+"preferred_label": "Sauti Isiyo na Mwili"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -458,25 +479,11 @@
 "preferred_label": "Kuomba"
 },
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1596,
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.1591,
 "match_method": "canonical",
-"preferred_label": "Roho"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Hofu"
-},
-{
-"id": "deity:Voice",
-"type": "deity",
-"confidence": 0.1596,
-"match_method": "canonical",
-"preferred_label": "Sauti Isiyo na Mwili"
+"preferred_label": "Simba"
 },
 {
 "id": "fauna:Vulture",
@@ -486,25 +493,11 @@
 "preferred_label": "tai mzoga"
 },
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1591,
-"match_method": "canonical",
-"preferred_label": "Simba"
-},
-{
 "id": "realia:Bowl.2",
 "type": "realia",
 "confidence": 0.1591,
 "match_method": "canonical",
 "preferred_label": "Bakuli"
-},
-{
-"id": "realia:Denarius",
-"type": "realia",
-"confidence": 0.1038,
-"match_method": "canonical",
-"preferred_label": "Dinari"
 },
 {
 "id": "realia:Balance",
@@ -521,46 +514,18 @@
 "preferred_label": "Kipimo cha kwati"
 },
 {
+"id": "realia:Denarius",
+"type": "realia",
+"confidence": 0.1038,
+"match_method": "canonical",
+"preferred_label": "Dinari"
+},
+{
 "id": "flora:Barley",
 "type": "flora",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Shayiri"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Ngano"
-},
-{
-"id": "realia:Incense",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Uvumba"
-},
-{
-"id": "realia:Lyre",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Zeze"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Ngʼombe"
-},
-{
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.0996,
-"match_method": "canonical",
-"preferred_label": "Mafuta ya zeituni"
 },
 {
 "id": "fauna:Horse",
@@ -570,6 +535,27 @@
 "preferred_label": "Farasi"
 },
 {
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Ngano"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Ngʼombe"
+},
+{
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Zeze"
+},
+{
 "id": "realia:Scroll",
 "type": "realia",
 "confidence": 0.0996,
@@ -577,11 +563,25 @@
 "preferred_label": "Gombo"
 },
 {
+"id": "realia:Incense",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Uvumba"
+},
+{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.0996,
 "match_method": "canonical",
 "preferred_label": "Divai"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.0996,
+"match_method": "canonical",
+"preferred_label": "Mafuta ya zeituni"
 }
 ]
 }
